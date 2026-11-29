@@ -8,6 +8,35 @@ Lo último que llegó a Mapucraft con la **temporada 2**.
 
 ***
 
+## 🗓️ Cambios del 24 al 29 de noviembre
+
+_Actualizado el 29/11/2026. Todo lo de esta lista ya está activo tras el reinicio de las 7:30 AM del 29/11._
+
+**Nuevo**
+- **El Grinch, Ladrón de la Navidad:** jefe de evento que aparece en las Dungeons **cada 100 votos**, con dos fases, modelo 3D animado y la **Llave Navidad** de recompensa. Ver [El Grinch](eventos/grinch.md).
+- **Piñatas nuevas (MapuPinata):** ahora hay 5 tipos: clásica, de oro, de netherite, navideña (1 dic–6 ene) y gigante. Tus premios no se pierden: `/mapupinata estado` y `/mapupinata reclamar`. Ver [Piñata](eventos/pinata.md).
+- **Fútbol (MapuFootball):** rojo contra azul en la cancha BetoStadio, con modo práctica, espectador, estadísticas, MVP y top semanal (`/futbol`). Funciona también en Bedrock. Ver [Fútbol](futbol.md).
+- **Sorteos del servidor:** `/sorteo unirme`, `/sorteo estado` y `/sorteo reclamar`; pueden tener varios ganadores y el premio puede ser un ítem. Ver [Sorteos](sorteos.md).
+- **Bingo de Eventos gratis:** el staff puede abrir bingos donde todos los conectados reciben 10 cartones sin pagar. Ver [Bingo de Eventos](bingo-evento.md).
+- **Modo texturas ligero (24 nov):** si tu equipo no puede dibujar las armaduras 3D, el servidor te entrega un paquete en versión plana (`/texturasligero`). Ver [Mis texturas no cargan](texturas-no-cargan.md).
+
+**Mejoras**
+- **Mascotas:** ramas nuevas con **mochila y recolección** en todas, **hitos** entre los niveles 20 y 100, pociones que ahora funcionan y arreglos de curación y disparos. Tu nivel y experiencia no cambian. Ver [Mascotas](mascotas.md), [Árboles de habilidades](mascotas-arboles.md) y [Habilidades](mascotas-habilidades.md).
+- **Amigo Secreto:** los regalos **se entregan el 24 de diciembre**; cada regalo necesita al menos 1 casilla libre y, si no cabe, espera en tu buzón (`/amigosecreto reclamar`). Ver [Amigo Secreto](eventos/amigo-secreto.md).
+- **KOTH (AxKoth 3.0):** premios renovados y guardados hasta 7 días si estabas desconectado, tabla de posiciones al ganar y menos errores. Ver [KOTH](eventos/koth.md).
+- **Zona AFK:** los **2 MapuPoints** se ganan por **60 minutos seguidos** en la zona (cuenta tu estadía; si sales, vuelve a cero). Ver [Warps](../el-servidor/warps.md).
+- **Mercado (`/market`):** nueva **Vara del End** y la **Piedra del End** (con sus ladrillos, losas, escaleras y muros) mucho más barata. Ver [Mercado Global](economia/mercado.md).
+- **MapuCore:** ya puedes cambiar el modelo de un ítem aunque ya tenga uno puesto, y los martillos, mazas y lanzas custom se pueden aplicar a las mazas y lanzas de Minecraft. Ver [MapuCore](mapucore.md).
+- **Catálogo de mascotas:** se retiraron 19 mascotas del catálogo y de la web (quedan **184**) y se reordenó el menú de mascotas especiales.
+- **Caja de muebles:** se quitaron premios que ya no existían.
+
+**Arreglos y ajustes**
+- **Experiencia con herramientas encantadas:** si tu arma o herramienta lleva encantamientos custom y dejabas de ganar experiencia de habilidad al romper bloques (por ejemplo con fundición o telepatía), se arregló. Las herramientas con muchos encantamientos custom reciben un pequeño ajuste (-5 % por encantamiento, mínimo 50 %). Ver [Skills](skills.md).
+- **Macetas de PyroFarming:** se corrigió un fallo que entregaba macetas y plantas de más al romper una estación de cultivo con ciertas herramientas encantadas. Ver [PyroFarming](pyrofarming.md).
+- **Sonido del Wither:** al invocar un Wither, el sonido ya no se oye en todo el mapa: solo a unos 40 bloques.
+
+***
+
 ## 🗓️ Cambios del 16 al 23 de noviembre
 
 _Actualizado el 23/11/2026._
@@ -134,7 +163,7 @@ Mapucraft ahora tiene un [portal propio](../webs/servidor-web.md) con ciudades, 
 
 ## 🐾 Mascotas especiales
 
-Una tienda de **200 mascotas** con modelo 3D, de 120 a 800 MapuPoints, con visor interactivo en la web.
+Una tienda de **184 mascotas** con modelo 3D, de 120 a 800 MapuPoints, con visor interactivo en la web.
 
 → [Ver las mascotas](mascotas.md)
 

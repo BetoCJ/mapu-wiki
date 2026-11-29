@@ -40,6 +40,10 @@ Cualquier Python 3.8+ sirve. Los scripts leen la copia local `Towny-26-3\plugins
 | Pase de batalla (BattlePass: niveles, recompensas, misiones, eventos) | `generar_wiki.py --solo battlepass` | `towny/battlepass.md` (secciones `battlepass-niveles` y `battlepass-misiones`) |
 | Un comando nuevo o cambiado | editar `comandos.yml` y ejecutar `generar_comandos.py` | `el-servidor/comandos.md`, `bot/GUIA_TOWNY.md`, `bot/servidor-towny/comandos.json` |
 
+Si la copia local `Towny-26-3\plugins` está vieja, arma una carpeta con las configs frescas (foto de producción) y apunta `WIKI_PLUGINS` a ella; para los plugins que no estén en la foto puedes crear enlaces (junction) a las carpetas locales. Ejemplo en PowerShell: `$env:WIKI_PLUGINS='C:\ruta\plugins'; bot\.venv\Scripts\python.exe wiki\tools\generar_wiki.py --solo mercado`.
+uta\plugins'; bot\.venv\Scripts\python.exe wiki	ools\generar_wiki.py --solo mercado`.
+uta\plugins'; bot\.venv\Scripts\python.exe wiki	ools\generar_wiki.py --solo mercado`.
+
 Flujo recomendado después de cambiar un plugin: bajar la carpeta actualizada a `Towny-26-3\plugins`, ejecutar con `--dry-run`, revisar el diff y ejecutar de verdad.
 
 ## Guía de comandos (`comandos.yml`)

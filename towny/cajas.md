@@ -1,6 +1,6 @@
 # 🗝️ Cajas y Llaves
 
-_Actualizado el 23/11/2026 (tablas de premios generadas desde la configuración del servidor del 17/11)._
+_Actualizado el 29/11/2026 (tablas de premios generadas desde la configuración del servidor del 17/11)._
 
 El servidor tiene un sistema de **cajas de recompensas** que se abren con llaves especiales. Las cajas están físicamente en `/warp cajas`. Cada caja tiene su propia tabla de premios, desde materiales comunes hasta ítems exclusivos del servidor.
 
@@ -240,7 +240,7 @@ Drops: Llaves Mapu, Lafken, Wenumapu, Netherite — Manzana Dorada — Diamante 
 ***
 
 {% hint style="info" %}
-Todas las cajas se abren en `/warp cajas`. Las llaves de los bosses se obtienen al derrotar a los jefes correspondientes. Las llaves de las cajas de progresión se pueden encontrar en otras cajas o como drop de mobs de las dungeons. La **Llave Parkour** se gana en los [parkours cortos](parkours.md) y la **Llave Navidad** en el Pase de Batalla, los parkours y la tienda (ver [Navidad](eventos/navidad.md)).
+Todas las cajas se abren en `/warp cajas`. Las llaves de los bosses se obtienen al derrotar a los jefes correspondientes. Las llaves de las cajas de progresión se pueden encontrar en otras cajas o como drop de mobs de las dungeons. La **Llave Parkour** se gana en los [parkours cortos](parkours.md) y la **Llave Navidad** en el Pase de Batalla, los parkours, la tienda, la [Piñata Navideña](eventos/pinata.md) y al derrotar al [Grinch](eventos/grinch.md) (ver [Navidad](eventos/navidad.md)).
 {% endhint %}
 
 ***

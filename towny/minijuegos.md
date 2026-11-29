@@ -1,6 +1,6 @@
 # 🎮 Mini-juegos
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
 Mapucraft cuenta con varios mini-juegos disponibles para toda la comunidad. Están en la zona de ocio accesible desde el spawn principal o mediante `/warps` (→ [lista de warps](../el-servidor/warps.md)).
 
@@ -8,11 +8,13 @@ Mapucraft cuenta con varios mini-juegos disponibles para toda la comunidad. Est�
 
 | Juego | Cómo se juega | Página |
 |---|---|---|
+| ⚽ **Fútbol** | Rojo contra azul en la cancha BetoStadio, con práctica, estadísticas y top semanal (`/futbol`) | [Fútbol](futbol.md) |
 | 🥋 **Sumo** | Duelos de empujones 1v1 y torneos, con apuestas opcionales y de espectador (`/sumo`, `/warp sumo`) | [Sumo](sumo.md) |
 | 🧗 **Parkours cortos** | 4 parkours con cronómetro y premios semanales (`/mpk lobby`) | [Parkours cortos](parkours.md) |
 | 🎟️ **Bingo Diario** | Un cartón nuevo cada día: entrega ítems y gana dinero (`/bingo`) | [Bingo Diario](bingo-diario.md) |
-| 🎉 **Bingo de Eventos** | Bingo masivo con tómbola organizado por el staff (`/bingoevento`) | [Bingo de Eventos](bingo-evento.md) |
+| 🎉 **Bingo de Eventos** | Bingo masivo con tómbola organizado por el staff, a veces **gratis** (`/bingoevento`) | [Bingo de Eventos](bingo-evento.md) |
 | 💬 **Juegos del chat** | Un reto rápido en el chat cada 10 minutos | [Juegos del chat](chatgames.md) |
+| 🎲 **Sorteos** | Sorteos del staff entre los jugadores conectados (`/sorteo unirme`) | [Sorteos](sorteos.md) |
 | 🎰 **Lotería** | Sorteos a las 14:00 y 21:00 (`/loteria`) | [Lotería](loteria.md) |
 | 🪙 **CoinFlip** | Lanza una moneda contra otro jugador, 50/50 (`/cf`) | [CoinFlip](coinflip.md) |
 

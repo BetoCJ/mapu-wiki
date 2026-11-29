@@ -1,6 +1,6 @@
 # ⚔️ KOTH — MapuKoth
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
 El **MapuKoth** (King of the Hill) es un evento PvP donde los jugadores compiten por acumular la mayor cantidad de puntos controlando una zona. ¡El que más tiempo aguante en el punto, gana!
 
@@ -42,6 +42,18 @@ Durante el evento, la barra de jefe y el marcador lateral muestran en tiempo rea
 | 🥉 3° lugar | 1x Llave Netherite |
 
 Las llaves se usan en las cajas de recompensas del servidor para obtener ítems exclusivos.
+
+***
+
+## 🆕 KOTH renovado: AxKoth 3.0 *(29 de noviembre)*
+
+El KOTH se actualizó a la versión **3.0** de su plugin, con estos cambios para ti:
+
+* **Premios renovados**, con mensajes más claros.
+* **Premios guardados:** si estabas desconectado cuando terminó la ronda, tu premio **queda guardado hasta 7 días** para que lo cobres al volver.
+* Al ganar se **anuncia al último jugador que realmente capturó** por su equipo y se muestra la **tabla de posiciones** de la ronda.
+* **Menos errores** al capturar la zona.
+* El equilibrio del **KOTH justo** (penalizaciones por victorias y rachas, más abajo) se mantiene igual.
 
 ***
 

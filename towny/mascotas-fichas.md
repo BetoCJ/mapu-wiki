@@ -12,17 +12,15 @@ Para ver qué hace cada árbol (daño, vida, faro, montura, mochila…) con sus 
 ***
 
 <!-- AUTO:inicio mascotas-fichas -->
-Hay **200 mascotas especiales** a la venta.
+Hay **184 mascotas especiales** a la venta.
 
-## Comunes · 120 MapuPoints (39)
+## Comunes · 120 MapuPoints (32)
 
 Vida base de 10 a 22 puntos.
 
 | Mascota | Vida | Velocidad | Vuela | Come | Árbol inicial | Ascensiones |
 |---|---:|---:|:---:|---|---|---|
 | **Búho Nevado** | 14 | 0.35 | Sí | pollo, conejo | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Imitación, ✦ Aliento Glacial |
-| **Chibi Diablillo** | 22 | 0.35 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
-| **Chibi Espantapájaros** | 22 | 0.35 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
 | **Chibi Frankenstein** | 22 | 0.35 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
 | **Chibi Momia** | 22 | 0.35 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
 | **Cubee Cangrejo Caramelo** | 16 | 0.33 | No | azúcar, galleta | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Festín Dulce |
@@ -34,16 +32,12 @@ Vida base de 10 a 22 puntos.
 | **Cubee Serpiente Cupcake** | 16 | 0.33 | No | azúcar, galleta | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Festín Dulce |
 | **Cubee Tiburón Croissant** | 16 | 0.33 | No | azúcar, galleta | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Festín Dulce |
 | **Flinx** | 14 | 0.33 | No | bacalao | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
-| **Flor Sanadora** | 18 | 0.32 | No | harina de hueso | Travieso / Guardián de la Tierra / Viajero de la Tierra | Amenaza, Custodio de la Tierra, Explorador de la Tierra · ✦ Salto Felino, ✦ Raíz Viva |
 | **Gato Bombay** | 16 | 0.35 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
 | **Gato Europeo** | 16 | 0.35 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
 | **Gato Fold Escocés** | 16 | 0.35 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
 | **Gato Maine Coon** | 18 | 0.35 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
 | **Gato Munchkin** | 16 | 0.35 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
 | **Gato Siamés** | 16 | 0.35 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Sigilo Felino |
-| **Globo Alma del Enterrador** | 10 | 0.34 | Sí | bayas luminosas | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
-| **Globo Araña** | 10 | 0.34 | Sí | ojo de araña | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
-| **Globo Brujo Calabaza** | 10 | 0.34 | Sí | pastel de calabaza | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
 | **Globo Búho** | 10 | 0.34 | Sí | bayas dulces | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
 | **Globo Conejo** | 10 | 0.34 | Sí | bayas dulces | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
 | **Globo Guepardo** | 10 | 0.34 | Sí | bayas dulces | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
@@ -51,16 +45,15 @@ Vida base de 10 a 22 puntos.
 | **Globo Ratón** | 10 | 0.34 | Sí | bayas dulces | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
 | **Globo Zorro** | 10 | 0.34 | Sí | bayas dulces | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Compañía Flotante |
 | **Gremlin Nevado** | 18 | 0.35 | No | bayas dulces, galleta | Travieso / Guardián de la Tierra / Viajero de la Tierra | Amenaza, Custodio de la Tierra, Explorador de la Tierra · ✦ Salto Felino, ✦ Aliento Glacial |
-| **Marioneta Calabaza Mini** | 22 | 0.35 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
 | **Pingüino** | 12 | 0.3 | No | bacalao, salmón | Compañero / Guardián de la Tierra / Viajero de la Tierra | Vínculo, Custodio de la Tierra, Explorador de la Tierra · ✦ Caída de Pluma, ✦ Aliento Glacial |
-| **Robot Bruno** | 22 | 0.35 | No | lingote de hierro | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Blindaje Mecánico |
-| **Robot Cowbot** | 22 | 0.35 | No | lingote de hierro | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Blindaje Mecánico |
 | **Robot Data** | 22 | 0.35 | No | polvo de redstone | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Blindaje Mecánico |
 | **Robot Long Bottom** | 22 | 0.35 | No | lingote de hierro | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Blindaje Mecánico |
+| **Sift Blub** | 22 | 0.34 | No | kelp | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
+| **Sift Seedling** | 22 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 | **Snoopy** | 22 | 0.35 | No | galleta | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada |
 | **Sprout** | 22 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 
-## Raras · 250 MapuPoints (51)
+## Raras · 250 MapuPoints (45)
 
 Vida base de 14 a 38 puntos.
 
@@ -75,14 +68,12 @@ Vida base de 14 a 38 puntos.
 | **Eevee Playa** | 38 | 0.34 | No | carne de vaca, cordero | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Instinto Evolutivo |
 | **Elemental Ancestral** | 30 | 0.34 | No | manzana | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 | **Elemental de Agua** | 30 | 0.34 | No | bacalao, salmón | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Marea Viva |
-| **Fuego Fatuo** | 18 | 0.36 | Sí | bayas luminosas | Travieso / Guardián del Cielo / Viajero del Cielo | Amenaza, Custodio del Cielo, Explorador del Cielo · ✦ Melodía, ✦ Llama Ardiente |
 | **Gato Caído** | 20 | 0.35 | No | carne podrida | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Velo de Sombras |
 | **Gato de Fuego** | 24 | 0.35 | No | polvo de blaze, bacalao | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Siete Vidas, ✦ Llama Ardiente |
 | **Jabalí Domado** | 28 | 0.32 | No | zanahoria, hongo marrón | Compañero / Guardián de la Tierra / Viajero de la Tierra | Vínculo, Custodio de la Tierra, Explorador de la Tierra · ✦ Tras la Zanahoria, ✦ Fuerza de la Tierra |
 | **Knuckles** | 24 | 0.38 | No | manzana | Travieso / Guardián de la Tierra / Viajero de la Tierra | Amenaza, Custodio de la Tierra, Explorador de la Tierra · ✦ Salto Felino, ✦ Espíritu de Combate |
 | **Lagarto Acuático** | 34 | 0.36 | No | pollo, bacalao | Compañero / Guardián de la Tierra / Viajero de la Tierra | ✦ Marea Viva |
 | **Lagarto de Lava** | 34 | 0.36 | No | pollo, carne de vaca | Compañero / Guardián de la Tierra / Viajero de la Tierra | ✦ Llama Ardiente |
-| **Marioneta Calabaza** | 30 | 0.34 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
 | **Mega Aerodáctilo** | 32 | 0.34 | Sí | carne de vaca, bacalao | Compañero / Guardián del Cielo / Viajero del Cielo | Vínculo, Custodio del Cielo, Explorador del Cielo · ✦ Transbordador Celeste, ✦ Señor del Cielo |
 | **Mega Ampharos** | 38 | 0.34 | No | carne de vaca, cordero | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Furia de Tormenta |
 | **Mega Beedrill** | 32 | 0.34 | Sí | carne de vaca, bacalao | Compañero / Guardián del Cielo / Viajero del Cielo | Vínculo, Custodio del Cielo, Explorador del Cielo · ✦ Transbordador Celeste, ✦ Aguijón del Enjambre |
@@ -104,21 +95,17 @@ Vida base de 14 a 38 puntos.
 | **Robot Bailarín** | 24 | 0.35 | No | polvo de redstone | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Blindaje Mecánico |
 | **Robot Magnético** | 26 | 0.34 | No | lingote de hierro | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Furia de Tormenta |
 | **Rouge** | 20 | 0.4 | No | manzana | Travieso / Guardián de la Tierra / Viajero de la Tierra | Amenaza, Custodio de la Tierra, Explorador de la Tierra · ✦ Salto Felino, ✦ Espíritu de Combate |
-| **Sabueso Calabaza** | 30 | 0.35 | No | pastel de calabaza | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Cosecha Maldita |
-| **Semillita** | 26 | 0.34 | No | harina de hueso, semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
+| **Sift Pollinator** | 26 | 0.36 | No | bayas dulces | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 | **Smilodon de la Sabana** | 36 | 0.4 | No | carne de vaca, pollo | Compañero / Guardián de la Tierra / Viajero de la Tierra | ✦ Colmillo de Sable |
 | **Snoopy Malvado** | 30 | 0.35 | No | galleta | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Velo de Sombras |
 | **Sonic** | 22 | 0.42 | No | manzana dorada, manzana | Travieso / Guardián de la Tierra / Viajero de la Tierra | Amenaza, Custodio de la Tierra, Explorador de la Tierra · ✦ Salto Felino, ✦ Velocidad Supersónica |
-| **Sprout Anciano** | 24 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
-| **Sprout de Cosecha** | 24 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
-| **Sprout Florecido** | 24 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 | **Sprout Rex** | 24 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 | **Tails** | 20 | 0.4 | No | manzana | Travieso / Guardián de la Tierra / Viajero de la Tierra | Amenaza, Custodio de la Tierra, Explorador de la Tierra · ✦ Salto Felino, ✦ Velocidad Supersónica |
 | **Trevius Mini** | 30 | 0.34 | No | carne de vaca, manzana | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Fuerza de la Tierra |
 | **Wendigo Navideño** | 28 | 0.34 | No | carne de vaca, cordero | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Aliento Glacial |
 | **Yak Nevado** | 36 | 0.3 | No | trigo, bloque de heno | Compañero / Guardián de la Tierra / Viajero de la Tierra | Vínculo, Custodio de la Tierra, Explorador de la Tierra · ✦ Escupitajo Veloz, ✦ Aliento Glacial |
 
-## Épicas · 450 MapuPoints (56)
+## Épicas · 450 MapuPoints (53)
 
 Vida base de 24 a 50 puntos.
 
@@ -175,9 +162,6 @@ Vida base de 24 a 50 puntos.
 | **Smilodon de Medianoche** | 46 | 0.41 | No | carne de vaca, pollo | Compañero / Guardián de la Tierra / Viajero de la Tierra | ✦ Colmillo de Sable |
 | **Smilodon Ártico** | 46 | 0.41 | No | carne de vaca, pollo | Compañero / Guardián de la Tierra / Viajero de la Tierra | ✦ Colmillo de Sable |
 | **Sprout Espectral** | 26 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
-| **Sprout Rex Anciano** | 26 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
-| **Sprout Rex de Cosecha** | 26 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
-| **Sprout Rex Florecido** | 26 | 0.35 | No | semillas de trigo | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Raíz Viva |
 | **Unicornio** | 40 | 0.42 | No | manzana, azúcar | Compañero / Guardián de la Tierra / Viajero de la Tierra | Vínculo, Custodio de la Tierra, Explorador de la Tierra · ✦ Galope, ✦ Luz Sanadora |
 | **Warden Mini** | 40 | 0.33 | No | sculk | Depredador / Guardián de la Tierra / Viajero de la Tierra | Depredador Supremo, Custodio de la Tierra, Explorador de la Tierra · ✦ Táctica de Manada, ✦ Velo de Sombras |
 

@@ -1,8 +1,8 @@
 # 🎉 Bingo de Eventos
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
-El **Bingo de Eventos** es un bingo masivo que organiza el staff. Compras cartones con dinero del juego, una **tómbola canta las bolas en el chat** y el servidor revisa las figuras y paga solo a los ganadores.
+El **Bingo de Eventos** es un bingo masivo que organiza el staff. Compras cartones con dinero del juego (o, en los eventos **gratis**, los recibes sin pagar), una **tómbola canta las bolas en el chat** y el servidor revisa las figuras y paga solo a los ganadores.
 
 {% hint style="info" %}
 Los eventos de bingo los crea y anuncia el staff: fecha, precio del cartón y premios cambian en cada evento. Atento al chat y al [Discord](https://discord.gg/YDJKpgEU3m).
@@ -20,11 +20,22 @@ Los eventos de bingo los crea y anuncia el staff: fecha, precio del cartón y pr
 
 ***
 
+## 🆓 Eventos gratis *(desde el 29 de noviembre)*
+
+El staff ahora puede abrir un bingo **gratuito**:
+
+* Al **abrir el evento**, todos los jugadores conectados reciben **10 cartones sin pagar**. Quien entra al servidor después, mientras el evento sigue abierto, también los recibe.
+* En un evento gratis el cartón cuesta **$0**: el botón *Comprar* solo te entrega los cartones que te falten, y no hay devoluciones ni reembolsos.
+* Los premios son **ítems, dinero o comandos del staff** (no hay pozo de dinero que repartir).
+* Se anuncian igual que cualquier otro evento: atento al chat y al [Discord](https://discord.gg/YDJKpgEU3m).
+
+***
+
 ## ℹ️ Datos generales
 
 | | |
 |---|---|
-| **Precio del cartón** | Lo define cada evento (valor inicial de un evento nuevo: $1.000) |
+| **Precio del cartón** | Lo define cada evento ($0 en los eventos gratis; valor inicial de un evento nuevo de pago: $1.000) |
 | **Cartones por jugador** | Lo define cada evento (valor inicial: 10) |
 | **Tipo de cartón** | 75 bolas (B-I-N-G-O, 5×5) o 90 bolas (3×9 clásico), según el evento |
 | **Mínimo de compradores** | 2 jugadores distintos; si no se juntan, se devuelve el 100 % |
@@ -59,4 +70,4 @@ Sí, conviene estar conectado para seguir la tómbola; las bolas se anuncian a l
 
 ***
 
-→ Ver también: [Bingo Diario](bingo-diario.md) · [Lotería](loteria.md)
+→ Ver también: [Bingo Diario](bingo-diario.md) · [Sorteos](sorteos.md) · [Lotería](loteria.md)

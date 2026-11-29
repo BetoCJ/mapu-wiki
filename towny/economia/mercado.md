@@ -10,7 +10,14 @@ Abajo tienes el precio **base** de cada ítem. Úsalo como referencia: el precio
 * Se repararon **18 ítems** que aparecían en los menús sin precio (lingotes, estrella del Nether, caparazón de shulker, casco de tortuga, troncos del Nether, polvo de piedra luminosa, lámpara de redstone, TNT, dispensador, pistón y otros).
 * Llegó **variedad de redstone**: antorcha de redstone, repetidor, comparador, observador, tolva, dispensador, soltador, pistón y pistón pegajoso, palanca, gancho de cuerda trampa, diana, sensor de luz solar y vara del rayo. Su precio va ligado al material que cuesta fabricarlos, así que comprar, craftear y revender no deja ganancia.
 
-La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus precios en `/market`.
+{% endhint %}
+
+{% hint style="success" %}
+**Novedad del 29 de noviembre, categoría «El Fin»** *(sugerencia de un jugador)*:
+* La **Vara del End** ya se vende en el mercado (decoración), a precio bajo.
+* La **Piedra del End** bajó mucho de precio, junto a sus variantes: ladrillos, losas, escaleras y muros de piedra del End.
+
+Los precios de las variantes de la piedra del End se ven en `/market`.
 {% endhint %}
 
 ***
@@ -28,6 +35,7 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | ↳ Losas de piedra | $0.03 |
 | ↳ Escaleras de piedra | $0.08 |
 | ↳ Cobblestone Wall | $0.05 |
+| ↳ Palanca | $0.05 |
 | Stone | $0.20 |
 | ↳ Stone Stairs | $0.30 |
 | ↳ Stone Slab | $0.10 |
@@ -88,7 +96,13 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | ↳ Cuarzo liso | $160 |
 | ↳ Quartz Stairs | $240 |
 | ↳ Quartz Slab | $80.00 |
+| ↳ Comparator | $124 |
+| ↳ Observer | $46.00 |
+| ↳ Detector de luz solar | $122 |
 | Soul Sand | $5.00 |
+| Crimson Stem | $1.00 |
+| Warped Stem | $1.00 |
+| Polvo de piedra luminosa | $1.50 |
 | Shroomlight | $25.00 |
 | Netherroca | $0.20 |
 | Micelio carmesí | $1.50 |
@@ -98,16 +112,20 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | Enredaderas retorcidas | $1.00 |
 | Brotes del Nether | $0.50 |
 | Piedra luminosa | $6.00 |
+| ↳ Polvo de piedra luminosa | $1.50 |
+| ↳ Lámpara de redstone | $14.40 |
 | Basalto liso | $0.40 |
 
 ### El Fin
 
 | Ítem | Precio base |
 |---|---|
-| End Stone | $10.00 |
+| End Stone | $1.50 |
+| End Rod | $5.00 |
 | Purpur Block | $15.00 |
 | ↳ Purpur Stairs | $22.50 |
 | ↳ Purpur Slab | $7.50 |
+| Shulker Shell | $90.00 |
 | Ender Pearl | $0.70 |
 | Chorus Fruit | $80.00 |
 
@@ -138,6 +156,8 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | ↳ Prismarine Stairs | $60.00 |
 | ↳ Prismarine Slab | $20.00 |
 | Prismarine Crystals | $15.00 |
+| Ink Sac | $4.00 |
+| Glow Ink Sac | $12.00 |
 | Cod | $5.00 |
 | Tropical Fish | $10.00 |
 | Salmon | $10.00 |
@@ -164,6 +184,29 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 |---|---|
 | Redstone | $2.00 |
 | ↳ Redstone Block | $18.00 |
+| ↳ Redstone Torch | $2.00 |
+| ↳ Note Block | $2.00 |
+| ↳ Dispenser | $2.40 |
+| ↳ Dropper | $2.40 |
+| ↳ Repeater | $6.80 |
+| Redstone Block | $18.00 |
+| Redstone Torch | $2.00 |
+| Lámpara de redstone | $14.40 |
+| Tnt | $102 |
+| Dispenser | $2.40 |
+| Dropper | $2.40 |
+| Piston | $8.75 |
+| Sticky Piston | $28.75 |
+| Repeater | $6.80 |
+| Comparator | $124 |
+| Observer | $46.00 |
+| Hopper | $32.50 |
+| Palanca | $0.05 |
+| Note Block | $2.00 |
+| Tripwire Hook | $6.50 |
+| Blanco de tiro | $31.20 |
+| Detector de luz solar | $122 |
+| Lightning Rod | $15.00 |
 | Sculk Sensor | $40.00 |
 
 ### En los bosques
@@ -194,6 +237,7 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | String | $5.00 |
 | Spider Eye | $8.00 |
 | Gunpowder | $20.00 |
+| ↳ Tnt | $102 |
 | Phantom Membrane | $10.00 |
 | Feather | $9.00 |
 | Slime Ball | $20.00 |
@@ -202,7 +246,9 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 
 | Ítem | Precio base |
 |---|---|
+| Nether Star | $650 |
 | Golden Apple | $100 |
+| Turtle Helmet | $45.00 |
 | Blaze Rod | $30.00 |
 
 ### Combustible
@@ -217,7 +263,14 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | Ítem | Precio base |
 |---|---|
 | Raw Iron | $5.00 |
+| ↳ Iron Ingot | $6.50 |
+| ↳ Tripwire Hook | $6.50 |
+| ↳ Hopper | $32.50 |
+| ↳ Piston | $8.75 |
+| ↳ Sticky Piston | $28.75 |
+| Iron Ingot | $6.50 |
 | Copper Ingot | $5.00 |
+| ↳ Lightning Rod | $15.00 |
 | Brick | $20.00 |
 | ↳ Bricks | $80.00 |
 | ↳ Brick Stairs | $120 |
@@ -241,6 +294,7 @@ La tabla de abajo todavía no muestra los ítems nuevos de redstone: mira sus pr
 | Beetroot | $0.80 |
 | Wheat | $0.80 |
 | ↳ Hay Block | $7.20 |
+| ↳ Blanco de tiro | $31.20 |
 | Pumpkin | $8.00 |
 | Melon | $7.00 |
 | ↳ Melon Slice | $0.78 |

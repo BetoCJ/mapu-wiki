@@ -227,7 +227,39 @@ embeds:
     modo: towny
     comandos:
       - name: "/vote"
-        descripcion: "vota cada día: premios y la Piñata al llegar a 40 votos"
+        descripcion: "vota cada día: premios, la Piñata cada 40 votos y el Grinch cada 100"
+        permiso: "todos"
+        modo: towny
+      - name: "/futbol"
+        descripcion: "fútbol rojo vs azul: menú de canchas, práctica, top y stats"
+        permiso: "todos"
+        modo: towny
+      - name: "/sumo"
+        descripcion: "duelos de sumo, torneos, apuestas y ranking"
+        permiso: "todos"
+        modo: towny
+      - name: "/bingo"
+        descripcion: "Bingo Diario: cartón nuevo cada día a las 07:30"
+        permiso: "todos"
+        modo: towny
+      - name: "/bingoevento"
+        descripcion: "Bingo de Eventos del staff (a veces gratis)"
+        permiso: "todos"
+        modo: towny
+      - name: "/sorteo unirme"
+        descripcion: "participa en un sorteo del staff (/sorteo estado, /sorteo reclamar)"
+        permiso: "todos"
+        modo: towny
+      - name: "/amigosecreto"
+        descripcion: "Amigo Secreto: sorteo 12/12, regalos se entregan el 24/12"
+        permiso: "todos"
+        modo: towny
+      - name: "/adviento"
+        descripcion: "Calendario de Adviento (diciembre)"
+        permiso: "todos"
+        modo: towny
+      - name: "/mapupinata estado"
+        descripcion: "votos que faltan y premios de piñata pendientes (/mapupinata reclamar)"
         permiso: "todos"
         modo: towny
       - name: "/warp koth"
@@ -327,7 +359,7 @@ embeds:
         permiso: "todos"
         modo: towny
       - name: "/mascotasespeciales"
-        descripcion: "tienda de 134 mascotas con modelo 3D (se pagan con MapuPoints)"
+        descripcion: "tienda de 184 mascotas con modelo 3D (se pagan con MapuPoints)"
         permiso: "todos"
         modo: towny
       - name: "/mapucraft"
@@ -343,7 +375,7 @@ embeds:
         permiso: "todos"
         modo: towny
       - name: "/warp afk"
-        descripcion: "2 MapuPoints por hora estando AFK"
+        descripcion: "2 MapuPoints por cada 60 minutos seguidos en la zona AFK"
         permiso: "todos"
         modo: towny
       - name: "/warp tops"

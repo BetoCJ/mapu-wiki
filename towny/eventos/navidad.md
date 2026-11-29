@@ -1,8 +1,8 @@
 # 🎄 Navidad y Calendario de Adviento
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
-En diciembre Mapucraft tiene un **Calendario de Adviento** con un premio por día, la **Caja Navidad** y el [Amigo Secreto](amigo-secreto.md).
+En diciembre Mapucraft tiene un **Calendario de Adviento** con un premio por día, la **Caja Navidad**, el jefe de evento [El Grinch](grinch.md), la **Piñata Navideña** y el [Amigo Secreto](amigo-secreto.md).
 
 ***
 
@@ -41,10 +41,17 @@ Los premios de cada día los pone el staff. Si una puerta dice que aún no tiene
 
 La **Caja Navidad** se abre con la **Llave Navidad** en `/warp cajas`. Tiene 42 premios con armas, armaduras y cosméticos navideños. Mira la tabla completa en [Cajas y Llaves](../cajas.md).
 
-Llaves de Navidad se consiguen, por ejemplo, en las recompensas del [Pase de Batalla](../battlepass.md), en los premios semanales del top de los [parkours cortos](../parkours.md) y en la tienda.
+Llaves de Navidad se consiguen, por ejemplo, en las recompensas del [Pase de Batalla](../battlepass.md), en los premios semanales del top de los [parkours cortos](../parkours.md), al derrotar al [Grinch](grinch.md) y en la tienda.
+
+***
+
+## 🎅 El Grinch y la Piñata Navideña
+
+* **[El Grinch](grinch.md)**: jefe de evento que aparece en las Dungeons **cada 100 votos** y deja la **Llave Navidad** a quienes lo derrotan.
+* **[Piñata Navideña](pinata.md)**: un tipo especial de piñata que solo puede salir del **1 de diciembre al 6 de enero**, con la llave de la Caja Navidad.
 
 ***
 
 ## 🎁 Amigo Secreto
 
-Inscríbete con `/amigosecreto` antes del **12 de diciembre**. → [Ver Amigo Secreto](amigo-secreto.md)
+Inscríbete con `/amigosecreto` antes del **12 de diciembre**; los regalos se entregan el **24 de diciembre**. → [Ver Amigo Secreto](amigo-secreto.md)

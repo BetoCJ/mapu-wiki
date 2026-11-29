@@ -1,5 +1,9 @@
 # 🔆 Efectos de baliza (beacon) de las mascotas
 
+{% hint style="warning" %}
+Esta lista se hizo con la configuración del **8 de noviembre**. El **28 de noviembre** se rediseñaron los árboles de habilidades de las mascotas (hay auras y niveles nuevos), así que los niveles de abajo pueden haber cambiado. Para los números actuales de cada rama mira los [árboles de habilidades](mascotas-arboles.md) (busca «Faro»).
+{% endhint %}
+
 Algunas mascotas tienen la habilidad **Beacon (baliza)**: dan efectos de poción a su dueño y a los jugadores cercanos, como una baliza. El número entre paréntesis es el **nivel de la mascota** en el que se desbloquea el efecto. (Datos tomados de la configuración de producción de MyPet.)
 
 ## Resistencia

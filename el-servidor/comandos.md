@@ -90,7 +90,15 @@ Esta es la lista de comandos del servidor y del bot de Discord. Los lugares a lo
 
 | Comando | Descripción | Quién puede | Modo |
 |---|---|---|---|
-| `/vote` | vota cada día: premios y la Piñata al llegar a 40 votos | Todos | Towny |
+| `/vote` | vota cada día: premios, la Piñata cada 40 votos y el Grinch cada 100 | Todos | Towny |
+| `/futbol` | fútbol rojo vs azul: menú de canchas, práctica, top y stats | Todos | Towny |
+| `/sumo` | duelos de sumo, torneos, apuestas y ranking | Todos | Towny |
+| `/bingo` | Bingo Diario: cartón nuevo cada día a las 07:30 | Todos | Towny |
+| `/bingoevento` | Bingo de Eventos del staff (a veces gratis) | Todos | Towny |
+| `/sorteo unirme` | participa en un sorteo del staff (/sorteo estado, /sorteo reclamar) | Todos | Towny |
+| `/amigosecreto` | Amigo Secreto: sorteo 12/12, regalos se entregan el 24/12 | Todos | Towny |
+| `/adviento` | Calendario de Adviento (diciembre) | Todos | Towny |
+| `/mapupinata estado` | votos que faltan y premios de piñata pendientes (/mapupinata reclamar) | Todos | Towny |
 | `/warp koth` | KOTH cada 4 horas: domina la zona | Todos | Towny |
 | `/warp dungeons` | dungeons con jefes y recompensas | Todos | Towny |
 | `/warp cajas` | abre tus llaves | Todos | Towny |
@@ -115,11 +123,11 @@ Esta es la lista de comandos del servidor y del bot de Discord. Los lugares a lo
 | `/pp` | partículas | Todos | Towny |
 | `/skin <nombre>` | cambia tu skin | Todos | Towny |
 | `/petcapturehelper` | cómo capturar mascotas | Todos | Towny |
-| `/mascotasespeciales` | tienda de 200 mascotas con modelo 3D (se pagan con MapuPoints) | Todos | Towny |
+| `/mascotasespeciales` | tienda de 184 mascotas con modelo 3D (se pagan con MapuPoints) | Todos | Towny |
 | `/mapucraft` | menú de MapuCore: modelos, materiales, nombre, lore, spawners, llaves y claims | Todos | Towny |
 | `/modelo` | aplica o quita un modelo custom de un ítem | Todos | Towny |
 | `/materiales` | elige un material de construcción y recibe una shulker llena | Todos | Towny |
-| `/warp afk` | 2 MapuPoints por hora estando AFK | Todos | Towny |
+| `/warp afk` | 2 MapuPoints por cada 60 minutos seguidos en la zona AFK | Todos | Towny |
 | `/warp tops` | los mejores jugadores | Todos | Towny |
 
 ### 🛠️ Utilidades

@@ -8,6 +8,10 @@ Tu mascota sube de nivel y desbloquea **habilidades** a través de su **árbol d
 
 Además, las mascotas más raras tienen **más vida base** y todas muestran su **nivel** sobre la cabeza.
 
+**Qué conserva tu mascota al ascender:** la **mochila** (mínimo 3 filas en las ramas de familia y de especie), la **recolección**, los **comportamientos** (`/pb`) y el **control** con la correa. Un ascenso nunca te quita la mochila ni su contenido.
+
+**Cada rama tiene hitos propios** entre los niveles 20 y 100 (los avisa en el chat): auras de **Faro** que dan efectos a ti y a tu grupo, **Olfato** que desentierra objetos propios de la familia, **Escalada**, **Camuflaje** y más. Para ver todo el detalle de cada rama con sus números, mira [Árboles de habilidades](mascotas-arboles.md).
+
 ***
 
 ## 🧬 Familias
@@ -17,26 +21,26 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 
 | Familia | Mascotas | Habilidad mítica (nv. 50) |
 |---|---|---|
-| **✦ Llama Ardiente** | Caballo de Magma, Cubee Dragón de Fuego, Dragón Rojo, Fuego Fatuo, Fénix, Fénix de Fuego, Gato de Fuego, Guardián del Nether, Gólem de Magma, Lagarto de Lava, Mega Blaziken, Mega Charizard X, Wyvern Infernal | ✦ Llama Eterna |
+| **✦ Llama Ardiente** | Caballo de Magma, Cubee Dragón de Fuego, Dragón Rojo, Fénix, Fénix de Fuego, Gato de Fuego, Guardián del Nether, Gólem de Magma, Lagarto de Lava, Mega Blaziken, Mega Charizard X, Wyvern Infernal | ✦ Llama Eterna |
 | **✦ Aliento Glacial** | Búho Nevado, Caballo Glacial, Cabra de Escarcha, Cubee Dragón de Hielo, Elemental de Hielo, Gremlin Nevado, Murciélago Nevado, Papá Noel, Pingüino, Rana Permafrost, Reno Navideño, Wendigo Navideño, Yak Nevado | ✦ Invierno Eterno |
-| **✦ Raíz Viva** | Cubee Dragón de la Naturaleza, Dragón Verde, Elemental Ancestral, Elemental del Bosque, Flor Sanadora, Lobo Maderero, Mega Sceptile, Mega Venusaur, Rana Real, Rana Verde, Semillita, Sprout, Sprout Anciano, Sprout de Cosecha, Sprout Espectral, Sprout Florecido, Sprout Rex, Sprout Rex Anciano, Sprout Rex de Cosecha, Sprout Rex Espectral, Sprout Rex Florecido | ✦ Bosque Eterno |
+| **✦ Raíz Viva** | Cubee Dragón de la Naturaleza, Dragón Verde, Elemental Ancestral, Elemental del Bosque, Lobo Maderero, Mega Sceptile, Mega Venusaur, Rana Real, Rana Verde, Sift Blub, Sift Pollinator, Sift Seedling, Sprout, Sprout Espectral, Sprout Rex, Sprout Rex Espectral | ✦ Bosque Eterno |
 | **✦ Furia de Tormenta** | Cubee Dragón del Aire, Fénix del Trueno, Lobo-Halcón Tormenta, Mega Ampharos, Pikachu Playa, Robot Magnético | ✦ Tormenta Perfecta |
 | **✦ Velo de Sombras** | Caballero de la Muerte, Cubee Bruja Gótica, Cubee Brujo Esqueleto, Cubee Dragón de la Oscuridad, Cubee Escritor de la Muerte, Cubee Gato de Ébano, Cubee Tejedor de Almas, Dragón Warden, Dunkle, Dunkle Gigante, Elemental Oscuro, Fantasma del End, Fantasma Espectral, Fénix de Llama Oscura, Gato Caído, Hechicero del End, Lobo-Halcón Caído, Lobo-Halcón Luna Llena, Mega Gengar, Segador, Shadow, Snoopy Malvado, Warden Mini, Wyvern del End, Wyvern No-Muerto | ✦ Noche Eterna |
 | **✦ Luz Sanadora** | Amy, Cubee Dragón de Luz, Dragón Dorado, Fénix de Luz, Mega Diancie, Super Sonic, Unicornio | ✦ Amanecer |
 | **✦ Fuerza de la Tierra** | Caballo Espartano, Capibara, Cubee Dragón de Tierra, Gólem Arcano, Gólem Corrupto, Gólem de Piedra Azul, Gólem Real, Jabalí Domado, King Oondasta, Mega Garchomp, Mega Swampert, Mini Rex, Trevius Mini | ✦ Corazón de Montaña |
-| **✦ Blindaje Mecánico** | Cubee Cyborg Destructor, Mega Metagross, Mega Scizor, Mega Steelix, Robot Bailarín, Robot Bruno, Robot Cowbot, Robot Data, Robot Long Bottom | ✦ Núcleo Supremo |
+| **✦ Blindaje Mecánico** | Cubee Cyborg Destructor, Mega Metagross, Mega Scizor, Mega Steelix, Robot Bailarín, Robot Data, Robot Long Bottom | ✦ Núcleo Supremo |
 | **✦ Mente Psíquica** | Cubee Anti-Mago, Kitsune, Mega Alakazam, Mega Gallade, Mega Gardevoir, Mega Latios, Mega Mewtwo Y | ✦ Conciencia Absoluta |
 | **✦ Espíritu de Combate** | Caballero Calabaza, Cubee León del Pecado, Cubee Maestro Doble Espada, Knuckles, Mega Lucario, Rouge | ✦ Maestro del Combate |
 | **✦ Sangre de Dragón** | Cubee Dragón Galáctico, Dragón Azul, Dragón del Desierto, Dragón del Nether, Dragón Eterno, Dragón Glacial, Dragón Sculk, Mega Rayquaza, Mega Salamence, Wyvern Verde | ✦ Señor de los Dragones |
 | **✦ Señor del Cielo** | Bebé Tiburón, Conejo Alado, Grifo, Lobo-Halcón Feroz, Mega Aerodáctilo, Mega Pidgeot, Pegaso | ✦ Alas del Amanecer |
 | **✦ Festín Dulce** | Cubee Cangrejo Caramelo, Cubee Donut, Cubee Jabalí Galleta, Cubee Macaron, Cubee Malvavisco, Cubee Osito de Gominola, Cubee Serpiente Cupcake, Cubee Tiburón Croissant | — |
-| **✦ Cosecha Maldita** | Araña Calabaza, Chibi Diablillo, Chibi Espantapájaros, Chibi Frankenstein, Chibi Momia, Marioneta Calabaza, Marioneta Calabaza Mini, Sabueso Calabaza | — |
+| **✦ Cosecha Maldita** | Araña Calabaza, Chibi Frankenstein, Chibi Momia | — |
 | **✦ Sigilo Felino** | Flinx, Gato Bombay, Gato Europeo, Gato Fold Escocés, Gato Maine Coon, Gato Munchkin, Gato Siamés | — |
 | **✦ Velocidad Supersónica** | Sonic, Tails | — |
 | **✦ Marea Viva** | Elemental de Agua, Lagarto Acuático | — |
 | **✦ Aguijón del Enjambre** | Mega Beedrill, Mega Pinsir | — |
 | **✦ Instinto Evolutivo** | Eevee Gigamax, Eevee Playa, Mega Lopunny | — |
-| **✦ Compañía Flotante** | Globo Alma del Enterrador, Globo Araña, Globo Brujo Calabaza, Globo Búho, Globo Conejo, Globo Guepardo, Globo Mofeta, Globo Ratón, Globo Zorro | — |
+| **✦ Compañía Flotante** | Globo Búho, Globo Conejo, Globo Guepardo, Globo Mofeta, Globo Ratón, Globo Zorro | — |
 | **✦ Nueve Colas** | Kitsune Demoníaco, Kitsune Infernal | ✦ Zorro Celestial |
 | **✦ Corcel Legendario** | Colmillo del Bosque, Colmillo Demoníaco, Colmillo Onírico, Panda Gigante | — |
 | **✦ Furia Oni** | Oni Arquero, Oni Bruto, Oni Miko, Oni Ninja, Oni Samurái | — |
@@ -50,6 +54,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Fuego**: Sus ataques prenden al enemigo
 - **Bolas de fuego**: Dispara llamas a distancia
 - **Vida**: Un cuerpo forjado entre brasas
+- **Espinas**: devuelve parte del daño (nv 80)
+- **Faro**: aura que da Resistencia al fuego, Fuerza (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Llama Eterna** (nivel 50, solo legendarias): Cubee Dragón de Fuego, Fénix, Fénix de Fuego, Mega Charizard X, Wyvern Infernal
 
 ### ✦ Aliento Glacial
@@ -58,6 +66,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Ralentización**: Congela el paso del enemigo
 - **Bolas de nieve**: Dispara nieve a distancia
 - **Armadura**: Piel de escarcha dura
+- **Espinas**: devuelve parte del daño (nv 55)
+- **Faro**: aura que da Resistencia (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Invierno Eterno** (nivel 50, solo legendarias): Cubee Dragón de Hielo
 
 ### ✦ Raíz Viva
@@ -66,6 +78,11 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Curación**: Se regenera sola con el tiempo
 - **Veneno**: Sus golpes envenenan
 - **Faro**: Da regeneración a quienes la rodean
+- **Faro**: ahora también da Absorción (nv 75)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Leñador**: tala árboles por ti (nv 50)
+- **Olfato**: desentierra objetos (nv 30)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Bosque Eterno** (nivel 50, solo legendarias): Cubee Dragón de la Naturaleza, Sprout Rex Espectral
 
 ### ✦ Furia de Tormenta
@@ -74,6 +91,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Rayos**: Sus golpes invocan relámpagos
 - **Carrera**: Se lanza veloz hacia el objetivo
 - **Daño**: Golpes cargados de electricidad
+- **Empuje**: lanza a los enemigos (nv 50)
+- **Faro**: aura que da Velocidad, Prisa (nv 40)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Tormenta Perfecta** (nivel 50, solo legendarias): Cubee Dragón del Aire, Fénix del Trueno, Lobo-Halcón Tormenta
 
 ### ✦ Velo de Sombras
@@ -82,6 +103,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Marchitar**: Pudre lo que toca
 - **Sangrado**: Deja heridas que no cierran
 - **Faro**: Da visión nocturna al grupo
+- **Faro**: ahora también da Fuerza (nv 85)
+- **Camuflaje**: se vuelve invisible al quedarse quieta (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Noche Eterna** (nivel 50, solo legendarias): Cubee Bruja Gótica, Cubee Brujo Esqueleto, Cubee Dragón de la Oscuridad, Cubee Escritor de la Muerte, Cubee Gato de Ébano, Cubee Tejedor de Almas, Dragón Warden, Dunkle Gigante, Fantasma del End, Fantasma Espectral, Fénix de Llama Oscura, Lobo-Halcón Caído, Lobo-Halcón Luna Llena, Wyvern del End, Wyvern No-Muerto
 
 ### ✦ Luz Sanadora
@@ -90,6 +115,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Curación**: Se cura y protege a su dueño
 - **Absorción**: Escudo de luz para el grupo
 - **Poción**: Lanza pociones curativas
+- **Faro**: ahora también da Visión nocturna, Resistencia (nv 30)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Amanecer** (nivel 50, solo legendarias): Dragón Dorado, Fénix de Luz, Mega Diancie, Super Sonic
 
 ### ✦ Fuerza de la Tierra
@@ -98,6 +126,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Pisotón**: Aturde a los enemigos cercanos
 - **Armadura**: Piel de piedra viva
 - **Empuje**: Lanza a los enemigos por los aires
+- **Faro**: aura que da Resistencia, Prisa (nv 45)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Minería**: pica piedra por ti (nv 40)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Corazón de Montaña** (nivel 50, solo legendarias): King Oondasta
 
 ### ✦ Blindaje Mecánico
@@ -106,6 +138,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Armadura**: Chasis reforzado
 - **Herramientas**: Estación de trabajo portátil
 - **Espinas**: Refleja parte del daño
+- **Faro**: aura que da Prisa, Resistencia (nv 40)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Núcleo Supremo** (nivel 50, solo legendarias): Cubee Cyborg Destructor, Mega Metagross
 
 ### ✦ Mente Psíquica
@@ -114,6 +149,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Poción**: Debilita y ralentiza al enemigo
 - **Escudo**: Desvía golpes hacia el atacante
 - **Faro**: Da suerte y prisa al grupo
+- **Ralentización**: frena al enemigo (nv 50)
+- **Faro**: ahora también da Visión nocturna (nv 80)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Conciencia Absoluta** (nivel 50, solo legendarias): Cubee Anti-Mago, Mega Latios, Mega Mewtwo Y
 
 ### ✦ Espíritu de Combate
@@ -122,6 +161,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Daño**: Golpes más fuertes
 - **Sangrado**: Heridas profundas
 - **Escudo**: Bloquea golpes con maestría
+- **Provocar**: atrae a los enemigos hacia ella (nv 50)
+- **Faro**: aura que da Fuerza (nv 40)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Maestro del Combate** (nivel 50, solo legendarias): Cubee León del Pecado, Cubee Maestro Doble Espada
 
 ### ✦ Sangre de Dragón
@@ -130,6 +173,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Aliento**: Lanza fuego de dragón
 - **Daño**: Golpes de jefe
 - **Vida**: Una reserva descomunal
+- **Pisotón**: sacude el suelo y daña alrededor (nv 55)
+- **Faro**: aura que da Resistencia al fuego, Fuerza (nv 40)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Señor de los Dragones** (nivel 50, solo legendarias): Cubee Dragón Galáctico, Dragón del Desierto, Dragón del Nether, Dragón Eterno, Dragón Glacial, Dragón Sculk, Mega Rayquaza, Wyvern Verde
 
 ### ✦ Señor del Cielo
@@ -138,6 +185,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Carrera**: Se lanza en picada al objetivo
 - **Faro**: Da salto y velocidad al grupo
 - **Recogida**: Recoge objetos desde lejos
+- **Empuje**: lanza a los enemigos (nv 45)
+- **Faro**: ahora también da Prisa, Visión nocturna (nv 60)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Alas del Amanecer** (nivel 50, solo legendarias): Lobo-Halcón Feroz, Pegaso
 
 ### ✦ Festín Dulce
@@ -146,6 +197,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Curación**: Una golosina cura al grupo
 - **Faro**: Da regeneración y absorción
 - **Mochila**: Lleva golosinas de sobra
+- **Faro**: ahora también da Velocidad (nv 45)
+- **Olfato**: desentierra objetos (nv 30)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Cosecha Maldita
 
@@ -153,6 +207,11 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Veneno**: Un truco que hiere
 - **Marchitar**: Una maldición de otoño
 - **Fuego**: La calabaza arde de noche
+- **Daño**: golpes más fuertes (nv 30)
+- **Faro**: aura que da Visión nocturna (nv 40)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Olfato**: desentierra objetos (nv 30)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Sigilo Felino
 
@@ -160,6 +219,12 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Camuflaje**: Se vuelve difícil de ver
 - **Carrera**: Salta sobre su presa
 - **Sangrado**: Zarpazos que hieren
+- **Daño**: golpes más fuertes (nv 30)
+- **Faro**: aura que da Salto (nv 35)
+- **Escalada**: trepa por las paredes (nv 20)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Olfato**: desentierra objetos (nv 40)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Velocidad Supersónica
 
@@ -167,6 +232,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Carrera**: Embiste al objetivo a toda velocidad
 - **Faro**: Da velocidad al grupo
 - **Recogida**: Recoge todo a su paso
+- **Faro**: ahora también da Prisa (nv 60)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Marea Viva
 
@@ -174,6 +242,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Faro**: Respiración acuática para el grupo
 - **Curación**: Se cura con la marea
 - **Pesca**: Pesca sin caña
+- **Faro**: ahora también da Suerte, Visión nocturna, Regeneración (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Olfato**: desentierra objetos (nv 40)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Aguijón del Enjambre
 
@@ -181,6 +253,12 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Veneno**: Su picadura envenena
 - **Sangrado**: Pinzas que hieren
 - **Carrera**: Se lanza sobre la presa
+- **Daño**: golpes más fuertes (nv 30)
+- **Espinas**: devuelve parte del daño (nv 40)
+- **Faro**: aura que da Velocidad (nv 45)
+- **Escalada**: trepa por las paredes (nv 25)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Instinto Evolutivo
 
@@ -188,6 +266,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Suerte**: Atrae suerte a su dueño
 - **Curación**: Se recupera con rapidez
 - **Recogida**: Atrae objetos y experiencia
+- **Faro**: ahora también da Prisa, Regeneración, Resistencia, Velocidad (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Compañía Flotante
 
@@ -195,6 +276,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Recogida**: Recoge objetos desde lejos
 - **Faro**: Da prisa y regeneración al grupo
 - **Curación**: Te acompaña y te cuida
+- **Faro**: ahora también da Absorción, Salto (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Nueve Colas
 
@@ -202,6 +286,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Montura**: Rápida y ligera de montar
 - **Fuego**: Sus colas arden
 - **Faro**: Da suerte al grupo
+- **Faro**: ahora también da Prisa, Visión nocturna, Fuerza (nv 50)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Zorro Celestial** (nivel 50, solo legendarias): Kitsune Demoníaco, Kitsune Infernal
 
 ### ✦ Corcel Legendario
@@ -210,6 +297,8 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Montura**: Rápido y con gran salto
 - **Carrera**: Embiste al objetivo
 - **Mochila**: Lleva tus tesoros
+- **Faro**: aura que da Velocidad, Salto (nv 50)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Furia Oni
 
@@ -217,6 +306,11 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Daño**: Golpes brutales
 - **Sangrado**: Heridas que no cierran
 - **Provocar**: Atrae a los enemigos hacia sí
+- **Pisotón**: sacude el suelo y daña alrededor (nv 60)
+- **Empuje**: lanza a los enemigos (nv 40)
+- **Faro**: aura que da Fuerza (nv 45)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Orden Oscura
 
@@ -224,6 +318,11 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Armadura**: Coraza negra reforzada
 - **Escudo**: Desvía golpes hacia el atacante
 - **Marchitar**: Su filo seca lo que toca
+- **Espinas**: devuelve parte del daño (nv 50)
+- **Provocar**: atrae a los enemigos hacia ella (nv 35)
+- **Faro**: aura que da Resistencia (nv 45)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Colmillo de Sable
 
@@ -231,6 +330,10 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Montura**: Veloz y de gran salto
 - **Carrera**: Se lanza sobre su presa
 - **Sangrado**: Colmillos que desgarran
+- **Faro**: aura que da Fuerza (nv 60)
+- **Escalada**: trepa por las paredes (nv 30)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 
 ### ✦ Aguijón de Mantícora
 
@@ -238,5 +341,9 @@ Cada familia tiene un **árbol de habilidades de firma** (✦) que se elige al l
 - **Veneno**: Su aguijón envenena
 - **Púas**: Lanza púas a distancia
 - **Montura**: Vuela con su jinete
+- **Empuje**: lanza a los enemigos (nv 55)
+- **Espinas**: devuelve parte del daño (nv 35)
+- **Mochila**: guarda objetos (3 filas) (nv 1)
+- **Comportamientos**: y **Control**: con la correa (base de familia)
 - 🟡 **✦ Señor de las Mantícoras** (nivel 50, solo legendarias): Mantícora de Almas, Mantícora del Crepúsculo, Mantícora del Éter, Mantícora Venenosa
 <!-- AUTO:fin mascotas-habilidades -->

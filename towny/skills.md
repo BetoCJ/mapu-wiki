@@ -167,6 +167,7 @@ Revisa la seccion de trinkets mas abajo para ver todos los disponibles con sus e
 - **XP de combate por zona:** si ganas XP de combate muchas veces en el mismo chunk (más de 15 eventos), la XP baja al **5 %**; afecta a Armas ligeras, Armas pesadas, Arquería y Artes Marciales. Los mobs de spawner y el PvP dan solo el 10 %. Farmear en un solo punto rinde muy poco.
 - Las ventajas que piden nivel en **Herrería o Encantamiento** no se pueden conseguir hoy, porque esas skills están desactivadas.
 - Usa `/val skilltree [skill]` para abrir el árbol visual en el juego.
+- **Herramientas con encantamientos custom (desde el 29 nov):** si tu arma o herramienta lleva encantamientos custom que se quedan con los drops (por ejemplo fundición o telepatía), igual ganas la XP de habilidad al romper bloques (Minería, Tala, Excavación y Agricultura). A cambio, la XP de Minería, Tala, Excavación, Agricultura y Armas ligeras y pesadas ganada con un ítem con encantamientos custom lleva un pequeño ajuste: **-5 % por cada encantamiento custom, con un mínimo del 50 %**. El ajuste se aplica antes del tope diario de XP.
 - **Tope de XP por día (desde el 12 nov):** progresivo. Por skill y día, hasta **100.000** de XP bruta recibes el 100 %, los siguientes 100.000 el **50 %** y después el **25 %** (nunca 0; en pesca 80.000 + 80.000). Poder, Encantamiento y Herrería no tienen tope. Mira tu avance con `/limite`. Se reinicia todos los días a las **7:30 AM** (hora de Chile). Además la XP por acción de Minería, Excavación, Tala, Agricultura, Pesca, Alquimia y Comercio bajó un 25 %.
 
 ---
@@ -382,6 +383,8 @@ Revisa la seccion de trinkets mas abajo para ver todos los disponibles con sus e
 ---
 
 ## 🧪 Alchemy (max nivel 100)
+
+> 📖 **¿Eres nuevo en pociones? Lee la [Guía de Pociones](pociones.md): paso a paso, ingredientes, dónde comprar las hierbas y qué ventajas elegir.**
 
 **Como subir XP:** Elaborando pociones en calderos y soportes de pociones. La XP depende de la **calidad** de la poción (calidad × 0.0018): elaborar a mano multiplica por **1.05** y automatizado (hoppers y droppers) solo por **0.075**.
 

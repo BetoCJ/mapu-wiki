@@ -1,6 +1,6 @@
 # ⚙️ MapuCore
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
 **MapuCore** es el plugin propio de Mapucraft. Reúne varias automatizaciones en un solo menú: personalizar tus ítems, reclamar lo que compras en la tienda y más. Escribe **`/mapucraft`** para abrirlo.
 
@@ -36,7 +36,7 @@ Las opciones de personalización se pagan con **dinero del servidor**. Estos son
 
 ## 🎨 Modelos
 
-Los modelos son skins 3D para tus armas y herramientas. Necesitas **tener el modelo** (se compra con MapuPoints) y un **Ticket** del `/adminshop`. Solo funcionan con modelos del servidor, y **no puedes poner un modelo encima de otro**.
+Los modelos son skins 3D para tus armas y herramientas. Necesitas **tener el modelo** (se compra con MapuPoints) y un **Ticket** del `/adminshop`. Solo funcionan con modelos del servidor. Desde el 24 de noviembre **puedes cambiar un modelo que ya tiene el ítem por otro** (no hace falta quitarlo primero), y los martillos, mazas y lanzas custom se pueden aplicar a la maza y a las lanzas de Minecraft.
 
 ## ✍️ Nombre y lore
 

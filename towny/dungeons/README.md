@@ -1,12 +1,14 @@
 # 🏰 Dungeons
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
 {% hint style="info" %}
 🗓️ **Dungeons 1 y 2 desde el 7 de noviembre; Dungeon 3 desde el 13 de noviembre; Dungeon 4 desde el 15 de noviembre.** La Dungeon 5 ya está abierta en el menú de dungeons. → [Hoja de ruta](../hoja-de-ruta.md)
 {% endhint %}
 
 Los **Dungeons** de Mapucraft son mazmorras con mobs custom, mini-bosses y jefes finales únicos. Hay **cinco dungeons** de dificultad creciente, cada una con su propia temática, enemigos y botín.
+
+🎄 **En Navidad:** cada 100 votos aparece en la plaza de bosses el jefe de evento [**El Grinch**](../eventos/grinch.md), que deja la Llave Navidad.
 
 ***
 

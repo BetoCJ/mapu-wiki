@@ -1,6 +1,6 @@
 # 🗺️ Hoja de ruta de Towny
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
 Este es el contenido **confirmado** de Towny y cuándo se libera. Seguimos trabajando en más contenido y sorpresas.
 
@@ -49,14 +49,20 @@ Este es el contenido **confirmado** de Towny y cuándo se libera. Seguimos traba
 - 🎟️ [**Bingo Diario**](bingo-diario.md) y [**Bingo de Eventos**](bingo-evento.md) *(20 nov)*
 - 🐣 Protección de 24 horas contra monstruos para cuentas nuevas
 - 🎰 Compra automática en la [Lotería](loteria.md) *(23 nov)*
+- 🎄 [**El Grinch**](eventos/grinch.md), jefe de evento de Navidad que aparece cada 100 votos *(29 nov)*
+- 🎉 [**Piñatas nuevas**](eventos/pinata.md): clásica, de oro, de netherite, navideña y gigante *(29 nov)*
+- ⚽ [**Fútbol**](futbol.md) con MapuFootball *(29 nov)*
+- 🎲 [**Sorteos**](sorteos.md) del staff y 🎟️ Bingo de Eventos gratis *(29 nov)*
+- ⛰️ [KOTH renovado](eventos/koth.md) y 💤 zona AFK por estadía *(29 nov)*
 
 ### 🎄 Diciembre · fechas confirmadas
 
 | Fecha | Qué |
 |---|---|
-| 1 de diciembre | Abre la primera puerta del [Calendario de Adviento](eventos/navidad.md) (`/adviento`, una puerta por día hasta el 24) · se reinicia el top mensual de los [parkours cortos](parkours.md) |
+| 1 de diciembre | Abre la primera puerta del [Calendario de Adviento](eventos/navidad.md) (`/adviento`, una puerta por día hasta el 24) · se reinicia el top mensual de los [parkours cortos](parkours.md) · empieza la [Piñata Navideña](eventos/pinata.md) (hasta el 6 de enero) |
 | 12 de diciembre | Sorteo del [Amigo Secreto](eventos/amigo-secreto.md) (inscríbete antes con `/amigosecreto`) |
-| 20 de diciembre | Plazo para entregar el regalo del Amigo Secreto |
+| 20 de diciembre | Plazo para dejar tu regalo del Amigo Secreto |
+| 24 de diciembre | **Entrega de los regalos** del Amigo Secreto |
 | 31 de diciembre | Último día para reclamar las puertas del Calendario de Adviento |
 
 ***
@@ -94,6 +100,7 @@ Antes de cada reinicio se avisa por el [Discord](https://discord.gg/YDJKpgEU3m):
 <tr><td><a href="pyrofishing.md">🎣 PyroFishing</a></td></tr>
 <tr><td><a href="pyrofarming.md">🌱 PyroFarming</a></td></tr>
 <tr><td><a href="eventos/koth.md">👑 KOTH</a></td></tr>
+<tr><td><a href="eventos/README.md">🎄 Eventos: Piñata, Grinch y Navidad</a></td></tr>
 <tr><td><a href="skills.md">⚔️ Skills</a></td></tr>
 <tr><td><a href="escalado-de-mobs.md">📈 Escalado de mobs</a></td></tr>
 <tr><td><a href="crafteos.md">🔨 Crafteos personalizados</a></td></tr>

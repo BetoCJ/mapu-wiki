@@ -175,7 +175,9 @@ def texto_hab(hab, p):
         return f'{_f(g("Chance"))}% de probabilidad de dar un pisotón de {_f(g("Damage"))} de daño en 2,5 bloques'
     if hab == 'Ranged':
         pr = PROYECTILES.get(str(p.get('Projectile', 'Arrow')), str(p.get('Projectile', 'proyectiles')))
-        return f'dispara {pr} con {_f(g("Damage"))} de daño'
+        # Rate = ticks entre disparos menos 1 (la base del plugin es 1 tick)
+        seg = (g('Rate') + 1) * 0.05
+        return f'dispara {pr} con {_f(g("Damage"))} de daño (uno cada {_f(round(seg, 1))} s)' if g('Rate') > 0 else f'dispara {pr} con {_f(g("Damage"))} de daño'
     if hab == 'Ride':
         t = 'se puede montar'
         if g('Speed'):
@@ -213,7 +215,8 @@ def texto_hab(hab, p):
     if hab == 'Toolbox':
         return 'abre ' + ', '.join(v for k, v in HERRAMIENTAS.items() if p.get(k))
     if hab == 'Heal':
-        return f'+{_f(g("Health"))} de vida por pulso (el intervalo se acorta {_f(abs(g("Timer")))} s en total)'
+        # Timer = segundos entre curaciones (desde 28/11/2026; antes eran valores negativos que curaban cada segundo)
+        return f'+{_f(g("Health"))} de vida cada {_f(abs(g("Timer")))} s'
     if hab == 'Potion':
         ps = [POCIONES.get(str(x.get('type', '')).replace('minecraft:', ''), _item(x.get('type', ''))) for x in (p.get('potions') or [])]
         return 'lanza pociones: ' + ', '.join(ps) if ps else None
@@ -308,6 +311,8 @@ def construir(datos):
         return res
 
     for aid, a in A.items():
+        if aid == 'Base':  # arbol interno oculto: solo aporta habilidades a los que lo heredan
+            continue
         hab = []
         tot = total(aid)
         for info in tot.values():  # las probabilidades no pasan de 100 %
@@ -321,7 +326,7 @@ def construir(datos):
         arboles[aid] = dict(
             id=aid, n=limpia_md(a.get('Name', aid)).replace('✦ ', '').strip(), firma=str(a.get('Name', '')).startswith('✦'),
             t=clasifica(a), nv=int(a.get('RequiredLevel', 1)), orden=int(a.get('Order', 0)),
-            desde=requisitos(a), hereda=(a.get('Inheritance') or {}).get('Skilltree'),
+            desde=requisitos(a), hereda=(None if (a.get('Inheritance') or {}).get('Skilltree') == 'Base' else (a.get('Inheritance') or {}).get('Skilltree')),
             d=[limpia_md(x) for x in (a.get('Description') or []) if limpia_md(x)], h=hab)
     # tipo -> arboles
     por_tipo = {}
@@ -330,6 +335,8 @@ def construir(datos):
             por_tipo.setdefault(mt.lower(), []).append(aid)
     mascotas = {}
     for tipo, t in datos['tienda'].items():
+        if tipo.lower() not in datos['bajos']:
+            continue  # mascota retirada de pet-config (22/11/2026): aun figura en un menu de la tienda, no se documenta
         pc = datos['pets'].get(datos['bajos'].get(tipo, ''), {})
         ids = sorted(por_tipo.get(tipo, []), key=lambda i: (['base', 'ascension', 'firma', 'mitico'].index(arboles[i]['t']), arboles[i]['orden']))
         mascotas[tipo] = dict(

@@ -3,7 +3,7 @@
 ¡Bienvenido a la wiki oficial del **Towny** de Mapucraft! Aquí encontrarás información detallada sobre todos los sistemas, mecánicas y contenido de esta modalidad.
 
 {% hint style="success" %}
-🆕 **Noviembre:** Sumo con apuestas, Bingo Diario y de Eventos, Dungeon 4, compra automática en la Lotería y, en diciembre, Calendario de Adviento y Amigo Secreto. → [Ver novedades](novedades.md)
+🆕 **Noviembre:** Sumo con apuestas, Bingo Diario y de Eventos, Dungeon 4, Fútbol, Piñatas nuevas y, para diciembre, el Grinch, el Calendario de Adviento y el Amigo Secreto. → [Ver novedades](novedades.md)
 {% endhint %}
 
 ¿Eres nuevo? Empieza por la guía **[🌱 Cómo empezar](como-empezar.md)**.
@@ -46,10 +46,12 @@
 <tr><td><a href="eventos/README.md">🎯 Eventos</a></td></tr>
 <tr><td><a href="cajas.md">🗝️ Cajas y Llaves</a></td></tr>
 <tr><td><a href="minijuegos.md">🎮 Mini-juegos</a></td></tr>
+<tr><td><a href="futbol.md">⚽ Fútbol</a></td></tr>
 <tr><td><a href="sumo.md">🥋 Sumo</a></td></tr>
 <tr><td><a href="parkours.md">🧗 Parkours cortos</a></td></tr>
 <tr><td><a href="bingo-diario.md">🎟️ Bingo Diario</a></td></tr>
 <tr><td><a href="bingo-evento.md">🎉 Bingo de Eventos</a></td></tr>
+<tr><td><a href="sorteos.md">🎲 Sorteos</a></td></tr>
 <tr><td><a href="chatgames.md">💬 Juegos del chat</a></td></tr>
 <tr><td><a href="coinflip.md">🪙 CoinFlip</a></td></tr>
 <tr><td><a href="loteria.md">🎟️ Lotería</a></td></tr>

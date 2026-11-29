@@ -34,3 +34,18 @@ La modalidad Skyblock se archivó el 2026-11-01: sus páginas están en `_archiv
 - Cinco descripciones genéricas se repiten en 25 mascotas («Una criatura voladora legendaria», «Una criatura voladora», «Un globito que te sigue», «Un gólem de piedra mágica», «Un zorro de nueve colas»).
 - 63 mascotas no pueden usarse de montura en ningún árbol (los 6 Globos, los Cubee dulces, etc.) y 41 no tienen habilidad de daño (mascotas de apoyo). Es decisión de diseño; confirmar que es lo que se quiere.
 - Cómo regenerar: `python tools/mypet_datos.py <plugins> <servidor-web>/public/assets/mascotas/detalle.json` y `generar_wiki.py --solo fichas --solo arboles`.
+
+## Revisión 29/11/2026 (confirmar en juego o con el dueño)
+
+- **MapuFootball:** premios (ganadores, MVP, participación) vienen apagados por defecto en el plugin; confirmar si en producción están activos y cuánto dan. Meta de 10 goles / 250 s de la cancha `beto` (importada de BlockBall, 1 tiempo, sin probar con jugadores ni en Bedrock). No se escribió ningún warp de la cancha.
+- **Piñatas:** las probabilidades por tipo (clásica 77 %, oro 14 %, netherite 3 %, gigante 6 %; en diciembre navideña 19 %) y los premios de oro/netherite/gigante son los valores de arranque del plugin (estimación); ajustar la tabla de `towny/eventos/pinata.md` si el staff los cambia. No se publicó la tienda de piñata especial (Tebex sigue en la clásica).
+- **Grinch:** sin spawn de prueba en producción; habilidades y botín tomados de la config. Confirmar que sigue en 100 votos y que el botín lleva `navidad`.
+- **KOTH (AxKoth 3.0):** no se verificó la tabla de premios por puesto tras la migración (la página conserva la anterior).
+- **Amigo Secreto:** probado solo con pruebas automáticas; el plazo de entrega de regalos sigue siendo 20/12 y la entrega 24/12.
+- **Mercado:** el generador se corrió con la foto de producción del 28/11 más los cambios de Nascraft del 29/11 (piedra del End 1,5 y vara del End 5, a mano); los precios de ladrillos/losas/escaleras/muros de piedra del End no se conocen (se dice «ver /market»).
+- **Cajas:** `towny/cajas.md` sigue generada desde el formato de la foto del 17/11 (la foto del 28/11 trae solo las cajas, sin llaves ni premios, y el generador no la puede leer): el conteo de la caja de muebles y los pesos de fly de D4/D5 pueden estar desfasados.
+- **Crafteos / encantamientos:** no se regeneraron (la copia local `Towny-26-3` está desactualizada: 259 recetas vs 347 de la página).
+- **`towny/mascotas-beacon.md`:** datos del 8/11, antes del rediseño de MyPet; lleva un aviso. Conviene regenerarla o borrarla.
+- **`towny/permisos-rangos.md`:** sigue sin estar en SUMMARY ni en git a propósito.
+- **AFK:** regla de 60 min seguidos probada solo por revisión de código (no con un jugador).
+

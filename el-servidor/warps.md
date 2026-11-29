@@ -1,6 +1,6 @@
 # 🧭 Warps
 
-_Actualizado el 23/11/2026._
+_Actualizado el 29/11/2026._
 
 Los **warps** te llevan al instante a los lugares importantes del servidor. Viaja con `/warp <nombre>` o abre el menú con **`/warps`**, que tiene dos páginas. Esta es la lista real de warps del menú.
 
@@ -15,18 +15,18 @@ Los nombres respetan mayúsculas y tildes tal como aparecen aquí (por ejemplo `
 | Warp | Lugar | Para qué sirve |
 |---|---|---|
 | `/warp coliseo` | Coliseo | Arena PvP |
-| `/warp Estadio` | Estadio | Arena competitiva (aquí los amuletos se desactivan) |
-| `/warp sumo` | Sumo | Duelos de sumo y apuestas → [Sumo](../towny/sumo.md) |
 | `/warp preduels` | Pre-Duels | Sala de espera para los duelos (`/duel`) |
+| `/warp sumo` | Sumo | Duelos de sumo y apuestas → [Sumo](../towny/sumo.md) |
 | `/warp koth` | KOTH | Rey de la Colina, cada 4 horas → [KOTH](../towny/eventos/koth.md) |
 | `/warp dungeons` | Dungeons | Entrada a las mazmorras → [Dungeons](../towny/dungeons/README.md) |
+| `/warp Estadio` | Estadio | Arena competitiva (aquí los amuletos se desactivan) |
 | `/warp parkour` | Parkour | El parkour grande de saltos → [Mini-juegos](../towny/minijuegos.md) |
 | `/warp FallGuy` | Fall Guys | Carrera de obstáculos |
 | `/warp tntrun` | TNT Run | Minijuego de supervivencia |
 | `/warp spleef` | Spleef | Minijuego de arena |
 | `/warp PropHunt` | PropHunt | Escondite de objetos |
 | `/warp evento` | Eventos | Sala de eventos |
-| `/warp Halloween` | Halloween | Zona del evento de temporada de Halloween |
+| `/warp navidad` | Navidad | Evento de temporada: aquí aparece el [Grinch](../towny/eventos/grinch.md) |
 
 ## 🏘️ Página 2 — Comunidad, Economía y Servicios
 
@@ -41,10 +41,20 @@ Los nombres respetan mayúsculas y tildes tal como aparecen aquí (por ejemplo `
 | `/warp cajas` | Cajas | Abrir tus llaves → [Cajas y Llaves](../towny/cajas.md) |
 | `/warp tops` | Tops | Clasificaciones de los mejores jugadores |
 | `/warp cosmeticos` | Cosméticos | Personalización de texturas → [Cosméticos](../towny/cosmeticos.md) |
+| `/warp Vehiculos` | Vehículos | Garaje y transporte |
 | `/warp juzgado` | Juzgado | Resolución de reportes |
 | `/warp save` | Save | Punto de guardado |
-| `/warp afk` | AFK | Zona de descanso: **2 MapuPoints por hora** estando AFK |
-| `/warp Vehiculos` | Vehículos | Garaje y transporte |
+| `/warp afk` | AFK | Zona de descanso: **2 MapuPoints por cada 60 minutos seguidos** dentro de la zona (ver más abajo) |
+
+***
+
+## 💤 Zona AFK: cómo se ganan los puntos
+
+Desde el 29 de noviembre los **2 MapuPoints** se ganan por **60 minutos seguidos dentro de la zona AFK** (cuenta tu estadía, no la hora del reloj).
+
+* La **barra de acción** te muestra los puntos de tu estadía y cuánto falta para el siguiente premio.
+* Si sales de la zona, te desconectas o te expulsan, el contador **vuelve a cero**.
+* Solo cuenta **una cuenta por IP**.
 
 ***
 
