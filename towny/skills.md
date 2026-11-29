@@ -681,6 +681,8 @@ Esta skill va de la mano con todo el sistema de aldeanos. La explicación comple
 [comercio.md](comercio.md)
 {% endcontent-ref %}
 
+En esa página también tienes **qué vende y qué compra cada mercader** (Granjero, Herreros, Clérigo, Bibliotecario y más), a grandes rasgos.
+
 **Desde nivel 0** ya puedes comerciar y hacer pedidos (ordering) a casi todas las profesiones. El árbol tiene dos ramas: **A** (mercancía) y **B** (servicios).
 
 **Árbol de perks:** 12 ventajas; comprarlas todas costaría 10 puntos de habilidad.

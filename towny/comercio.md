@@ -82,6 +82,36 @@ Cada profesión vende cosas distintas y ofrece servicios distintos. Estos son lo
 Los servicios de **entrenar** una skill que esté desactivada en el servidor (por ejemplo Enchanting) no tendrán efecto aunque el mercader los liste.
 {% endhint %}
 
+### 🛒 Qué ofrece cada mercader (a grandes rasgos)
+
+Cada profesión tiene su propio catálogo, que se **amplía con el rango**: los mercaderes nuevos ofrecen lo básico y los de rango alto traen cosas mejores. Esto es lo que suele haber:
+
+| Profesión | Suele vender | Suele comprarte |
+|---|---|---|
+| Granjero | Comida preparada: pasteles, guisos, manzanas, pan | Cultivos: trigo, papas, zanahorias, remolacha, melones y calabazas |
+| Pastor | Tintes y estandartes decorativos | Lana y tintes |
+| Carnicero | Platos cocinados y estofados | Carnes crudas, bayas y carbón |
+| Pescador | Cañas, cebos, pescado cocinado y cubos con peces | Pescado, tinta y cuerda |
+| Peletero | Sillas, armaduras de cuero y de tortuga y armaduras para caballo | Cuero, pieles y pedernal |
+| Albañil | Bloques de construcción y decoración | Piedra, arcilla y otros bloques base |
+| Herrero de armas | Armas de hierro y de diamante | Hierro, diamante, carbón y pedernal |
+| Herrero de herramientas | Herramientas, algunas ya encantadas | Hierro, diamante, carbón y pedernal |
+| Armero | Armaduras, algunas ya encantadas | Hierro, diamante y carbón |
+| Fletcher | Arcos, ballestas y flechas, incluso con efectos | Plumas, cuerda y palos |
+| Cartógrafo | Mapas, papel y brújulas | — |
+| Clérigo | Ingredientes de pociones y botellas | Ingredientes sueltos que ya tengas |
+| Bibliotecario | Libros encantados, relojes y brújulas | Tinta, papel y libros |
+
+**Cómo funciona un trato, en corto:**
+
+1. Haz clic derecho sobre un aldeano con profesión y elige **Comerciar** o uno de sus **servicios**.
+2. Cada trato tiene **existencias limitadas** que se reponen con el tiempo. Si compras lo mismo muchas veces seguidas, su precio sube un poco.
+3. Mientras más comercias con un mercader, más sube de rango y más **tratos nuevos** abre. Algunos tratos especiales solo aparecen en rangos altos o con las ventajas avanzadas de Comercio: explora a los mercaderes de vez en cuando.
+4. Mantén contento al aldeano (espacio, luz y decoración) y trátalo bien: es lo que más te abarata los precios.
+
+Lo que cada mercader tiene exactamente cambia con el tiempo y con tu progreso, así que esta tabla es solo una guía.
+
+
 ***
 
 ## 🛠️ Los servicios en detalle
