@@ -1,5 +1,7 @@
 # ⚔️ Skills — ValhallaMMO y ValhallaTrinkets
 
+<!-- PRESTIGIO-PREPARADO: aquí irá la sección de los nuevos niveles de prestigio (Nueva Partida) cuando el plan del 19/12 esté desplegado. No publicar antes. -->
+
 ## 📖 Introduccion — Empieza aqui
 
 Si es la primera vez que ves este sistema, lee esto antes de continuar.

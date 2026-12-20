@@ -1,6 +1,6 @@
 # 🏰 Dungeons
 
-_Actualizado el 29/11/2026._
+_Actualizado el 19/12/2026._
 
 {% hint style="info" %}
 🗓️ **Dungeons 1 y 2 desde el 7 de noviembre; Dungeon 3 desde el 13 de noviembre; Dungeon 4 desde el 15 de noviembre.** La Dungeon 5 ya está abierta en el menú de dungeons. → [Hoja de ruta](../hoja-de-ruta.md)
@@ -31,7 +31,7 @@ Usa `/warp dungeons` para llegar a la zona de entrada y elige la dungeon en el m
 <table data-view="cards"><thead><tr><th></th></tr></thead><tbody>
 <tr><td><a href="dungeon-1.md">🟡 Dungeon 1 — Castillo Renegado</a></td></tr>
 <tr><td><a href="dungeon-2.md">🟠 Dungeon 2 — Mareas Abisales</a></td></tr>
-<tr><td><a href="dungeon-3.md">🔴 Dungeon 3 — El Nether</a></td></tr>
+<tr><td><a href="dungeon-3.md">🔴 Dungeon 3 — Fortaleza de Magma</a></td></tr>
 <tr><td><a href="dungeon-4.md">🟤 Dungeon 4 — Cantera Ancestral</a></td></tr>
 <tr><td><a href="dungeon-5.md">☢️ Dungeon 5 — Zona Radiactiva</a></td></tr>
 </tbody></table>
@@ -73,7 +73,7 @@ Valores actuales por muerte de los mobs normales:
 | D4 | 0,6 % | 0,5 % | 0,3 % | 1,25 % |
 | D5 | 0,7 % | 0,6 % | 0,4 % | 1,5 % |
 
-El detalle de cada mob está en la página de cada dungeon.
+El detalle de cada mob está en la página de cada dungeon. Además, la sección **/drops** de [servidor.mapucraft.com/drops](https://servidor.mapucraft.com/drops) se actualiza **en vivo** con la tabla de botín real de los jefes y mobs de las Dungeons y del Wallmapu (con porcentajes y un simulador de muertes).
 
 ***
 

@@ -1,5 +1,7 @@
 # 💼 Jobs
 
+_Actualizado el 19/12/2026._
+
 El sistema de **Jobs** (empleos) te permite ganar dinero realizando distintas actividades en el servidor. Elige el trabajo que más se adapte a tu estilo de juego y sube de nivel para aumentar tus ganancias.
 
 > Puedes tener hasta **3 trabajos** activos al mismo tiempo. El nivel máximo de cada trabajo es **200**.
@@ -286,7 +288,7 @@ El Constructor tiene una larga lista de bloques pagados, incluyendo madera, ladr
 
 ## 🧪 Cervecero
 
-Gana dinero preparando pociones en el soporte de elaboración.
+Gana dinero preparando pociones en el soporte de elaboración. Desde el 15/12/2026 **ya no hay tope de soportes de elaboración** que paguen por trabajo.
 
 ### Pagos por acción (ingreso base, Brew)
 

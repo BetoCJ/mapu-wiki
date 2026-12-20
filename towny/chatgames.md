@@ -15,7 +15,7 @@ Cada cierto tiempo aparece en el chat (y en pantalla) un **mini-juego rápido**:
 | **Tiempo para responder** | 25 segundos |
 | **Cómo responder** | Escribe la respuesta en el chat normal |
 
-* Las respuestas **no distinguen mayúsculas ni tildes**: las palabras van sin tildes ni ñ para que se puedan escribir rápido, incluso desde el celular.
+* Desde el 05/12/2026 las respuestas son **exactas**: hay que escribir las palabras con su **mayúscula inicial y sus tildes** (Piñata, Cóndor, Araucanía). En **Trivia**, los nombres de mobs, dimensiones, lugares y personas llevan mayúscula (Creeper, Nether, Santiago) y el resto va en minúscula (hueso, hacha). En **Copia el código** se respetan mayúsculas y minúsculas. En **Completa la palabra** no hay tildes ni ñ, pero sí mayúscula inicial. Matemáticas, series y conteos son solo números.
 * Gana solo el **primero** en responder bien.
 * Si estás **silenciado** no puedes ganar, y tampoco cuenta lo que escribas mientras respondes a otro menú del servidor.
 * Tu **racha** de victorias seguidas queda guardada aunque el servidor se reinicie.

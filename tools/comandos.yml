@@ -217,6 +217,22 @@ embeds:
         descripcion: "menú de recetas personalizadas del servidor"
         permiso: "todos"
         modo: towny
+      - name: "/carpinteria"
+        descripcion: "fabrica muebles con dinero y materiales (cola con /carpinteria cola)"
+        permiso: "todos"
+        modo: towny
+      - name: "/texturasligero"
+        descripcion: "modo texturas ligero para tarjetas gráficas que no dibujan las armaduras 3D"
+        permiso: "todos"
+        modo: towny
+      - name: "/texturasdebil"
+        descripcion: "modo texturas débil para PC con poca memoria de video"
+        permiso: "todos"
+        modo: towny
+      - name: "/armaduras3d"
+        descripcion: "activa o desactiva las armaduras en 3D"
+        permiso: "todos"
+        modo: towny
       - name: "/cratekey balance"
         descripcion: "cuántas llaves de cajas tienes (las llaves ahora son virtuales)"
         permiso: "todos"
@@ -236,6 +252,14 @@ embeds:
         modo: towny
       - name: "/sumo"
         descripcion: "duelos de sumo, torneos, apuestas y ranking"
+        permiso: "todos"
+        modo: towny
+      - name: "/duelos"
+        descripcion: "ranking ELO de duelos: perfil, top, cola, historial y premios"
+        permiso: "todos"
+        modo: towny
+      - name: "/regalos"
+        descripcion: "Caza de Regalos: encuentra los 30 regalos (pista con /regalos pista)"
         permiso: "todos"
         modo: towny
       - name: "/bingo"
@@ -263,7 +287,7 @@ embeds:
         permiso: "todos"
         modo: towny
       - name: "/warp koth"
-        descripcion: "KOTH cada 4 horas: domina la zona"
+        descripcion: "KOTH Normal (00, 08 y 16 h) y KOTH Kits (04, 12 y 20 h): domina la zona"
         permiso: "todos"
         modo: towny
       - name: "/warp dungeons"

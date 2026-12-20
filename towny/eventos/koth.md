@@ -1,8 +1,10 @@
 # ⚔️ KOTH — MapuKoth
 
-_Actualizado el 29/11/2026._
+_Actualizado el 19/12/2026._
 
 El **MapuKoth** (King of the Hill) es un evento PvP donde los jugadores compiten por acumular la mayor cantidad de puntos controlando una zona. ¡El que más tiempo aguante en el punto, gana!
+
+<img src="../../.gitbook/assets/llave-netherite.png" alt="Llave Netherite" width="48"> <img src="../../.gitbook/assets/llave-boss.png" alt="Llave Boss" width="48">
 
 ***
 
@@ -11,7 +13,7 @@ El **MapuKoth** (King of the Hill) es un evento PvP donde los jugadores compiten
 El KOTH usa el modo **Score**: cada segundo que pasas dentro de la zona sumas un punto. Al terminar el tiempo, los jugadores con más puntos se llevan las recompensas.
 
 1. El evento se anuncia automáticamente en el chat global
-2. Usa `/warp koth` para ir directamente a la zona
+2. Usa `/warp koth` (o `/koth`) y elige en el menú: **KOTH Normal** o **KOTH Kits**
 3. Entra al punto marcado y mantente dentro para acumular puntos
 4. Si te sacan del punto, dejas de sumar — ¡defiéndete!
 5. Al terminar el tiempo, se entregan las recompensas según posición
@@ -20,20 +22,35 @@ Durante el evento, la barra de jefe y el marcador lateral muestran en tiempo rea
 
 ***
 
+## 🕒 Las dos modalidades y sus horarios
+
+Desde el **15 de diciembre** el KOTH tiene dos modalidades equilibradas. Los horarios son en hora de Chile y el menú de `/warp koth` los muestra.
+
+| Modalidad | Horarios | Cómo se pelea |
+|---|---|---|
+| ⚔️ **KOTH Normal** | **00:00, 08:00 y 16:00** | Con tu propio equipo |
+| 🛡️ **KOTH Kits** | **04:00, 12:00 y 20:00** | Todos con el mismo kit del evento |
+
+Entre ambas hay un KOTH cada 4 horas durante todo el día.
+
+{% hint style="info" %}
+**Se eliminó el "KOTH Justo"** (las penalizaciones por equipo fuerte, victorias recientes y rachas) y también el antiguo KOTH Bajo. Ya no hay penalizaciones de vida, daño ni puntos en el KOTH Normal.
+{% endhint %}
+
+***
+
 ## ℹ️ Información del evento
 
 | | |
 |---|---|
-| **Frecuencia** | Cada 4 horas |
 | **Duración máxima** | 10 minutos |
-| **Mínimo de jugadores** | 5 |
 | **Mundo** | dungeons |
 | **Warp** | `/warp koth` |
 | **Modo** | Score (puntos por tiempo en zona) |
 
 ***
 
-## 🎁 Recompensas
+## 🎁 Recompensas del KOTH Normal
 
 | Posición | Recompensa |
 |---|---|
@@ -41,7 +58,19 @@ Durante el evento, la barra de jefe y el marcador lateral muestran en tiempo rea
 | 🥈 2° lugar | 1x Llave MapuKoth |
 | 🥉 3° lugar | 1x Llave Netherite |
 
-Las llaves se usan en las cajas de recompensas del servidor para obtener ítems exclusivos.
+Las llaves se usan en las cajas de recompensas del servidor para obtener ítems exclusivos. → [Cajas y Llaves](../cajas.md)
+
+***
+
+## 🛡️ KOTH Kits
+
+En el KOTH Kits **todos pelean con el mismo equipo** (hierro, diamante… sin encantamientos ni ventajas), así que solo cuenta tu puntería. Puedes entrar sin importar tus horas de juego.
+
+* Al cruzar la zona, tu **inventario real se guarda a salvo** y recibes el kit. Te lo devolvemos siempre: al salir, al terminar la ronda, si te desconectas o si el servidor se reinicia.
+* Si mueres, reapareces dentro de la arena con un kit nuevo: no pierdes nada tuyo.
+* Dentro no funcionan tus amuletos, habilidades de ValhallaMMO, mascotas, vuelo, perlas ni vehículos.
+* Para salir, sal de la zona o escribe `/kothkits salir`.
+* **Premios:** reciben premio los que participan de verdad (mínimo 60 segundos y sin quedarte quieto) cuando hay **al menos 2 participantes**; con un solo jugador no se paga.
 
 ***
 
@@ -53,39 +82,6 @@ El KOTH se actualizó a la versión **3.0** de su plugin, con estos cambios para
 * **Premios guardados:** si estabas desconectado cuando terminó la ronda, tu premio **queda guardado hasta 7 días** para que lo cobres al volver.
 * Al ganar se **anuncia al último jugador que realmente capturó** por su equipo y se muestra la **tabla de posiciones** de la ronda.
 * **Menos errores** al capturar la zona.
-* El equilibrio del **KOTH justo** (penalizaciones por victorias y rachas, más abajo) se mantiene igual.
-
-***
-
-## ⚖️ KOTH justo *(desde el 12 de noviembre)*
-
-Para que no ganen siempre los mismos, el KOTH tiene reglas de equilibrio. Al entrar a la zona con penalizaciones te llega un aviso; usa `/kothjusto` para ver el detalle de las tuyas.
-
-**Penalizaciones** (debilidad, lentitud, ceguera u otros efectos, menos vida máxima, menos daño hecho y más daño recibido, y **menos puntos** por segundo):
-
-| Motivo | Cuándo |
-|---|---|
-| 🛡️ **Equipo muy fuerte** | Según el material y los encantamientos de tu armadura y armas (netherita y diamante encantados pesan más) |
-| 🏆 **Victorias recientes** | Desde 3, 6 y 10 victorias en los últimos 14 días |
-| 🔥 **Racha** | Desde 2, 3 y 4 victorias seguidas (las más fuertes) |
-
-* Quien ganó la ronda anterior **no suma puntos los primeros 60 segundos** de la siguiente.
-* **Remontada:** si vas muy por detrás del primero, sumas puntos más rápido.
-* Las penalizaciones nunca te dejan con menos de 3 corazones de vida máxima, y se quitan al salir de la zona.
-
-**Límites dentro y cerca de la zona** (25 bloques):
-
-| | |
-|---|---|
-| Perlas de ender y cargas de viento | Bloqueadas |
-| Tótems de la inmortalidad | No funcionan |
-| Pociones (normales y arrojadizas) | Máximo 3 de cada tipo por ronda; las persistentes, ninguna |
-| Manzanas doradas | Máximo 3 por ronda; las encantadas, ninguna |
-| Escudo y tridente | Con enfriamiento extra |
-
-### 🎁 Premio de participación
-
-Si estuviste al menos **60 segundos** en la ronda participando de verdad (sin quedarte quieto) y no quedaste en el top 3, recibes **1 llave aleatoria** (Diaria, Decoración, Peluches, Muebles, Glow o Llave Aleatoria). Hace falta un mínimo de 3 participantes.
 
 ***
 
@@ -93,9 +89,9 @@ Si estuviste al menos **60 segundos** en la ronda participando de verdad (sin qu
 
 | Comando | Descripción |
 |---|---|
-| `/warp koth` | Teleportarte a la zona del evento |
+| `/warp koth` o `/koth` | Abre el menú para elegir KOTH Normal o KOTH Kits |
 | `/axkoth` | Ver información del KOTH activo |
-| `/kothjusto` | Ver tus penalizaciones en el KOTH |
+| `/kothkits salir` | Salir del KOTH Kits y recuperar tu inventario |
 
 ***
 

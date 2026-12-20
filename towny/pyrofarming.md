@@ -1,5 +1,11 @@
 # 🌱 PyroFarming
 
+_Actualizado el 19/12/2026._
+
+{% hint style="success" %}
+🆕 **Novedades (reinicio del 20/12):** los comandos que una planta ejecuta al cosecharse (dar dinero, llaves, etc.) **ahora sí corren**. Llega la **hora feliz del granjero**: el staff puede activarla por un tiempo limitado para **subir la XP de cosecha** (hasta el doble). También hay marcadores nuevos de nivel, XP, racha y hora feliz para menús.
+{% endhint %}
+
 **PyroFarming** es el sistema de agricultura personalizada del servidor. Cultiva más de **20 plantas únicas** y **9 arbustos** usando **Growstations** (estaciones de cultivo), vende tus cosechas y sube de nivel para desbloquear cultivos más valiosos.
 
 ***

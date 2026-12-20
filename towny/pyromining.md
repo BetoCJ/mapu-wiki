@@ -1,5 +1,11 @@
 # ⛏️ PyroMining
 
+_Actualizado el 19/12/2026._
+
+{% hint style="success" %}
+🆕 **Novedades (reinicio del 20/12):** las menas que **tú colocas con tus manos ya no dan XP ni Zeta** al romperlas (antes se podía poner y romper una mena sin parar para subir de nivel; las menas puestas antes de la actualización no quedan marcadas). Además, unos 74 mensajes del chat y de la barra de acción pasan a **español**.
+{% endhint %}
+
 {% hint style="info" %}
 🗓️ **Disponible desde el 31 de octubre** (semana 2). → [Hoja de ruta](hoja-de-ruta.md)
 {% endhint %}

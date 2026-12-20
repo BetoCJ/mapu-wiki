@@ -1,5 +1,11 @@
 # 🎣 PyroFishing
 
+_Actualizado el 19/12/2026._
+
+{% hint style="success" %}
+🆕 **Novedades (reinicio del 20/12):** los premios de pesca ahora pueden darse por **pez, rareza o número de captura**, hay datos nuevos por jugador para menús y marcadores (racha y capturas del día) y el staff tiene una herramienta que revisa que **todos los peces se puedan pescar**. Un **tope diario de dinero** y un **Gran Torneo semanal** con premios extra quedan listos, pero apagados hasta que el staff los active.
+{% endhint %}
+
 **PyroFishing** es el sistema de pesca personalizado del servidor. Al pescar en cualquier cuerpo de agua puedes atrapar más de **126 peces únicos** organizados en 6 niveles de rareza, venderlos, completar tu Codex y participar en torneos.
 
 ***

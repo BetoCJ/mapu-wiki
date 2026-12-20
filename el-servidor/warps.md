@@ -1,6 +1,6 @@
 # 🧭 Warps
 
-_Actualizado el 29/11/2026._
+_Actualizado el 19/12/2026._
 
 Los **warps** te llevan al instante a los lugares importantes del servidor. Viaja con `/warp <nombre>` o abre el menú con **`/warps`**, que tiene dos páginas. Esta es la lista real de warps del menú.
 
@@ -15,9 +15,9 @@ Los nombres respetan mayúsculas y tildes tal como aparecen aquí (por ejemplo `
 | Warp | Lugar | Para qué sirve |
 |---|---|---|
 | `/warp coliseo` | Coliseo | Arena PvP |
-| `/warp preduels` | Pre-Duels | Sala de espera para los duelos (`/duel`) |
+| `/warp preduels` | Pre-Duels | Sala de espera para los duelos (`/duel`) → [Duelos](../towny/duelos.md) |
 | `/warp sumo` | Sumo | Duelos de sumo y apuestas → [Sumo](../towny/sumo.md) |
-| `/warp koth` | KOTH | Rey de la Colina, cada 4 horas → [KOTH](../towny/eventos/koth.md) |
+| `/warp koth` | KOTH | Rey de la Colina: Normal (00, 08 y 16 h) y Kits (04, 12 y 20 h) → [KOTH](../towny/eventos/koth.md) |
 | `/warp dungeons` | Dungeons | Entrada a las mazmorras → [Dungeons](../towny/dungeons/README.md) |
 | `/warp Estadio` | Estadio | Arena competitiva (aquí los amuletos se desactivan) |
 | `/warp parkour` | Parkour | El parkour grande de saltos → [Mini-juegos](../towny/minijuegos.md) |

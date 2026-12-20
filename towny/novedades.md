@@ -8,6 +8,43 @@ Lo último que llegó a Mapucraft con la **temporada 2**.
 
 ***
 
+## 🗓️ Cambios del 15 al 19 de diciembre
+
+_Actualizado el 19/12/2026. Lo marcado con **(reinicio del 20/12)** entra con el reinicio de las 07:30 de ese día._
+
+**Nuevo**
+- **Caza de Regalos:** encuentra los **30 regalos** escondidos en el spawn y en los warps y participa por una **Cuenta Premium** (requisito: 30 horas de juego). Sorteo en vivo el **26 de diciembre a las 20:00** (hora de Chile). Incluye recordatorios, pistas con `/regalos pista` y premios por hitos (llaves, dinero, MapuPoints y fly). Ver [Caza de Regalos](eventos/caza-de-regalos.md).
+- **Carpintería:** fabrica muebles tú mismo con dinero y materiales (`/carpinteria` o clic derecho agachado en un telar): planos por set, cola de fabricación, nivel de carpintero y desmontaje. Ver [Carpintería](carpinteria.md).
+- **Duelos y ranking ELO:** Duels en español con 5 kits y 3 arenas, **modo justo** (vida normal, sin habilidades de ValhallaMMO ni encantamientos especiales) y un ranking competitivo con **ligas** y menús (`/duelos`). Ver [Duelos](duelos.md).
+- **Rango especial Mapu-Toki:** nuevo prefijo del Rango Especial con nombre en degradado y un kit propio (`/kit maputoki`, cada 10 días). Ver [Rangos](rangos.md).
+- **Modo texturas débil:** `/texturasdebil` baja el uso de memoria de video del paquete de texturas en PC con poca VRAM. Ver [Mis texturas no cargan](texturas-no-cargan.md).
+- **Web (Drops):** la sección [/drops](https://servidor.mapucraft.com/drops) de servidor.mapucraft.com ahora se sincroniza **en vivo** con los botines de jefes y mobs de las Dungeons y del Wallmapu.
+
+**Balance**
+- **Wallmapu — drops:** se facilitó conseguir los materiales más escasos. La **Esencia del Wenu** sale más seguido de élites y criaturas legendarias y cae de a 1 o 2; el **Corazón de Cherufe** sube de 4,8 % / 9,6 % / 18 % a **12 % / 22 % / 40 %** según la zona; y la **Lágrima del Pillán** sale casi el doble de seguido. Efecto inmediato. Ver [Wallmapu](wallmapu.md).
+- **KOTH:** se eliminó el "KOTH Justo" (penalizaciones por equipo, victorias y racha). Quedan **KOTH Normal** (00:00, 08:00 y 16:00) y **KOTH Kits** (04:00, 12:00 y 20:00). Ver [KOTH](eventos/koth.md).
+- **Jobs:** sin tope de soportes de elaboración que paguen por trabajo. Ver [Jobs](jobs.md).
+- **Muebles y juego de cartas:** los muebles ya no salen de las cartas ni de las llaves; la llave y la caja de muebles se retiraron. El foco pasa a la [Carpintería](carpinteria.md).
+
+**Mejoras**
+- **Muebles — luces y asientos:** 32 faroles, lámparas y velas ahora dan luz y 39 sillas y bancos se pueden usar para sentarse. Los muebles ya colocados no cambian: coloca uno nuevo para ver el efecto.
+- **Mercado (`/market`):** auditado y mejorado; se cerraron abusos de manipulación de precios para mover dinero entre cuentas y se aceleraron las consultas.
+- **Chat:** ya se pueden escribir mayúsculas (se quitó el filtro anti-mayúsculas). En la trivia, las respuestas respetan la mayúscula inicial y las tildes.
+- **Pack de texturas:** se encontró por qué a algunos se les quedaba cargando (tras un reinicio el servidor tarda unos 5 minutos en publicarlo), se redujo el tiempo de espera de descarga y se apagó un segundo pack de GMusic que se mezclaba con el principal. Ver [Mis texturas no cargan](texturas-no-cargan.md).
+- **Dungeon 3:** pasa a llamarse **Fortaleza de Magma**. Ver [Dungeon 3](dungeons/dungeon-3.md).
+- **Plugins:** AxKoth 3.1.0, AxTrade 1.29.0, CMI, CMILib, DailyRewards 2.16.0 y ViaVersion/ViaBackwards actualizados. GMusic y StarShipRacing quedan en español.
+- **Fútbol:** ya no se puede entrar en el último segundo para cobrar el premio (hay que jugar al menos la mitad del tiempo mínimo). Llega el motor de **Hockey**, aún sin pista armada. Ver [Fútbol](futbol.md).
+- **PyroMining (reinicio del 20/12):** las menas que tú colocas ya no dan XP ni Zeta al romperlas. Ver [PyroMining](pyromining.md).
+- **PyroFarming (reinicio del 20/12):** los comandos de cosecha de las plantas ahora corren, y llega la "hora feliz" del granjero. Ver [PyroFarming](pyrofarming.md).
+- **PyroFishing (reinicio del 20/12):** premios de pesca por pez o rareza y nuevos datos por jugador. Ver [PyroFishing](pyrofishing.md).
+
+**Arreglos**
+- **Cervecería (Brewery):** se corrigió un choque con ValhallaMMO que hacía desaparecer parte de los ingredientes al echarlos al caldero.
+- **MapuColors y Parkour:** MapuColors ya no deja el inventario trabado ni pierdes ítems al salir de una partida, y los amuletos del menú de Accesorios ya no se pierden al usar los parkours.
+- **Monedas en Shopkeepers:** se arregló un fallo que dejaba sin valor las monedas nuevas en los trades de tiendas de jugadores. Las entregadas entre el 16/12 a las 21:15 y el 17/12 a la 01:00 aproximadamente pueden no valer: avisa al staff para cambiarlas.
+
+***
+
 ## 🗓️ Cambios del 24 al 29 de noviembre
 
 _Actualizado el 29/11/2026. Todo lo de esta lista ya está activo tras el reinicio de las 7:30 AM del 29/11._

@@ -1,6 +1,6 @@
 # ⚽ Fútbol — MapuFootball
 
-_Actualizado el 29/11/2026._
+_Actualizado el 19/12/2026._
 
 **MapuFootball** es el fútbol de Mapucraft: dos equipos, **rojo contra azul**, un balón y una cancha. Reemplaza al antiguo BlockBall y ya funciona con la cancha **BetoStadio**. Se juega igual en **Java y Bedrock**.
 
@@ -60,7 +60,7 @@ El juego lleva la cuenta de tus **goles, asistencias, partidos jugados, victoria
 
 * **MVP del partido:** el mejor jugador según sus goles (cuentan mucho), asistencias y toques; un autogol resta.
 * **Top total y top semanal:** mira los rankings con `/futbol top`. El top semanal corre de lunes a domingo.
-* **Premios:** el equipo ganador, el MVP y quienes participan reciben premios, que define el staff. Para evitar abusos, **no se paga** si el partido terminó en empate, si se canceló, si duró muy poco o si hubo muy pocos jugadores por equipo.
+* **Premios:** el equipo ganador, el MVP y quienes participan reciben premios, que define el staff. Para evitar abusos, **no se paga** si el partido terminó en empate, si se canceló, si duró muy poco o si hubo muy pocos jugadores por equipo. Desde el 19/12 tampoco cobra quien entra al final: hay que haber jugado **al menos la mitad del tiempo mínimo** del partido.
 
 ***
 
@@ -87,6 +87,9 @@ Sí. Puedes tocar el balón caminando o corriendo hacia él, y también soltar u
 
 **¿Pierdo mis cosas si el servidor se cae en medio de un partido?**
 No. Antes de entrar a la cancha el juego guarda dónde estabas y, si hay una caída o te desconectas, al volver a entrar te devuelve a ese lugar.
+
+**¿Y el Hockey?**
+El motor de **Hockey** (el mismo del fútbol, con disco y rebotes) ya está instalado en el servidor, pero **todavía no hay una pista armada**. Cuando la haya se anunciará.
 
 **¿Qué pasó con BlockBall?**
 Fue reemplazado por MapuFootball. La cancha BetoStadio se trajo desde BlockBall.

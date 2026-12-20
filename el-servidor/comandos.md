@@ -84,6 +84,10 @@ Esta es la lista de comandos del servidor y del bot de Discord. Los lugares a lo
 | `/bp` | Pase de Batalla | Todos | Towny |
 | `/limite` | cuánta XP llevas hoy por habilidad y cuánto te falta; el límite se reinicia a las 7:30 AM | Todos | Towny |
 | `/recetas` | menú de recetas personalizadas del servidor | Todos | Towny |
+| `/carpinteria` | fabrica muebles con dinero y materiales (cola con /carpinteria cola) | Todos | Towny |
+| `/texturasligero` | modo texturas ligero para tarjetas gráficas que no dibujan las armaduras 3D | Todos | Towny |
+| `/texturasdebil` | modo texturas débil para PC con poca memoria de video | Todos | Towny |
+| `/armaduras3d` | activa o desactiva las armaduras en 3D | Todos | Towny |
 | `/cratekey balance` | cuántas llaves de cajas tienes (las llaves ahora son virtuales) | Todos | Towny |
 
 ### 🎉 Eventos y diversión
@@ -93,13 +97,15 @@ Esta es la lista de comandos del servidor y del bot de Discord. Los lugares a lo
 | `/vote` | vota cada día: premios, la Piñata cada 40 votos y el Grinch cada 100 | Todos | Towny |
 | `/futbol` | fútbol rojo vs azul: menú de canchas, práctica, top y stats | Todos | Towny |
 | `/sumo` | duelos de sumo, torneos, apuestas y ranking | Todos | Towny |
+| `/duelos` | ranking ELO de duelos: perfil, top, cola, historial y premios | Todos | Towny |
+| `/regalos` | Caza de Regalos: encuentra los 30 regalos (pista con /regalos pista) | Todos | Towny |
 | `/bingo` | Bingo Diario: cartón nuevo cada día a las 07:30 | Todos | Towny |
 | `/bingoevento` | Bingo de Eventos del staff (a veces gratis) | Todos | Towny |
 | `/sorteo unirme` | participa en un sorteo del staff (/sorteo estado, /sorteo reclamar) | Todos | Towny |
 | `/amigosecreto` | Amigo Secreto: sorteo 12/12, regalos se entregan el 24/12 | Todos | Towny |
 | `/adviento` | Calendario de Adviento (diciembre) | Todos | Towny |
 | `/mapupinata estado` | votos que faltan y premios de piñata pendientes (/mapupinata reclamar) | Todos | Towny |
-| `/warp koth` | KOTH cada 4 horas: domina la zona | Todos | Towny |
+| `/warp koth` | KOTH Normal (00, 08 y 16 h) y KOTH Kits (04, 12 y 20 h): domina la zona | Todos | Towny |
 | `/warp dungeons` | dungeons con jefes y recompensas | Todos | Towny |
 | `/warp cajas` | abre tus llaves | Todos | Towny |
 | `/warp parkour` | minijuego de parkour | Todos | Towny |
@@ -202,7 +208,12 @@ Estos comandos son de los sistemas propios de Mapucraft que llegaron en noviembr
 | `/chatgames top` · `/chatgames stats` · `/chatgames toggle` | juegos del chat (alias `/mapujuegos`) | [Juegos del chat](../towny/chatgames.md) |
 | `/amigosecreto` | Amigo Secreto: `inscribirse`, `salir`, `amigo`, `regalar` | [Amigo Secreto](../towny/eventos/amigo-secreto.md) |
 | `/adviento` · `/adviento premium` | Calendario de Adviento (desde el 1 de diciembre) | [Navidad](../towny/eventos/navidad.md) |
-| `/kothjusto` | tus penalizaciones en el KOTH | [KOTH](../towny/eventos/koth.md) |
+| `/kothkits salir` | salir del KOTH Kits y recuperar tu inventario | [KOTH](../towny/eventos/koth.md) |
+| `/regalos` · `/regalos progreso` · `/regalos pista` · `/regalos top` · `/regalos reclamar` | Caza de Regalos | [Caza de Regalos](../towny/eventos/caza-de-regalos.md) |
+| `/duelos perfil [jugador]` · `top` · `historial` · `cola` · `recompensas` | ranking ELO de duelos (alias `/rankduelos`) | [Duelos](../towny/duelos.md) |
+| `/carpinteria` · `/carpinteria cola` | fabricar muebles y retirar los terminados | [Carpintería](../towny/carpinteria.md) |
+| `/texturasdebil [activar\|desactivar\|estado]` · `/armaduras3d [activar\|desactivar\|estado]` | modos de texturas | [Mis texturas no cargan](../towny/texturas-no-cargan.md) |
+| `/kit maputoki` | kit del rango especial Mapu-Toki (cada 10 días) | [Rangos](../towny/rangos.md) |
 
 ### 🧰 Utilidades
 

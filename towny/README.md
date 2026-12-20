@@ -3,7 +3,7 @@
 ¡Bienvenido a la wiki oficial del **Towny** de Mapucraft! Aquí encontrarás información detallada sobre todos los sistemas, mecánicas y contenido de esta modalidad.
 
 {% hint style="success" %}
-🆕 **Noviembre:** Sumo con apuestas, Bingo Diario y de Eventos, Dungeon 4, Fútbol, Piñatas nuevas y, para diciembre, el Grinch, el Calendario de Adviento y el Amigo Secreto. → [Ver novedades](novedades.md)
+🆕 **Diciembre:** Caza de Regalos con sorteo de una Cuenta Premium, Carpintería para fabricar muebles, Duelos con ranking ELO, KOTH Normal y Kits, balance de drops del Wallmapu, el Grinch, el Calendario de Adviento y el Amigo Secreto. → [Ver novedades](novedades.md)
 {% endhint %}
 
 ¿Eres nuevo? Empieza por la guía **[🌱 Cómo empezar](como-empezar.md)**.
@@ -32,6 +32,7 @@
 <tr><td><a href="skills.md">⚔️ Skills</a></td></tr>
 <tr><td><a href="encantamientos.md">✨ Encantamientos</a></td></tr>
 <tr><td><a href="crafteos.md">🔨 Crafteos Custom</a></td></tr>
+<tr><td><a href="carpinteria.md">🪚 Carpintería</a></td></tr>
 <tr><td><a href="battlepass.md">🎖️ Battle Pass</a></td></tr>
 <tr><td><a href="misiones-y-recompensas.md">📋 Misiones y Recompensas</a></td></tr>
 <tr><td><a href="pyromining.md">⛏️ PyroMining</a></td></tr>
@@ -43,11 +44,13 @@
 
 <table data-view="cards"><thead><tr><th></th></tr></thead><tbody>
 <tr><td><a href="dungeons/README.md">🏰 Dungeons</a></td></tr>
+<tr><td><a href="wallmapu.md">🌀 Wallmapu</a></td></tr>
 <tr><td><a href="eventos/README.md">🎯 Eventos</a></td></tr>
 <tr><td><a href="cajas.md">🗝️ Cajas y Llaves</a></td></tr>
 <tr><td><a href="minijuegos.md">🎮 Mini-juegos</a></td></tr>
 <tr><td><a href="futbol.md">⚽ Fútbol</a></td></tr>
 <tr><td><a href="sumo.md">🥋 Sumo</a></td></tr>
+<tr><td><a href="duelos.md">🗡️ Duelos y ranking ELO</a></td></tr>
 <tr><td><a href="parkours.md">🧗 Parkours cortos</a></td></tr>
 <tr><td><a href="bingo-diario.md">🎟️ Bingo Diario</a></td></tr>
 <tr><td><a href="bingo-evento.md">🎉 Bingo de Eventos</a></td></tr>

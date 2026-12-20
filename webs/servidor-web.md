@@ -19,6 +19,9 @@ Los datos se actualizan solos: el bot del Discord los envía a la web cada pocos
 | 🏆 **Rankings** | [/ranking](https://servidor.mapucraft.com/ranking) | Los mejores de Mapucraft, incluido el top de votantes |
 | 🗺️ **Mapa** | [/mapa](https://servidor.mapucraft.com/mapa) | Mapa interactivo en tiempo real con ciudades, naciones y territorios |
 | 💱 **Mercado** | [/mercado](https://servidor.mapucraft.com/mercado) | Precio de los ítems del [mercado global](../towny/economia/mercado.md) y cuánto han subido o bajado |
+| 🎁 **Drops** | [/drops](https://servidor.mapucraft.com/drops) | Qué suelta cada jefe y mob de las [Dungeons](../towny/dungeons/README.md) y del [Wallmapu](../towny/wallmapu.md), con su **porcentaje real**, ejemplo por 100 muertes y un simulador. Se actualiza en vivo con la configuración del servidor |
+| 🛠️ **Crafteos** | [/crafteos](https://servidor.mapucraft.com/crafteos) | Las recetas custom del servidor, con buscador (ver [Crafteos](../towny/crafteos.md)) |
+| 🧰 **Kits** | [/kits](https://servidor.mapucraft.com/kits) | Los kits y packs de clase, con sus ítems |
 | 🐾 **Mascotas** | [/mascotas](https://servidor.mapucraft.com/mascotas) | Las 200 [mascotas](../towny/mascotas.md) en 3D, con precio y rareza |
 | 🎯 **Tienda** | [/tienda](https://servidor.mapucraft.com/tienda) | Meta del mes, top de donadores y compras recientes |
 | 🏅 **Comunidad** | [/comunidad](https://servidor.mapucraft.com/comunidad) | Ciudad y nación del mes e hitos de los jugadores |

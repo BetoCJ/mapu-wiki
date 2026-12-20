@@ -1,6 +1,10 @@
-# 🔴 Dungeon 3 — El Nether
+# 🔴 Dungeon 3 — Fortaleza de Magma
 
-_Actualizado el 23/11/2026 con los datos reales del servidor._
+_Actualizado el 19/12/2026._
+
+{% hint style="info" %}
+Desde el 15 de diciembre la Dungeon 3 pasa a llamarse **«Fortaleza de Magma»** (antes «El Nether», nombre que se confundía con el Nether vanilla); así aparece en la sección [/drops](https://servidor.mapucraft.com/drops) de la web. Es la misma dungeon.
+{% endhint %}
 
 {% hint style="info" %}
 🗓️ **Disponible desde el 13 de noviembre.** → [Hoja de ruta](../hoja-de-ruta.md)

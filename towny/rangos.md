@@ -1,5 +1,7 @@
 # 🏆 Rangos
 
+_Actualizado el 19/12/2026._
+
 Los rangos definen tu progreso y estatus en el servidor. Hay dos tipos: los **rangos de progresión**, que se ganan jugando, y los **rangos de donación**, que se obtienen apoyando el servidor y duran 30 días.
 
 Usa `/rankup` para ver tus requisitos actuales y subir de rango cuando los cumplas.
@@ -101,6 +103,10 @@ El **Rango Especial** es un rango premium en el que el jugador **elige librement
 | **Mascotas** | 10 ranuras |
 | **Kit exclusivo** | Según el prefijo elegido |
 
+### 🆕 Mapu-Toki *(nuevo, 17 de diciembre)*
+
+**Mapu-Toki** es un prefijo nuevo del Rango Especial, con **nombre en degradado** y un **kit propio**: se reclama con `/kit maputoki` y puedes volver a pedirlo **cada 10 días**.
+
 ### 🏷️ Prefijos disponibles
 
 El jugador elige uno de los siguientes prefijos, cada uno con gradiente de color propio y efecto de obfuscación a los lados:
@@ -117,7 +123,7 @@ El jugador elige uno de los siguientes prefijos, cada uno con gradiente de color
 | **Liwen** | Amarillo-verde |
 | **Colocolo** | Escala de grises |
 
-En total hay **23 prefijos** disponibles: Ayewün, Colocolo, Galvarino, Kaikaivilu, Kolchau, Küyen, Liwen, Llampuzken, Llinki, Mawun, Millangeru, Nahuel, Newen, Ngendengun, Ngunechen, Nguru, Rayen, Spit, Chiway, Kultrunka, Lifko, Llanka y Pangi.
+En total hay **24 prefijos** disponibles: Ayewün, Colocolo, Galvarino, Kaikaivilu, Kolchau, Küyen, Liwen, Llampuzken, Llinki, Mawun, Millangeru, Nahuel, Newen, Ngendengun, Ngunechen, Nguru, Rayen, Spit, Chiway, Kultrunka, Lifko, Llanka, Pangi y **Mapu-Toki**.
 
 ***
 

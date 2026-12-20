@@ -49,3 +49,10 @@ La modalidad Skyblock se archivó el 2026-11-01: sus páginas están en `_archiv
 - **`towny/permisos-rangos.md`:** sigue sin estar en SUMMARY ni en git a propósito.
 - **AFK:** regla de 60 min seguidos probada solo por revisión de código (no con un jugador).
 
+## Revisión 19/12/2026 (ver contexto/historial/changelogs/WIKI-ACTUALIZACION-2026-12-19.md)
+
+- `towny/cajas.md`: se quitó a mano la Caja y la Llave de Muebles (retiradas el 17/12) dentro de la sección generada; si se vuelve a ejecutar `generar_wiki.py --solo cajas` con datos viejos, reaparecen. Regenerar solo con una foto fresca de producción.
+- `bot/GUIA_TOWNY.md` y `bot/servidor-towny/comandos.json` NO se regeneraron tras agregar comandos a `comandos.yml`; ejecutar `generar_comandos.py` cuando se quiera sincronizar el bot.
+- `towny/wallmapu.md`: porcentajes del buff del 19/12 tomados del pedido del dueño (la copia local de MythicMobs es anterior al buff); Lágrima del Pillán en élites cerca/medio no publicada.
+- `towny/skills.md`: el comentario HTML `PRESTIGIO-PREPARADO` marca dónde irá la sección de nuevos prestigios cuando se despliegue el plan del 19/12.
+

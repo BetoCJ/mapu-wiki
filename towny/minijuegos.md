@@ -1,6 +1,6 @@
 # 🎮 Mini-juegos
 
-_Actualizado el 29/11/2026._
+_Actualizado el 19/12/2026._
 
 Mapucraft cuenta con varios mini-juegos disponibles para toda la comunidad. Están en la zona de ocio accesible desde el spawn principal o mediante `/warps` (→ [lista de warps](../el-servidor/warps.md)).
 
@@ -9,6 +9,7 @@ Mapucraft cuenta con varios mini-juegos disponibles para toda la comunidad. Est�
 | Juego | Cómo se juega | Página |
 |---|---|---|
 | ⚽ **Fútbol** | Rojo contra azul en la cancha BetoStadio, con práctica, estadísticas y top semanal (`/futbol`) | [Fútbol](futbol.md) |
+| 🗡️ **Duelos y ranking ELO** | Duelos 1v1 con kits, modo justo y ranking con ligas (`/duelos`, `/warp preduels`) | [Duelos](duelos.md) |
 | 🥋 **Sumo** | Duelos de empujones 1v1 y torneos, con apuestas opcionales y de espectador (`/sumo`, `/warp sumo`) | [Sumo](sumo.md) |
 | 🧗 **Parkours cortos** | 4 parkours con cronómetro y premios semanales (`/mpk lobby`) | [Parkours cortos](parkours.md) |
 | 🎟️ **Bingo Diario** | Un cartón nuevo cada día: entrega ítems y gana dinero (`/bingo`) | [Bingo Diario](bingo-diario.md) |
@@ -112,24 +113,20 @@ Compite construyendo la mejor obra según el tema anunciado. Los demás jugadore
 
 ## ⚔️ Duels — 1v1
 
-Reta a otro jugador a un duelo directo. Puedes elegir kit, arena y apostar dinero en el combate.
+Reta a otro jugador a un duelo directo con kits. Desde diciembre está en español, con **modo justo** (vida normal, sin habilidades de ValhallaMMO ni encantamientos especiales) y un **ranking ELO con ligas**. Las apuestas de dinero están desactivadas. → [Duelos y ranking ELO](duelos.md)
 
 | | |
 |---|---|
 | **Warp** | `/warp preduels` |
-| **Apuestas** | Soporta apuestas en dinero con `/duel [jugador] [monto]` |
-| **Kits** | Selección de kits disponibles antes del duelo |
-| **KeepInventory** | No pierdes tu inventario real — se usan los ítems del kit |
-
-### 📜 Comandos
+| **Kits y arenas** | 5 kits y 3 arenas |
+| **Duración máxima** | 10 minutos |
 
 | Comando | Descripción |
 |---|---|
 | `/duel [jugador]` | Enviar solicitud de duelo |
-| `/duel [jugador] [monto]` | Duelo con apuesta de dinero |
-| `/duel accept` | Aceptar un duelo entrante |
-| `/duel deny` | Rechazar un duelo |
+| `/duel accept` · `/duel deny` | Aceptar o rechazar un duelo entrante |
 | `/duel spectate [jugador]` | Espectar un duelo activo |
+| `/duelos` | Menú del ranking ELO |
 
 ***
 

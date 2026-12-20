@@ -1,6 +1,10 @@
 # 🗝️ Cajas y Llaves
 
-_Actualizado el 29/11/2026 (tablas de premios generadas desde la configuración del servidor del 17/11)._
+_Actualizado el 19/12/2026 (tablas de premios generadas desde la configuración del servidor del 17/11)._
+
+{% hint style="warning" %}
+🪑 **Desde el 17 de diciembre ya no existe la Llave de Muebles ni la Caja de Muebles** (se retiraron de la tienda, la web, Discord, las cajas y los premios de KOTH). Los muebles ahora se fabrican en la [Carpintería](carpinteria.md). En las cajas que la tenían de premio, el resto de premios conserva su peso.
+{% endhint %}
 
 El servidor tiene un sistema de **cajas de recompensas** que se abren con llaves especiales. Las cajas están físicamente en `/warp cajas`. Cada caja tiene su propia tabla de premios, desde materiales comunes hasta ítems exclusivos del servidor.
 
@@ -387,7 +391,6 @@ Llave: **🏗 Llave Decoración** · Premios: **47**
 | Glass x64 | Común | 2.28% |
 | Horn Coral Block x32 | Común | 2.28% |
 | Host Armor Trim Smithing Template | Común | 2.28% |
-| Llave Muebles | Común | 2.28% |
 | Llave Peluches | Común | 2.28% |
 | Mycelium x32 | Común | 2.28% |
 | Ochre Froglight x32 | Común | 2.28% |
@@ -871,78 +874,6 @@ Llave: **✦ Llave Mapu** · Premios: **21**
 | Experience Bottle x64 | Poco Común | 7.69% |
 | Golden Apple x2 | Poco Común | 7.69% |
 | Golden Apple x3 | Poco Común | 7.69% |
-
-### Caja Muebles
-
-Llave: **Llave Muebles** · Premios: **904**
-
-| Rareza | Premios | Probabilidad total |
-|---|---|---|
-| Común | 904 | 100% |
-
-| Premio | Rareza | Probabilidad |
-|---|---|---|
-| 2Shelftable | Común | 0.11% |
-| 2Shelftabledark | Común | 0.11% |
-| Airconditionerblack | Común | 0.11% |
-| Airconditionerwhite | Común | 0.11% |
-| Alchemical Cube | Común | 0.11% |
-| Aquariumblack | Común | 0.11% |
-| Aquariumwhite | Común | 0.11% |
-| Arcana Workbench | Común | 0.11% |
-| Arcana Workbench 1 | Común | 0.11% |
-| Books Of Knowledge | Común | 0.11% |
-| Bookshelfblack | Común | 0.11% |
-| Bookshelfdark | Común | 0.11% |
-| Bookshelfwhite | Común | 0.11% |
-| Bookshelfwooden | Común | 0.11% |
-| Cafe Awning | Común | 0.11% |
-| Cafe Cafecounter1 | Común | 0.11% |
-| Cafe Cafecounter2 | Común | 0.11% |
-| Cafe Cafelamps | Común | 0.11% |
-| Cafe Cakeshelf | Común | 0.11% |
-| Cafe Cashregister | Común | 0.11% |
-| Cafe Chair1 | Común | 0.11% |
-| Cafe Chair2 | Común | 0.11% |
-| Cafe Coffeecup | Común | 0.11% |
-| Cafe Coffeemachinebeige | Común | 0.11% |
-| Cafe Coffeemachineblack | Común | 0.11% |
-| Cafe Coffeemachinegray | Común | 0.11% |
-| Cafe Coffeemachinered | Común | 0.11% |
-| Cafe Coffeemachinewhite | Común | 0.11% |
-| Cafe Coffeetable | Común | 0.11% |
-| Cafe Cupshelf | Común | 0.11% |
-| Cafe Menuboard | Común | 0.11% |
-| Cafe Stool | Común | 0.11% |
-| Cafe Streetlamp | Común | 0.11% |
-| Calcination Furnace | Común | 0.11% |
-| Cart | Común | 0.11% |
-| Casino Century Furniture Back Jack Table | Común | 0.11% |
-| Casino Century Furniture Carpet | Común | 0.11% |
-| Casino Century Furniture Chair | Común | 0.11% |
-| Casino Century Furniture Chip | Común | 0.11% |
-| Casino Century Furniture Coin Decoration | Común | 0.11% |
-| Casino Century Furniture Glass Chip | Común | 0.11% |
-| Casino Century Furniture Leather Bag | Común | 0.11% |
-| Casino Century Furniture Money | Común | 0.11% |
-| Casino Century Furniture Poker Table | Común | 0.11% |
-| Casino Century Furniture Roulette Table | Común | 0.11% |
-| Ceilingfanblack | Común | 0.11% |
-| Ceilingfanwhite | Común | 0.11% |
-| Chair | Común | 0.11% |
-| Christmas Cookies Merchant | Común | 0.11% |
-| Christmas Cookies Merchant Cart | Común | 0.11% |
-| Coach | Común | 0.11% |
-| Coffeetable | Común | 0.11% |
-| Coffeetableblack | Común | 0.11% |
-| Coffeetabledark | Común | 0.11% |
-| Coffeetablewhite | Común | 0.11% |
-| Comfortablechairbeige | Común | 0.11% |
-| Comfortablechairblack | Común | 0.11% |
-| Comfortablechairblack | Común | 0.11% |
-| Comfortablechairblue | Común | 0.11% |
-| Comfortablechairgray | Común | 0.11% |
-| _… y 844 premios más (los más comunes)_ | | |
 
 ### 🎄 Caja Navidad — Apertura
 

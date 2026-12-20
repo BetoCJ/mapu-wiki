@@ -64,7 +64,10 @@ Juegas desde cualquier edición en el **mismo mundo**, sin cambiar de cuenta. �
 <tr><td><a href="towny/encantamientos.md">✨ 221 Encantamientos</a></td></tr>
 <tr><td><a href="towny/mascotas.md">🐾 184 Mascotas en 3D</a></td></tr>
 <tr><td><a href="towny/dungeons/README.md">🏰 5 Dungeons</a></td></tr>
-<tr><td><a href="towny/eventos/README.md">🎯 Eventos: KOTH, Piñata, Grinch y Navidad</a></td></tr>
+<tr><td><a href="towny/eventos/README.md">🎯 Eventos: KOTH, Caza de Regalos, Piñata, Grinch y Navidad</a></td></tr>
+<tr><td><a href="towny/wallmapu.md">🌀 Wallmapu y sus drops</a></td></tr>
+<tr><td><a href="towny/carpinteria.md">🪚 Carpintería: fabrica tus muebles</a></td></tr>
+<tr><td><a href="towny/duelos.md">🗡️ Duelos y ranking ELO</a></td></tr>
 <tr><td><a href="towny/futbol.md">⚽ Fútbol</a></td></tr>
 <tr><td><a href="towny/sumo.md">🥋 Sumo con apuestas</a></td></tr>
 <tr><td><a href="towny/bingo-diario.md">🎟️ Bingo Diario</a></td></tr>

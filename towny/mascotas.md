@@ -46,13 +46,13 @@ Antes de comprar puedes verlas todas **girando en 3D** en [servidor.mapucraft.co
 ## 📖 Catálogo completo
 
 <!-- AUTO:inicio mascotas -->
-Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints** en `/mascotasespeciales` y se puede ver girando en 3D en [servidor.mapucraft.com/mascotas](https://servidor.mapucraft.com/mascotas).
+Hay **203 mascotas especiales** a la venta. Cada una se compra con **MapuPoints** en `/mascotasespeciales` y se puede ver girando en 3D en [servidor.mapucraft.com/mascotas](https://servidor.mapucraft.com/mascotas).
 
 | Rareza | Precio | Mascotas |
 |---|---:|---:|
-| 🟢 Comunes | 120 MapuPoints | 32 |
-| 🔵 Raras | 250 MapuPoints | 45 |
-| 🟣 Épicas | 450 MapuPoints | 53 |
+| 🟢 Comunes | 120 MapuPoints | 41 |
+| 🔵 Raras | 250 MapuPoints | 52 |
+| 🟣 Épicas | 450 MapuPoints | 56 |
 | 🟡 Legendarias | 800 MapuPoints | 54 |
 
 ### 🟢 Comunes · 120 MapuPoints
@@ -60,6 +60,8 @@ Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints*
 | Mascota | Descripción |
 |---|---|
 | **Búho Nevado** | Un búho blanco como la nieve. |
+| **Chibi Diablillo** | Un diablillo chibi con tridente. |
+| **Chibi Espantapájaros** | Un espantapájaros chibi que te sigue. |
 | **Chibi Frankenstein** | El monstruo de Frankenstein, en miniatura. |
 | **Chibi Momia** | Una momia chibi envuelta en vendas. |
 | **Cubee Cangrejo Caramelo** | Un dulce cangrejo de maíz confitado. |
@@ -71,12 +73,16 @@ Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints*
 | **Cubee Serpiente Cupcake** | Una serpiente de cupcake. |
 | **Cubee Tiburón Croissant** | Un tiburón recién horneado. |
 | **Flinx** | Una bolita de nieve adorable. |
+| **Flor Sanadora** | Una flor que cura. |
 | **Gato Bombay** | Negro como la noche. |
 | **Gato Europeo** | El clásico gato de siempre. |
 | **Gato Fold Escocés** | Orejitas dobladas. |
 | **Gato Maine Coon** | Un gigante peludo. |
 | **Gato Munchkin** | Patitas cortas, gran corazón. |
 | **Gato Siamés** | Elegante y hablador. |
+| **Globo Alma del Enterrador** | El alma del enterrador, atada a un globo. |
+| **Globo Araña** | Un globo arácnido que te sigue en Halloween. |
+| **Globo Brujo Calabaza** | Un globo del brujo calabaza que flota contigo. |
 | **Globo Búho** | Un globito que te sigue. |
 | **Globo Conejo** | Un globito que te sigue. |
 | **Globo Guepardo** | Un globito que te sigue. |
@@ -84,7 +90,10 @@ Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints*
 | **Globo Ratón** | Un globito que te sigue. |
 | **Globo Zorro** | Un globito que te sigue. |
 | **Gremlin Nevado** | Travieso y peludo. |
+| **Marioneta Calabaza Mini** | La versión diminuta de la marioneta de calabaza. |
 | **Pingüino** | Un pingüino muy simpático. |
+| **Robot Bruno** | Un robot leal que te sigue a todas partes. |
+| **Robot Cowbot** | Un robot vaquero de lo más simpático. |
 | **Robot Data** | Un robot curioso lleno de circuitos. |
 | **Robot Long Bottom** | Un robot de patas largas y paso firme. |
 | **Sift Blub** | Una bola gelatinosa y mansa que embiste a quien te ataca. |
@@ -105,12 +114,14 @@ Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints*
 | **Eevee Playa** | Un Eevee que ama la arena y el sol. |
 | **Elemental Ancestral** | Un espíritu de tiempos antiguos. |
 | **Elemental de Agua** | Un espíritu del agua. |
+| **Fuego Fatuo** | Una luz errante que te sigue. |
 | **Gato Caído** | Un gato del reino caído. |
 | **Gato de Fuego** | Un felino en llamas. |
 | **Jabalí Domado** | Un jabalí fiel. Se puede montar. |
 | **Knuckles** | El guardián de la Esmeralda Maestra. |
 | **Lagarto Acuático** | Nada tan bien como corre. |
 | **Lagarto de Lava** | Su piel late como un volcán. |
+| **Marioneta Calabaza** | Una marioneta de calabaza que baila a tu lado. |
 | **Mega Aerodáctilo** | Un depredador prehistórico de alas afiladas. |
 | **Mega Ampharos** | Una oveja eléctrica que ilumina la noche. |
 | **Mega Beedrill** | Una abeja guerrera de aguijones veloces. |
@@ -132,10 +143,15 @@ Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints*
 | **Robot Bailarín** | Un robot que baila a tu lado. |
 | **Robot Magnético** | Atrae todo lo metálico. |
 | **Rouge** | Cazadora de tesoros. |
+| **Sabueso Calabaza** | Un sabueso con cabeza de calabaza. |
+| **Semillita** | Una semilla con vida propia. |
 | **Sift Pollinator** | Una criatura pacifica cuyo aguijon envenena. |
 | **Smilodon de la Sabana** | Un felino de colmillos enormes. |
 | **Snoopy Malvado** | Un Snoopy con muy malas intenciones. |
 | **Sonic** | Gotta go fast! |
+| **Sprout Anciano** | Un brote sabio con siglos de raíces. |
+| **Sprout de Cosecha** | Un brote con aroma a cosecha. |
+| **Sprout Florecido** | Un brote cubierto de flores. |
 | **Sprout Rex** | Un dinosaurio verde que ruge bajito. |
 | **Tails** | El mejor amigo de Sonic. |
 | **Trevius Mini** | La versión adorable del jefe Trevius. |
@@ -197,6 +213,9 @@ Hay **184 mascotas especiales** a la venta. Cada una se compra con **MapuPoints*
 | **Smilodon de Medianoche** | Caza mientras todos duermen. |
 | **Smilodon Ártico** | Colmillos de hielo y piel blanca. |
 | **Sprout Espectral** | Un brote de otro mundo. |
+| **Sprout Rex Anciano** | Un rex antiguo cubierto de musgo. |
+| **Sprout Rex de Cosecha** | Un rex que protege los cultivos. |
+| **Sprout Rex Florecido** | Un rex que huele a primavera. |
 | **Unicornio** | Una criatura mágica. |
 | **Warden Mini** | Un Warden pequeñito... pero Warden. |
 
