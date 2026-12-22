@@ -214,6 +214,8 @@ Estos comandos son de los sistemas propios de Mapucraft que llegaron en noviembr
 | `/carpinteria` · `/carpinteria cola` | fabricar muebles y retirar los terminados | [Carpintería](../towny/carpinteria.md) |
 | `/texturasdebil [activar\|desactivar\|estado]` · `/armaduras3d [activar\|desactivar\|estado]` | modos de texturas | [Mis texturas no cargan](../towny/texturas-no-cargan.md) |
 | `/kit maputoki` | kit del rango especial Mapu-Toki (cada 10 días) | [Rangos](../towny/rangos.md) |
+| `/crowns ayuda` · `/crown` · `/crowns` · `/crowns usar <nombre>` | tus coronas y sus poderes | [Throne](../towny/throne.md) |
+| `/mascotavolar` · `/mascotavolar confirmar` | comprar el vuelo de mascotas ($250,000) | [Mascotas](../towny/mascotas.md) |
 
 ### 🧰 Utilidades
 

@@ -34,6 +34,7 @@
 
 ## ⚔️ Towny · Progresión
 * [Jobs](towny/jobs.md)
+* [👑 Throne: las coronas](towny/throne.md)
 * [Skills](towny/skills.md)
   * [🧪 Guía de Pociones](towny/pociones.md)
 * [Encantamientos](towny/encantamientos.md)

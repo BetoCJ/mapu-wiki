@@ -21,6 +21,29 @@ Antes de comprar puedes verlas todas **girando en 3D** en [servidor.mapucraft.co
 
 ***
 
+## 🪽 Volar con tu mascota
+
+Volar montado en tu mascota es una **compra única y permanente** de **$250,000** (dinero del juego, no MapuPoints).
+
+| Comando | Qué hace |
+|---|---|
+| `/mascotavolar` (o `/volarmascota`) | Muestra el precio y los requisitos |
+| `/mascotavolar confirmar` | Compra el vuelo (tienes 30 segundos tras ver el precio) |
+
+**Necesitas:** una **mascota voladora** con la habilidad **Montar (Ride)** activa (nivel 20 en la mayoría de sus árboles). Sin comprar el vuelo, la mascota camina normal.
+
+| Mascota | Subir | Bajar de altura | Desmontar |
+|---|---|---|---|
+| Con asiento | Saltar | Agacharse | Agacharse en el suelo |
+| Sin asiento | Mantener salto, o mirar arriba y avanzar | Mirar abajo y avanzar | Agacharse |
+
+* **Solo** se puede volar en el mundo principal, el Nether y el mundo de recursos.
+* **No** se vuela en dungeons, arenas (`vacio`), `jumbo`, `warps`, el End, las zonas protegidas que lo prohíban ni durante **15 segundos** tras un golpe entre jugadores o sus mascotas.
+* Si entras volando a un lugar prohibido, te bajas de la mascota. Al dejar de volar caes lento y sin daño (hasta 60 segundos).
+* Si ya ibas montado al comprar el vuelo, o al salir de una zona prohibida, **bájate y vuelve a montar**.
+
+***
+
 ## 💠 ¿Cómo consigo MapuPoints?
 
 | Forma | Detalle |

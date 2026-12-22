@@ -1,6 +1,6 @@
 # 💼 Jobs
 
-_Actualizado el 19/12/2026._
+_Actualizado el 22/12/2026._
 
 El sistema de **Jobs** (empleos) te permite ganar dinero realizando distintas actividades en el servidor. Elige el trabajo que más se adapte a tu estilo de juego y sube de nivel para aumentar tus ganancias.
 
@@ -24,6 +24,7 @@ El sistema de **Jobs** (empleos) te permite ganar dinero realizando distintas ac
 | ✨ **Encantador** | Encantar armas y herramientas |
 | 🗺️ **Explorador** | Explorar el mapa |
 | ⚔️ **Herrero de Armas** | Fabricar y reparar armas |
+| 🍳 **Chef** | Preparar comida en la mesa de crafteo |
 
 ***
 
@@ -39,6 +40,10 @@ El sistema de **Jobs** (empleos) te permite ganar dinero realizando distintas ac
 | `/jobs top` | Ver el ranking de niveles |
 | `/jobs quests` | Ver tus misiones diarias activas |
 | `/jobs toggle` | Activar o desactivar el chat del trabajo |
+
+{% hint style="success" %}
+Salir de un trabajo **ya no te quita niveles**: si vuelves a entrar, recuperas tu nivel y experiencia.
+{% endhint %}
 
 ***
 
@@ -68,7 +73,7 @@ Con 2 trabajos recibes un **3% menos** por trabajo. Con 3 trabajos un **6% menos
 
 ### Recompensas por nivel
 
-Todos los trabajos otorgan una recompensa en dinero cada 5 niveles:
+Los trabajos otorgan una recompensa en dinero cada 5 niveles (excepto [Chef](#chef), que la entrega desde su menú):
 
 | Nivel | Recompensa |
 |---|---|
@@ -88,7 +93,7 @@ Todos los trabajos otorgan una recompensa en dinero cada 5 niveles:
 Al alcanzar el **nivel 200** (nivel máximo) también recibes una recompensa especial de **$5,000** adicionales y se anuncia en el servidor.
 
 {% hint style="info" %}
-El pago de recompensas por nivel es automático. No necesitas reclamar nada.
+El pago de recompensas por nivel es automático, salvo en Chef, donde se reclama en `/trabajos`.
 {% endhint %}
 
 ***
@@ -113,6 +118,7 @@ La cantidad de misiones diarias varía por trabajo:
 | Encantador | 1 |
 | Explorador | 1 |
 | Herrero de Armas | 1 |
+| Chef | 1 |
 
 ***
 
@@ -310,6 +316,31 @@ Gana dinero preparando pociones en el soporte de elaboración. Desde el 15/12/20
 | Lágrima de Ghast | $30.70 |
 | Pie de conejo | $30.10 |
 | Aliento de Dragón | $43.00 |
+
+***
+
+## 🍳 Chef
+
+Gana dinero preparando comida en la mesa de crafteo. Se elige en `/trabajos` (la pestaña junto a Cervecero). El horno, el ahumador y la fogata **no pagan**.
+
+### Pagos por acción (ingreso base, Craft)
+
+| Comida | Ingreso base |
+|---|---|
+| Galleta | $0.80 |
+| Pan | $1.00 |
+| Tarta de calabaza | $1.50 |
+| Estofado de champiñones | $1.50 |
+| Estofado sospechoso | $1.50 |
+| Estofado de conejo | $4.00 |
+
+{% hint style="info" %}
+Se paga **una vez por acción de crafteo**: hacer 64 panes de golpe con shift-clic cuenta una sola vez.
+{% endhint %}
+
+### Recompensas de Chef
+
+El dinero de cada 5 niveles (nivel ÷ 5 × $1,000, hasta el nivel 150) **no llega automáticamente**: se cobra **una sola vez** en el menú de recompensas de Chef en `/trabajos`, sumado al premio de la casilla. Las misiones diarias piden craftear comida y pagan entre $100 y $4,000 según tu nivel. Al llegar al nivel 200 recibes $5,000.
 
 ***
 

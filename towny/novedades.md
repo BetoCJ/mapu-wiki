@@ -8,6 +8,16 @@ Lo último que llegó a Mapucraft con la **temporada 2**.
 
 ***
 
+## 🗓️ Cambios del 22 de diciembre
+
+**Nuevo**
+- **Throne:** coronas pasivas con habilidades, sin ocupar el casco. Ver [Throne](throne.md).
+- **Trabajo Chef:** gana dinero crafteando comida (`/trabajos`). Ver [Jobs](jobs.md).
+- **Jobs:** salir de un trabajo ya no te quita niveles. Ver [Jobs](jobs.md).
+- **Vuelo de mascotas:** compra única de $250,000 con `/mascotavolar`. Ver [Mascotas](mascotas.md).
+
+***
+
 ## 🗓️ Cambios del 15 al 19 de diciembre
 
 _Actualizado el 19/12/2026. Lo marcado con **(reinicio del 20/12)** entra con el reinicio de las 07:30 de ese día._

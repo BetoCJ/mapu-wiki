@@ -1,0 +1,590 @@
+# 👑 Throne: las coronas
+
+_Actualizado el 22/12/2026._
+
+Con **Throne** cada jugador tiene una **corona** con poderes propios: una pasiva, un paquete de ventajas, dos habilidades y, en algunas, una definitiva. Lo que se explica aquí funciona así **desde el 22/12**.
+
+***
+
+## 🚀 Guía rápida para empezar
+
+1. **Entra al servidor** y mira la presentación de tu primera corona. Verás un mensaje de bienvenida con su nombre.
+2. **Escribe `/crowns ayuda`**: te muestra tu corona activa, sus poderes, los controles de tu edición (Java o Bedrock) y los comandos.
+3. **Sal a una zona sin protección** y agáchate + clic derecho (Bedrock: doble toque de agacharte) para usar tu primera habilidad.
+4. **Prueba la secundaria:** agacharse + clic izquierdo (Bedrock: agacharse + saltar).
+5. **Juega con la corona activa** para subir su nivel y completa tus tareas diarias.
+6. **Mejórala** con Mejoradores de Corona: en Grado III desbloqueas el Despertar y, si tu corona la tiene, la definitiva.
+
+### 💬 Avisos sobre la barra de objetos
+
+Sobre la barra de objetos aparece un aviso con **cómo lanzar tus poderes**, o el **motivo** por el que no puedes usarlos (en pausa, cargando, o inactiva por mundo, zona o permiso). Sale al entrar, al cambiar o reactivar la corona y al agacharte (como máximo cada 30 s).
+
+***
+
+## 🎁 Tu primera corona y las coronas pasivas
+
+* La primera vez que entras recibes **una corona al azar**, con una animación de presentación.
+* La corona es **pasiva**: está guardada en el servidor, **no ocupa el casco** y no tienes que llevar ningún objeto. El casco queda libre para tu armadura.
+* Puedes tener **varias coronas**, pero solo una está **activa**.
+* Las coronas antiguas en forma de casco se retiran solas de tu inventario, casco, cursor y cofre de ender (las que estén en cofres, al abrirlos). No pierdes nada: la corona sigue siendo tuya.
+* Los jugadores de Bedrock no ven las texturas propias de las coronas.
+
+### 📕 El emblema
+
+Al entrar recibes una vez un **emblema**: un libro con la textura de tu corona.
+
+* Es **decorativo**, no da poderes. Puedes moverlo, guardarlo, regalarlo o tirarlo.
+* Quien lo reciba **no obtiene tu corona**.
+* Con clic derecho sobre el emblema de otra corona **que ya sea tuya** cambias a ella.
+* Si tenías el inventario lleno o lo perdiste, pídelo con `/crowns emblema`.
+
+***
+
+## 📜 Comandos
+
+| Comando | Descripción |
+|---|---|
+| `/crown` | Menú de tu corona |
+| `/crowns ayuda` | Tu corona activa, sus poderes, controles y comandos (puedes hacer clic en ellos) |
+| `/crowns` | Lista tus coronas y marca la activa |
+| `/crowns usar <nombre>` | Cambia a otra corona tuya (30 s de espera entre cambios) |
+| `/crowns emblema` | Te da el emblema de la corona activa |
+| `/crowns poderes` | Desactiva o activa los poderes (se recuerda al reconectar) |
+| `/settings` | Ajustes de HUD, efectos y sonido |
+| `/upgrades` | Mejoras de tu corona |
+| `/tier` | Ver el grado de tu corona |
+| `/energy` | Ver tu energía PvP |
+| `/withdraw [cantidad]` | Embotellar energía |
+| `/trust <jugador>` · `/untrust <jugador>` | Tu corona deja de dañar a ese jugador (o vuelve a dañarlo) |
+
+***
+
+## 🎮 Controles
+
+| Acción | Java | Bedrock |
+|---|---|---|
+| Habilidad primaria | Agacharse + clic derecho | Doble toque de agacharse |
+| Habilidad secundaria | Agacharse + clic izquierdo | Agacharse + saltar |
+| Definitiva | Agacharse + F (cambiar de mano) | Solo Java (excepción: Infinito) |
+
+{% hint style="info" %}
+Al agacharte, el clic lanza la habilidad incluso si apuntas a un bloque. En Java, con las dos manos vacías, también puedes usar la primaria con un doble toque de agacharte.
+{% endhint %}
+
+***
+
+## 🎲 Rarezas y cómo conseguir coronas
+
+Hay dos formas: la **corona al azar** de tu primera entrada y la **fabricación**.
+
+| Rareza | Probabilidad al azar | Coronas |
+|---|---|---|
+| Común | ~65 % | Naturaleza, Glacial, Fantasma |
+| Rara | ~25 % | Bastión, Infernal, Abisal, Tectónica, Lunar |
+| Legendaria | ~7 % | Trueno, Solar, Vanguardia |
+| Mítica | ~3 % | Vacío, Cronos, Resonante, Sanguina |
+| Secreta | ~0,1 % (1 de cada 1.000) | Azur, Infinito, Maldición, Monarca |
+
+{% hint style="info" %}
+Las coronas **Señor Demonio**, **Valhalla** y **Astra** son de administración: no salen al azar, no tienen receta y los jugadores no pueden obtenerlas.
+{% endhint %}
+
+### 🔨 Fabricación
+
+**1. Corona en Blanco** (no hace nada por sí sola):
+
+| | | |
+|---|---|---|
+| Bloque de oro | Diamante | Bloque de oro |
+| Bloque de oro | Casco de oro | Bloque de oro |
+
+**2. Receta de cada corona**, siempre con la **Corona en Blanco en el centro**. Las letras indican la posición en la mesa de 3×3 (**B** = Corona en Blanco):
+
+| Rareza | Forma | Materiales fijos |
+|---|---|---|
+| Común | `I T I` / `T B T` / `I T I` | I = lingote de hierro |
+| Rara | `D T D` / `T B T` / `D T D` | D = diamante |
+| Legendaria | `D T D` / `T B T` / `D N D` | D = bloque de diamante, N = lingote de netherita |
+| Mítica | `N S N` / `T B T` / `N T N` | N = lingote de netherita, S = estrella del Nether |
+| Secreta | `S H S` / `N B N` / `S T S` | S = estrella del Nether, H = cabeza de dragón, N = bloque de netherita |
+
+**Material propio (T) de cada corona:**
+
+| Corona | T | Corona | T |
+|---|---|---|---|
+| Naturaleza | Bloque de musgo | Vanguardia | Escudo |
+| Glacial | Hielo compacto | Vacío | Caparazón de shulker |
+| Fantasma | Membrana de phantom | Cronos | Reloj |
+| Bastión | Obsidiana | Resonante | Fragmento de eco |
+| Infernal | Vara de blaze | Sanguina | Bloque de redstone |
+| Abisal | Cristales de prismarina | Azur | Corazón del mar |
+| Tectónica | Bloque de hierro | Infinito | Cristal del End |
+| Lunar | Fragmento de amatista | Maldición | Calavera de wither esqueleto |
+| Trueno | Pararrayos | Monarca | Tótem de la inmortalidad |
+| Solar | Bloque de oro | | |
+
+La corona nueva queda guardada como tuya y se activa con `/crowns usar <nombre>`.
+
+***
+
+## ✨ Ventajas de cada corona
+
+Además de su pasiva, cada corona activa da un **efecto de poción** y **ventajas**. Las dos primeras son de base y la tercera se gana en el **Grado II**.
+
+| Corona | Efecto | Ventajas de base | Grado II |
+|---|---|---|---|
+| Naturaleza | Suerte | Abundancia, Saciado | Sin Desgaste |
+| Bastión | Resistencia | Corazones extra, Sin Desgaste | Sed de Sangre |
+| Trueno | Velocidad | Filo, Sabiduría | Caída de Pluma |
+| Infernal | Prisa minera | Botín, Filo | Fuego de Forja |
+| Abisal | Gracia del delfín | Saciado, Sabiduría | Botín |
+| Glacial | Velocidad | Caída de Pluma, Sin Desgaste | Corazones extra |
+| Vacío | Visión nocturna | Caída de Pluma, Carcaj | Sabiduría |
+| Solar | Prisa minera | Fuego de Forja, Sabiduría | Minero Experto |
+| Tectónica | Prisa minera | Minero Experto, Sin Desgaste | Fuego de Forja |
+| Lunar | Visión nocturna | Filo, Botín | Caída de Pluma |
+| Cronos | Velocidad | Sabiduría, Sin Desgaste | Saciado |
+| Fantasma | Velocidad | Caída de Pluma, Carcaj | Filo |
+| Resonante | Prisa minera | Minero Experto, Sabiduría | Sin Desgaste |
+| Sanguina | Fuerza | Sed de Sangre, Filo | Corazones extra |
+| Vanguardia | Resistencia | Corazones extra, Filo | Sin Desgaste |
+| Azur | Resistencia al fuego | Filo, Sed de Sangre | Caída de Pluma |
+| Infinito | Velocidad | Caída de Pluma, Sabiduría | Carcaj |
+| Maldición | Fuerza | Sed de Sangre, Botín | Filo |
+| Monarca | Visión nocturna | Botín, Filo | Sed de Sangre |
+
+| Ventaja | Qué hace |
+|---|---|
+| Caída de Pluma | No recibes daño de caída |
+| Fuego de Forja | Los minerales que picas salen fundidos |
+| Minero Experto | 10 % de que un mineral dé el doble |
+| Abundancia | 15 % de que un cultivo maduro dé el doble |
+| Sin Desgaste | 50 % de no gastar durabilidad en herramientas y armadura |
+| Saciado | 50 % de no perder hambre |
+| Filo | +10 % de daño con armas |
+| Sabiduría | +25 % de experiencia |
+| Botín | 10 % de que un mob suelte el doble |
+| Carcaj | 40 % de no gastar la flecha |
+| Corazones extra | +2 corazones |
+| Sed de Sangre | Recuperas 2 corazones al matar |
+
+***
+
+## ⚔️ Las coronas y sus habilidades
+
+{% hint style="info" %}
+El **daño base** está en corazones, antes de armadura y sin contar grado ni nivel. En las habilidades normales (no en las definitivas) se aplica además el multiplicador indicado en cada corona.
+{% endhint %}
+
+### 🟢 Comunes
+
+#### 🌿 Naturaleza · daño ×0,75
+
+**Cómo conseguirla:** Común (~65 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de hierro, 4 × bloque de musgo (`ITI / TBT / ITI`).
+
+_Una corona salvaje que te cura y hace crecer todo a tu alrededor._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Favor de la Naturaleza | Siempre activa | Siempre activa | Cura medio corazón cada 5 s al sol o fuera de combate y hace crecer cultivos a 3 bloques | — |
+| Primaria · Paso Raíz | Agacharse + clic derecho | Doble toque de agacharse | Impulso rápido hacia delante con menos daño de caída | 14 s |
+| Secundaria · Pulso de Cosecha | Agacharse + clic izquierdo | Agacharse + saltar | Cosecha y señala los cultivos maduros en 6 bloques | 10 s |
+| Grado III · Zancada Silvestre (primaria) | Agacharse + clic derecho | Doble toque de agacharse | Impulso que deja raíces: 3 de daño y frena | 16 s |
+| Grado III · Floración Abundante (secundaria) | Agacharse + clic izquierdo | Agacharse + saltar | Cosecha y replanta en 8 bloques y da Regeneración II | 22 s |
+
+#### ❄️ Glacial · daño ×0,85
+
+**Cómo conseguirla:** Común (~65 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de hierro, 4 × hielo compacto (`ITI / TBT / ITI`).
+
+_Una corona de hielo que congela el suelo y a quien se acerque demasiado._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Paso Helado | Siempre activa | Siempre activa | Congela el agua bajo tus pies y ralentiza a quien te golpea | — |
+| Primaria · Púas de Hielo | Agacharse + clic derecho | Doble toque de agacharse | Púas en 5,5 bloques: 7 de daño y congelan | 20 s |
+| Secundaria · Escudo Gélido | Agacharse + clic izquierdo | Agacharse + saltar | 6 s, reduce 35 % del daño; tras 4 golpes estalla (4,5 de daño) | 26 s |
+| Grado III · Grieta Glacial (primaria) | Agacharse + clic derecho | Doble toque de agacharse | Línea de pilares de hielo de 12 bloques: 7 de daño | 20 s |
+| Grado III · Velo de Ventisca (secundaria) | Agacharse + clic izquierdo | Agacharse + saltar | Ventisca de 5 bloques que ciega, ralentiza y daña | 26 s |
+
+#### 👻 Fantasma · daño ×1
+
+**Cómo conseguirla:** Común (~65 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de hierro, 4 × membrana de phantom (`ITI / TBT / ITI`).
+
+_Una corona de cazadores. Rápida, silenciosa y difícil de ver venir._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Velo | Siempre activa | Siempre activa | Más rápido agachado y primer golpe +20 % | — |
+| Primaria · Embate Espectral | Agacharse + clic derecho | Doble toque de agacharse | Impulso que daña a quienes atraviesas: 5 | 16 s |
+| Secundaria · Marca Espectral | Agacharse + clic izquierdo | Agacharse + saltar | Marcas a un enemigo (16 bloques) y lo golpeas después: 9 | 26 s |
+| Grado III · Paso Fantasma (primaria) | Agacharse + clic derecho | Doble toque de agacharse | Apareces detrás del enemigo que apuntas: 6 de daño | 14 s |
+| Grado III · Legión Espectral (secundaria) | Agacharse + clic izquierdo | Agacharse + saltar | Marca hasta 3 enemigos y les pega 3 veces (3 por golpe) | 24 s |
+
+### 🔵 Raras
+
+#### 🛡️ Bastión · daño ×0,85
+
+**Cómo conseguirla:** Rara (~25 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 diamantes, 4 × obsidiana (`DTD / TBT / DTD`).
+
+_Una corona para no ceder terreno._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Firmeza | Siempre activa | Siempre activa | Recibes menos retroceso estando en el suelo | — |
+| Primaria · Baluarte Real | Agacharse + clic derecho | Doble toque de agacharse | Escudo frontal de 5 s: bloquea proyectiles y reduce 60 % del daño | 22 s |
+| Secundaria · Repulsión | Agacharse + clic izquierdo | Agacharse + saltar | Onda de 5 bloques que lanza lejos: 5 de daño | 20 s |
+
+#### 🔥 Infernal · daño ×1,2
+
+**Cómo conseguirla:** Rara (~25 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 diamantes, 4 × vara de blaze (`DTD / TBT / DTD`).
+
+_Una corona del Nether a la que no le importan el fuego ni la lava._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Andafuegos | Siempre activa | Siempre activa | Sin daño de fuego ni lava; tus golpes incendian y los mobs sueltan comida cocinada | — |
+| Primaria · Erupción de Magma | Agacharse + clic derecho | Doble toque de agacharse | Meteoro donde apuntas (16 bloques): 11 de daño | 35 s |
+| Secundaria · Carrera de Fuego | Agacharse + clic izquierdo | Agacharse + saltar | Impulso que deja fuego: 5,25 de daño | 16 s |
+
+#### 🌊 Abisal · daño ×0,85
+
+**Cómo conseguirla:** Rara (~25 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 diamantes, 4 × cristales de prismarina (`DTD / TBT / DTD`).
+
+_Una corona del fondo del océano._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Gracia Oceánica | Siempre activa | Siempre activa | Respiras bajo el agua, nadas más rápido y ves en el fondo | — |
+| Primaria · Oleada | Agacharse + clic derecho | Doble toque de agacharse | Ola de 6 bloques que empuja: 7,75 de daño | 22 s |
+| Secundaria · Remolino | Agacharse + clic izquierdo | Agacharse + saltar | Torbellino de 7 bloques que atrae: 5,5 de daño | 25 s |
+
+#### ⛰️ Tectónica · daño ×0,85
+
+**Cómo conseguirla:** Rara (~25 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 diamantes, 4 × bloque de hierro (`DTD / TBT / DTD`).
+
+_Una corona de piedra que rompe el suelo y lanza a los enemigos._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Corazón de Piedra | Siempre activa | Siempre activa | Resistencia mientras pisas suelo firme | — |
+| Primaria · Falla | Agacharse + clic derecho | Doble toque de agacharse | Parte el suelo en línea (12 bloques): 8,5 de daño | 24 s |
+| Secundaria · Levantamiento | Agacharse + clic izquierdo | Agacharse + saltar | Lanza por los aires en 5 bloques: 6,25 de daño | 30 s |
+
+#### 🌙 Lunar · daño ×1,2
+
+**Cómo conseguirla:** Rara (~25 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 diamantes, 4 × fragmento de amatista (`DTD / TBT / DTD`).
+
+_Una corona de la luna. Es más fuerte de noche._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Luz de Luna | Siempre activa | Siempre activa | Visión nocturna; de noche pegas 10 % más y recibes 10 % menos | — |
+| Primaria · Arco Creciente | Agacharse + clic derecho | Doble toque de agacharse | Tajo amplio al frente (14 bloques): 7 de daño | 18 s |
+| Secundaria · Campo de Eclipse | Agacharse + clic izquierdo | Agacharse + saltar | Campo oscuro de 6 bloques que ralentiza y daña: 4,25 | 32 s |
+
+### 🟣 Legendarias
+
+#### ⚡ Trueno · daño ×1,2
+
+**Cómo conseguirla:** Legendaria (~7 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 bloques de diamante, 1 lingote de netherita, 3 × pararrayos (`DTD / TBT / DND`).
+
+_Una corona de tormenta. Rápida, ruidosa y llena de rayos._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Nacido en la Tormenta | Siempre activa | Siempre activa | Fuerza, menos daño de caída y control en el aire al correr | — |
+| Primaria · Rompecielos | Agacharse + clic derecho | Doble toque de agacharse | Te elevas, eliges un punto y caes con un rayo: 18 de daño | 45 s |
+| Secundaria · Salto de Arco | Agacharse + clic izquierdo | Agacharse + saltar | Avanzas y encadenas rayos entre hasta 5 enemigos: 8 de daño | 24 s |
+
+#### ☀️ Solar · daño ×1,2
+
+**Cómo conseguirla:** Legendaria (~7 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 bloques de diamante, 1 lingote de netherita, 3 × bloque de oro (`DTD / TBT / DND`).
+
+_Más fuerte de día y al aire libre._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Resplandor | Siempre activa | Siempre activa | Al sol te cura, te da resistencia y ciega a quien te golpea | — |
+| Primaria · Golpe del Alba | Agacharse + clic derecho | Doble toque de agacharse | Haz de luz donde apuntas (16 bloques): 19 de daño | 45 s |
+| Secundaria · Destello Cegador | Agacharse + clic izquierdo | Agacharse + saltar | Ciega a los enemigos en 6 bloques y limpia tus efectos negativos: 7 de daño | 25 s |
+
+#### 🚩 Vanguardia · daño ×0,85
+
+**Cómo conseguirla:** Legendaria (~7 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 bloques de diamante, 1 lingote de netherita, 3 × escudo (`DTD / TBT / DND`).
+
+_Cuanto más peleas con un enemigo, más fuerte pegas._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Juramento de Hierro | Siempre activa | Siempre activa | Fuerza y resistencia; pegas más al insistir en un enemigo (acumula 3) | — |
+| Primaria · Grito de Guerra | Agacharse + clic derecho | Doble toque de agacharse | Debilita y frena en 7 bloques y te da velocidad | 20 s |
+| Secundaria · Embestida | Agacharse + clic izquierdo | Agacharse + saltar | Cargas y apartas todo lo que choques: 11 de daño | 24 s |
+
+### 🔴 Míticas
+
+Todas tienen **definitiva**, que se desbloquea en el **Grado III**.
+
+#### 🕳️ Vacío · daño ×0,85
+
+**Cómo conseguirla:** Mítica (~3 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de netherita, 1 estrella del Nether, 3 × caparazón de shulker (`NSN / TBT / NTN`).
+
+_Una corona del End que juega con la gravedad._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Horizonte de Sucesos | Siempre activa | Siempre activa | Sin daño de caída, caída lenta al agacharte y fuerza | — |
+| Primaria · Singularidad | Agacharse + clic derecho | Doble toque de agacharse | Agujero negro de 9 bloques que atrae y colapsa: 20 de daño | 40 s |
+| Secundaria · Parpadeo | Agacharse + clic izquierdo | Agacharse + saltar | Te teletransportas 13 bloques sin recibir daño: 7 | 14 s |
+| Definitiva · Sol Negro | Agacharse + F | Solo Java | Agujero negro donde apuntas (40 bloques): 170 de daño | 150 s |
+
+#### ⏳ Cronos · daño ×0,85
+
+**Cómo conseguirla:** Mítica (~3 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de netherita, 1 estrella del Nether, 3 × reloj (`NSN / TBT / NTN`).
+
+_Una corona de relojería que rebobina tus pasos._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Compás | Siempre activa | Siempre activa | Prisa minera | — |
+| Primaria · Bloqueo Temporal | Agacharse + clic derecho | Doble toque de agacharse | Ralentiza todo en 10 bloques menos a ti. En Grado III detiene el tiempo (15 bloques) | 24 s |
+| Secundaria · Paso Atrás | Agacharse + clic izquierdo | Agacharse + saltar | Vuelves a donde estabas hace un momento, con la vida de entonces | 16 s |
+| Definitiva · Hora Cero | Agacharse + F | Solo Java | Congela y marca en 14 bloques; luego todo golpea a la vez: 150 de daño (40 % a los no congelados) | 150 s |
+
+#### 🔔 Resonante · daño ×1,2
+
+**Cómo conseguirla:** Mítica (~3 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de netherita, 1 estrella del Nether, 3 × fragmento de eco (`NSN / TBT / NTN`).
+
+_Una corona que convierte el sonido en fuerza._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Sobretono | Siempre activa | Siempre activa | Resistencia al moverte; tus golpes reducen la curación enemiga | — |
+| Primaria · Lanza Sónica | Agacharse + clic derecho | Doble toque de agacharse | Estallido en línea (18 bloques) con eco: 12 de daño | 17 s |
+| Secundaria · Jaula Resonante | Agacharse + clic izquierdo | Agacharse + saltar | Anillos de sonido que atrapan, silencian y dañan: 4,5 | 34 s |
+| Definitiva · Réquiem | Agacharse + F | Solo Java | En 12 bloques: 155 de daño y silencio a los atrapados (un tercio al resto) | 150 s |
+
+#### 🩸 Sanguina · daño ×1,2
+
+**Cómo conseguirla:** Mítica (~3 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 lingotes de netherita, 1 estrella del Nether, 3 × bloque de redstone (`NSN / TBT / NTN`).
+
+_Una corona de guerra que te cura con la sangre que derramas._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Pacto de Sangre | Siempre activa | Siempre activa | Fuerza, resistencia y 15 % de robo de vida | — |
+| Primaria · Látigo Carmesí | Agacharse + clic derecho | Doble toque de agacharse | Tajo que deja sangrando: 17 de daño | 11 s |
+| Secundaria · Hemorragia | Agacharse + clic izquierdo | Agacharse + saltar | Estallido de 7 bloques: 13 de daño, +7 a los que sangran | 20 s |
+| Definitiva · Luna de Sangre | Agacharse + F | Solo Java | Tajo y estallido: 150 de daño repartido; te curas por cada enemigo | 150 s |
+
+### ⚫ Secretas
+
+Todas tienen **definitiva**, que se desbloquea en el **Grado III**. Su daño no lleva multiplicador (×1).
+
+#### 🔵 Azur
+
+**Cómo conseguirla:** Secreta (~0,1 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 estrellas del Nether, 1 cabeza de dragón, 2 bloques de netherita, 1 × corazón del mar (`SHS / NBN / STS`).
+
+_Corona de las Llamas Azules._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Manto Azul | Siempre activa | Siempre activa | Fuerza, resistencia y golpes que incendian con fuego azul | — |
+| Primaria · Cometas del Halo | Agacharse + clic derecho | Doble toque de agacharse | 4 cometas que persiguen enemigos: 12 de daño | 18 s |
+| Secundaria · Cataclismo Azur | Agacharse + clic izquierdo | Agacharse + saltar | Tormenta de fuego azul donde apuntas: 16 de daño | 30 s |
+| Definitiva · Fénix Azul | Agacharse + F | Solo Java | Un fénix cae donde apuntas (40 bloques): 160 de daño y dos olas más | 150 s |
+
+#### ♾️ Infinito
+
+**Cómo conseguirla:** Secreta (~0,1 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 estrellas del Nether, 1 cabeza de dragón, 2 bloques de netherita, 1 × cristal del End (`SHS / NBN / STS`).
+
+_Una corona que dobla el espacio._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Infinito | Siempre activa | Siempre activa | Los proyectiles se frenan cerca de ti y recibes 35 % menos de daño cuerpo a cuerpo | — |
+| Primaria · Azul: Colapso | Agacharse + clic derecho | Doble toque de agacharse | Esfera que atrae a los enemigos: 10 de daño | 16 s |
+| Secundaria · Rojo: Inversión | Agacharse + clic izquierdo | Agacharse + saltar | Esfera que arrasa en línea (18 bloques) y estalla: 15 de daño | 20 s |
+| Definitiva · Púrpura Hueco | Agacharse + F | Agacharse + saltar mirando arriba | Atraviesa todo en su camino (80 bloques): 260 de daño | 180 s |
+
+#### 👹 Maldición
+
+**Cómo conseguirla:** Secreta (~0,1 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 estrellas del Nether, 1 cabeza de dragón, 2 bloques de netherita, 1 × calavera de wither esqueleto (`SHS / NBN / STS`).
+
+_La corona del Rey de las Maldiciones._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Rey de las Maldiciones | Siempre activa | Siempre activa | Fuerza y resistencia; bajo 35 % de vida cura 4 corazones (cada 45 s) | — |
+| Primaria · Fuga | Agacharse + clic derecho | Doble toque de agacharse | Flecha de fuego que atraviesa y estalla: 26 de daño | 18 s |
+| Secundaria · Desmantelar | Agacharse + clic izquierdo | Agacharse + saltar | 3 oleadas de cortes al frente: 5,5 de daño | 12 s |
+| Definitiva · Santuario Malévolo | Agacharse + F | Solo Java | Encierra en 20 bloques y corta sin parar: 180 de daño en total | 180 s |
+
+**Choque de dominios:** si Púrpura Hueco y Santuario Malévolo se lanzan con menos de 3 s de diferencia y a menos de 40 bloques, los dos portadores compiten pulsando la tecla que aparece en pantalla.
+
+#### 🌑 Monarca
+
+**Cómo conseguirla:** Secreta (~0,1 % al azar) en tu primera entrada, o fabrícala: 1 Corona en Blanco al centro + 4 estrellas del Nether, 1 cabeza de dragón, 2 bloques de netherita, 1 × tótem de la inmortalidad (`SHS / NBN / STS`).
+
+_Lo que matas vuelve a levantarse para luchar por ti._
+
+| Habilidad | Java | Bedrock | Qué hace | Recarga |
+|---|---|---|---|---|
+| Pasiva · Dominio de las Sombras | Siempre activa | Siempre activa | Cada baja deja una sombra (hasta 12): te da fuerza y cura al matar | — |
+| Primaria · Paso Sombrío | Agacharse + clic derecho | Doble toque de agacharse | Apareces detrás del enemigo que miras (24 bloques): 13 de daño | 10 s |
+| Secundaria · Extraer | Agacharse + clic izquierdo | Agacharse + saltar | Levantas soldados de sombra durante 8 s | 24 s |
+| Definitiva · Levántate | Agacharse + F | Solo Java | Todo el ejército se alza en 22 bloques: 180 de daño | 180 s |
+
+***
+
+## 📈 Progresión
+
+### Grados
+
+Tu corona empieza en **Grado I** y sube con el **Mejorador de Corona** (clic derecho con él teniendo la corona activa).
+
+| Grado | Mejora |
+|---|---|
+| **II** | Más daño, recarga más rápida y la tercera ventaja |
+| **III** | El **Despertar**: habilidades más potentes y la **definitiva** (si tu corona tiene) |
+
+Receta del Mejorador:
+
+| | | |
+|---|---|---|
+| Bloque de diamante | Chatarra de netherita | Bloque de diamante |
+| Chatarra de netherita | Estrella del Nether | Chatarra de netherita |
+| Bloque de diamante | Chatarra de netherita | Bloque de diamante |
+
+En Grado III, Naturaleza, Glacial y Fantasma cambian sus dos habilidades por otras nuevas (ver sus tablas).
+
+### Niveles (0 a 10)
+
+La corona activa gana XP jugando: picar minerales, cosechar, matar mobs, pescar, sacar cosas del horno y acertar habilidades. No cuentan los minerales colocados por jugadores, el toque de seda ni los mobs invocados, criados o con nombre.
+
+* Antes del Despertar: **+1 % de daño y defensa por nivel**.
+* Despierta: empieza en **+15 %** y suma **+2 % por nivel**. La XP cuesta más de conseguir (un tercio).
+
+### Habilidad de oficio
+
+Mejora en los niveles 1, 4, 7 y 10.
+
+| Corona | Qué hace |
+|---|---|
+| Tectónica | Mina vetas enteras (4 → 16 minerales). Agáchate para picar de a uno |
+| Naturaleza | Probabilidad de cosecha extra al replantar (15 → 50 %) |
+| Infernal | Experiencia de horno al fundir lo que picas (25 → 100 %) |
+| Abisal | Pescas más rápido y a veces dos piezas (10 → 40 %) |
+| Glacial | Saturación extra al comer |
+| Vacío | Probabilidad de no gastar la perla de ender (20 → 65 %) |
+| Solar | XP extra a pleno sol (25 → 100 %) |
+| Trueno | Menos hambre al correr (25 → 100 %) y, corriendo fuera de combate, Velocidad I (II desde el nivel 7) |
+| Cronos | Hornos y soportes de pociones a 8 bloques trabajan más rápido (25 → 70 %) |
+| Lunar | XP extra por monstruos de noche (50 → 200 %) |
+| Fantasma | Los monstruos te detectan más tarde y a veces dan botín extra |
+| Resonante | Muestra minerales cercanos cada 5 s (4 → 7 bloques) |
+| Bastión | Herramientas y armadura no pierden durabilidad (25 → 70 %) |
+
+### Mejoras (`/upgrades`)
+
+Cada corona tiene **3 mejoras** (ambas habilidades, primaria y secundaria) que dan más alcance, objetivos, duración o menor recarga. Cuestan dinero:
+
+| Rango | Nivel de corona | Precio |
+|---|---|---|
+| I | 3 | $1,500 |
+| II | 5 | $5,000 |
+| III | 7 | $12,000 |
+
+### Tareas diarias
+
+Tienes **3 tareas al día** (se renuevan a medianoche UTC) y solo avanzan con la corona activa.
+
+| Premio | Contenido |
+|---|---|
+| Por tarea | 150 XP de corona, $100 y 4 esmeraldas |
+| Por completar las 3 | 400 XP de corona, $300, 2 diamantes y 16 botellas de experiencia |
+
+***
+
+## 🔋 Energía PvP
+
+Empiezas con **5** (máximo **10**) y es común a todas tus coronas.
+
+* Matar a un jugador da **+1**; morir a manos de uno quita **1**. Si la víctima no tenía energía, no ganas nada.
+* Con **2 o menos**: se apaga el efecto de poción de tus ventajas y las habilidades recargan más lento.
+* Con **8 o más**: **+10 %** de daño; con la energía llena, **+20 %**.
+* Con **0** la corona activa se **rompe**, baja un grado y deja de funcionar hasta que mates a un jugador con un arma normal o uses un **Reparador de Corona**.
+* Reparar la corona no devuelve el grado perdido.
+* `/withdraw` embotella energía para intercambiarla; clic derecho en la botella para beberla.
+
+Receta del Reparador de Corona:
+
+| | | |
+|---|---|---|
+| Bloque de diamante | Fragmento de eco | Bloque de diamante |
+| Fragmento de eco | Tótem de la inmortalidad | Fragmento de eco |
+| Bloque de diamante | Fragmento de eco | Bloque de diamante |
+
+***
+
+## 🗺️ Historia, misiones y Grietas (por ahora desactivadas)
+
+{% hint style="warning" %}
+Estos contenidos **todavía no están activados** en Mapucraft.
+{% endhint %}
+
+* **Misiones de corona:** una línea que empieza con el Heraldo Maren y sigue con la historia propia de cada corona.
+* **Travesía (historia):** capítulos como _Una corona se calienta_, _Ceniza en el viento_, _La campana ahogada_ o _El Rey Hueco_, con objetivos y jefes (el Coloso de las Mareas, el Rey Hueco, entre otros).
+* **Grietas de Corona:** eventos en los que aparece un guardián con esbirros y hay premio para quienes le hagan suficiente daño.
+
+***
+
+## 🛡️ Protección, PvP y mundos sin poderes
+
+### Qué no puedes hacer
+
+| Lugar | Con tus poderes no puedes |
+|---|---|
+| Ciudad o región con el **PvP apagado** | Dañar, empujar, atraer, aturdir ni poner efectos, fuego o hielo a otros jugadores |
+| **Cualquier ciudad o región protegida** | Dañar animales, aldeanos ni mascotas |
+| **Ciudades y regiones** | Romper o cambiar bloques con habilidades de terreno (grietas, cráteres, hielo) |
+
+* La protección se comprueba tanto donde estás tú como donde está la víctima.
+* Si ves un aviso de **zona protegida**, sal de la ciudad o región para usar ese poder.
+* Los **monstruos** se pueden atacar en cualquier sitio donde tus poderes estén activos.
+* La cosecha y el crecimiento de cultivos de Naturaleza siguen las reglas de la región protegida.
+
+### Dónde no hay poderes
+
+Los poderes están **apagados** en los mundos `dungeons`, `warps`, `vacio` y `jumbo`, en las zonas que lo prohíban y en modo creativo.
+
+Además, las habilidades no atraviesan paredes para golpear, no dañan a compañeros del mismo equipo de marcador y, con `/trust`, tampoco a quien elijas. Si ves algo que rompa la protección de tu pueblo, avisa en el [Discord](https://discord.gg/YDJKpgEU3m).
+
+***
+
+## ❓ Preguntas frecuentes
+
+### ¿Por qué no me funcionan los poderes?
+
+Mira el aviso sobre la barra al agacharte y revisa:
+
+* ¿Los pausaste? Escribe `/crowns poderes`.
+* ¿Estás en un mundo sin poderes, en una zona protegida o en creativo?
+* ¿La habilidad se está recargando, o hay otra activa?
+* ¿Tu corona está **rota** (energía 0)? Ver la sección **Energía PvP** más arriba.
+* ¿Es la **definitiva**? Necesita **Grado III**, que tu corona tenga una y, salvo Infinito, jugar en Java.
+
+### Perdí el emblema
+
+Escribe `/crowns emblema`. El emblema es decorativo: aunque lo pierdas, tus poderes siguen funcionando.
+
+### ¿Dónde está mi casco-corona?
+
+Las coronas ahora son pasivas y no ocupan el casco. Los cascos antiguos se retiran solos y la corona sigue siendo tuya.
+
+### ¿Cómo cambio de corona?
+
+Con `/crowns usar <nombre>` (30 s de espera entre cambios). Con `/crowns` ves cuáles tienes.
+
+### No veo las texturas
+
+En Java, **sal del servidor y vuelve a entrar**, y acepta el paquete de texturas. Si sigue igual, mira [Mis texturas no cargan](texturas-no-cargan.md). En Bedrock no se ven las texturas propias de las coronas.
