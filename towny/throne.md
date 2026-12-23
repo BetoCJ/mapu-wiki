@@ -1,23 +1,31 @@
 # 👑 Throne: las coronas
 
-_Actualizado el 22/12/2026._
+_Actualizado el 23/12/2026._
 
-Con **Throne** cada jugador tiene una **corona** con poderes propios: una pasiva, un paquete de ventajas, dos habilidades y, en algunas, una definitiva. Lo que se explica aquí funciona así **desde el 22/12**.
+Con **Throne** cada jugador tiene una **corona** con poderes propios: una pasiva, un paquete de ventajas, dos habilidades y, en algunas, una definitiva. Lo que se explica aquí funciona así **desde el reinicio de las 07:30 del 24/12**.
+
+{% hint style="warning" %}
+🔄 **El 24/12 se reinicia el progreso de todas las coronas.** La progresión pasa a ser más larga y todos empiezan de nuevo.
+
+* **Se borra:** nivel, XP, misiones de corona, despertares y grados. Sin el Grado III pierdes la definitiva hasta que vuelvas a alcanzarlo.
+* **Se conserva:** tus coronas, las mejoras compradas, los fragmentos, la historia (lo que ya cobraste no se vuelve a pagar), la energía y tus preferencias.
+{% endhint %}
 
 ***
 
 ## 🚀 Guía rápida para empezar
 
 1. **Entra al servidor** y mira la presentación de tu primera corona. Verás un mensaje de bienvenida con su nombre.
-2. **Escribe `/crowns ayuda`**: te muestra tu corona activa, sus poderes, los controles de tu edición (Java o Bedrock) y los comandos.
+2. **Escribe `/corona guia`**: te muestra tu corona activa, sus poderes, los controles de tu edición (Java o Bedrock) y los comandos.
 3. **Sal a una zona sin protección** y agáchate + clic derecho (Bedrock: doble toque de agacharte) para usar tu primera habilidad.
 4. **Prueba la secundaria:** agacharse + clic izquierdo (Bedrock: agacharse + saltar).
 5. **Juega con la corona activa** para subir su nivel y completa tus tareas diarias.
 6. **Mejórala** con Mejoradores de Corona: en Grado III desbloqueas el Despertar y, si tu corona la tiene, la definitiva.
+7. **Sigue la historia y las misiones** desde `/corona`.
 
 ### 💬 Avisos sobre la barra de objetos
 
-Sobre la barra de objetos aparece un aviso con **cómo lanzar tus poderes**, o el **motivo** por el que no puedes usarlos (en pausa, cargando, o inactiva por mundo, zona o permiso). Sale al entrar, al cambiar o reactivar la corona y al agacharte (como máximo cada 30 s).
+Sobre la barra de objetos aparece un aviso con **cómo lanzar tus poderes**, o el **motivo** por el que no puedes usarlos (en pausa, cargando, o inactiva por mundo, zona o permiso). Sale al entrar, al cambiar o reactivar la corona y al agacharte (como máximo cada 30 s). Con el emblema en la mano, ahí mismo ves tu energía y el radar del jefe de la historia.
 
 ***
 
@@ -33,29 +41,41 @@ Sobre la barra de objetos aparece un aviso con **cómo lanzar tus poderes**, o e
 
 Al entrar recibes una vez un **emblema**: un libro con la textura de tu corona.
 
-* Es **decorativo**, no da poderes. Puedes moverlo, guardarlo, regalarlo o tirarlo.
+* No da poderes por sí solo y no hace falta llevarlo. Puedes moverlo, guardarlo, regalarlo o tirarlo.
 * Quien lo reciba **no obtiene tu corona**.
-* Con clic derecho sobre el emblema de otra corona **que ya sea tuya** cambias a ella.
-* Si tenías el inventario lleno o lo perdiste, pídelo con `/crowns emblema`.
+* Con clic derecho (sin agacharte) sobre el emblema de otra corona **que ya sea tuya** cambias a ella. Agachado, el emblema ya no cambia de corona: lanza tu habilidad.
+* Con el emblema en la mano, su descripción muestra nivel, grado, poderes, controles y tu misión. Solo su dueño ve esos datos.
+* Con el emblema en la mano también ves sobre la barra tu **energía** y el **radar del jefe** (cuando tienes un objetivo de la historia en ese mundo).
+* Si tenías el inventario lleno o lo perdiste, pídelo con `/corona emblema`.
 
 ***
 
 ## 📜 Comandos
 
-| Comando | Descripción |
-|---|---|
-| `/crown` | Menú de tu corona |
-| `/crowns ayuda` | Tu corona activa, sus poderes, controles y comandos (puedes hacer clic en ellos) |
-| `/crowns` | Lista tus coronas y marca la activa |
-| `/crowns usar <nombre>` | Cambia a otra corona tuya (30 s de espera entre cambios) |
-| `/crowns emblema` | Te da el emblema de la corona activa |
-| `/crowns poderes` | Desactiva o activa los poderes (se recuerda al reconectar) |
-| `/settings` | Ajustes de HUD, efectos y sonido |
-| `/upgrades` | Mejoras de tu corona |
-| `/tier` | Ver el grado de tu corona |
-| `/energy` | Ver tu energía PvP |
-| `/withdraw [cantidad]` | Embotellar energía |
-| `/trust <jugador>` · `/untrust <jugador>` | Tu corona deja de dañar a ese jugador (o vuelve a dañarlo) |
+Todo se puede hacer desde **`/corona`** con nombres en español. Con `/corona ayuda` ves la lista y puedes hacer clic en cada comando. Los comandos antiguos siguen funcionando.
+
+| Comando | Para qué sirve | También |
+|---|---|---|
+| `/corona` | Menú de tu corona | `/crown` |
+| `/corona ayuda` | Lista de comandos | |
+| `/corona guia` | Tu corona activa, sus poderes y controles | `/crowns ayuda` |
+| `/corona info` | Detalles de una corona | `/crown info` |
+| `/corona mis` | Lista tus coronas y marca la activa | `/crowns` |
+| `/corona usar <nombre>` | Cambia a otra corona tuya (30 s de espera entre cambios) | `/crowns usar` |
+| `/corona emblema` | Te da el emblema de la corona activa | `/crowns emblema` |
+| `/corona poderes` | Activa o pausa la corona (se recuerda al reconectar) | `/crowns poderes` |
+| `/corona misiones` | Misiones de tu corona | |
+| `/corona mejoras` | Mejoras de tu corona | `/upgrades` |
+| `/corona despertar` | Pruebas del Despertar | `/awakening` |
+| `/corona tareas` | Tareas diarias | |
+| `/corona ajustes` | HUD, efectos y sonido | `/settings` |
+| `/corona hud` · `/corona marcador` | Muestra u oculta el HUD o el marcador lateral | |
+| `/corona efectos` | Nivel de efectos visuales | |
+| `/corona cofre` | Cofre de ender (corona del Vacío) | `/crown ender` |
+| `/corona grado` | Grado de tu corona | `/tier` |
+| `/corona energia` | Tu energía PvP | `/energy` |
+| `/corona embotellar [cantidad]` | Guarda energía en una botella | `/withdraw` |
+| `/corona confiar <jugador>` · `/corona desconfiar <jugador>` | Tu corona deja de dañar a ese jugador (o vuelve a dañarlo) | `/trust` · `/untrust` |
 
 ***
 
@@ -70,6 +90,17 @@ Al entrar recibes una vez un **emblema**: un libro con la textura de tu corona.
 {% hint style="info" %}
 Al agacharte, el clic lanza la habilidad incluso si apuntas a un bloque. En Java, con las dos manos vacías, también puedes usar la primaria con un doble toque de agacharte.
 {% endhint %}
+
+### 🎒 Si llevas un objeto especial
+
+Algunos **objetos especiales** tienen su propio efecto al agacharte y hacer clic o golpear. Con uno de ellos en la mano, **manda el objeto**: la corona no lanza la habilidad y te avisa sobre la barra.
+
+Para lanzar tu poder:
+
+* deja la **mano vacía**, o
+* toma el **emblema** y agáchate + clic derecho (al aire o a un bloque).
+
+La definitiva (agacharse + F) no cambia.
 
 ***
 
@@ -123,7 +154,7 @@ Las coronas **Señor Demonio**, **Valhalla** y **Astra** son de administración:
 | Trueno | Pararrayos | Monarca | Tótem de la inmortalidad |
 | Solar | Bloque de oro | | |
 
-La corona nueva queda guardada como tuya y se activa con `/crowns usar <nombre>`.
+La corona nueva queda guardada como tuya y se activa con `/corona usar <nombre>`.
 
 ***
 
@@ -388,7 +419,7 @@ _Corona de las Llamas Azules._
 
 | Habilidad | Java | Bedrock | Qué hace | Recarga |
 |---|---|---|---|---|
-| Pasiva · Manto Azul | Siempre activa | Siempre activa | Fuerza, resistencia y golpes que incendian con fuego azul | — |
+| Pasiva · Manto de Llama Azul | Siempre activa | Siempre activa | Fuerza, resistencia y golpes que incendian con fuego azul | — |
 | Primaria · Cometas del Halo | Agacharse + clic derecho | Doble toque de agacharse | 4 cometas que persiguen enemigos: 12 de daño | 18 s |
 | Secundaria · Cataclismo Azur | Agacharse + clic izquierdo | Agacharse + saltar | Tormenta de fuego azul donde apuntas: 16 de daño | 30 s |
 | Definitiva · Fénix Azul | Agacharse + F | Solo Java | Un fénix cae donde apuntas (40 bloques): 160 de daño y dos olas más | 150 s |
@@ -459,10 +490,33 @@ En Grado III, Naturaleza, Glacial y Fantasma cambian sus dos habilidades por otr
 
 ### Niveles (0 a 10)
 
-La corona activa gana XP jugando: picar minerales, cosechar, matar mobs, pescar, sacar cosas del horno y acertar habilidades. No cuentan los minerales colocados por jugadores, el toque de seda ni los mobs invocados, criados o con nombre.
+La corona activa gana XP jugando: picar minerales, cosechar, matar mobs, pelear contra jugadores, pescar, sacar cosas del horno y acertar habilidades. No cuentan los minerales colocados por jugadores, el toque de seda ni los mobs invocados, criados o con nombre.
 
 * Antes del Despertar: **+1 % de daño y defensa por nivel**.
 * Despierta: empieza en **+15 %** y suma **+2 % por nivel**. La XP cuesta más de conseguir (un tercio).
+
+**XP necesaria para pasar al siguiente nivel**, según la rareza (la forma despierta usa la misma tabla):
+
+| Nivel | Común | Rara | Legendaria | Mítica y Secreta |
+|---|---:|---:|---:|---:|
+| 0 → 1 | 300 | 500 | 800 | 1,100 |
+| 1 → 2 | 465 | 775 | 1,240 | 1,705 |
+| 2 → 3 | 721 | 1,201 | 1,922 | 2,643 |
+| 3 → 4 | 1,117 | 1,862 | 2,979 | 4,096 |
+| 4 → 5 | 1,732 | 2,886 | 4,618 | 6,349 |
+| 5 → 6 | 2,684 | 4,473 | 7,157 | 9,841 |
+| 6 → 7 | 4,160 | 6,934 | 11,094 | 15,254 |
+| 7 → 8 | 6,448 | 10,747 | 17,195 | 23,644 |
+| 8 → 9 | 9,995 | 16,658 | 26,653 | 36,648 |
+| 9 → 10 | 15,492 | 25,820 | 41,312 | 56,804 |
+| **Total** | **43,114** | **71,856** | **114,970** | **158,084** |
+
+**Topes de XP:**
+
+* Jugando normal: máximo **150 XP por minuto**.
+* Jefes y jugadores: máximo **1,500 XP por hora**.
+* Las misiones, la historia, las tareas diarias y las Grietas no tienen tope.
+* Matar otra vez al mismo jugador antes de 10 minutos, o a alguien que entró hace menos de 5, no da XP.
 
 ### Habilidad de oficio
 
@@ -484,15 +538,21 @@ Mejora en los niveles 1, 4, 7 y 10.
 | Resonante | Muestra minerales cercanos cada 5 s (4 → 7 bloques) |
 | Bastión | Herramientas y armadura no pierden durabilidad (25 → 70 %) |
 
-### Mejoras (`/upgrades`)
+### Mejoras (`/corona mejoras`)
 
-Cada corona tiene **3 mejoras** (ambas habilidades, primaria y secundaria) que dan más alcance, objetivos, duración o menor recarga. Cuestan dinero:
+Cada corona tiene **3 mejoras** (ambas habilidades, primaria y secundaria) que dan más alcance, objetivos, duración o menor recarga. Cada una tiene rango I, II y III:
 
-| Rango | Nivel de corona | Precio |
+| Rango | Nivel de corona | Precio por mejora |
 |---|---|---|
-| I | 3 | $1,500 |
-| II | 5 | $5,000 |
-| III | 7 | $12,000 |
+| I | 4 | $4,000 |
+| II | 6 | $15,000 |
+| III | 9 | $40,000 |
+
+Llevar las 3 mejoras de una corona a rango III cuesta **$177,000** si las compras todas. También puedes desbloquearlas jugando: cada **prueba del Despertar** completada regala el rango I de su mejora, y la **historia** (capítulos 1 a 3) y las **misiones** también las desbloquean. Hoy las mejoras se pagan con dinero; los fragmentos que ganes se guardan.
+
+### 🌅 Pruebas del Despertar
+
+Cuando tu corona llega al **nivel 8** se abren las **pruebas del Despertar**: la mayoría de las coronas tiene tres retos propios, y en `/corona despertar` ves los de la tuya. Solo avanzan jugando activamente (no estando AFK). Al completar las tres desbloqueas la **apariencia Despierta**, que tiene su propio nivel de 0 a 10.
 
 ### Tareas diarias
 
@@ -500,8 +560,8 @@ Tienes **3 tareas al día** (se renuevan a medianoche UTC) y solo avanzan con la
 
 | Premio | Contenido |
 |---|---|
-| Por tarea | 150 XP de corona, $100 y 4 esmeraldas |
-| Por completar las 3 | 400 XP de corona, $300, 2 diamantes y 16 botellas de experiencia |
+| Por tarea | 60 XP de corona, $100 y 4 esmeraldas |
+| Por completar las 3 | 150 XP de corona, $300, 2 diamantes y 16 botellas de experiencia |
 
 ***
 
@@ -514,7 +574,7 @@ Empiezas con **5** (máximo **10**) y es común a todas tus coronas.
 * Con **8 o más**: **+10 %** de daño; con la energía llena, **+20 %**.
 * Con **0** la corona activa se **rompe**, baja un grado y deja de funcionar hasta que mates a un jugador con un arma normal o uses un **Reparador de Corona**.
 * Reparar la corona no devuelve el grado perdido.
-* `/withdraw` embotella energía para intercambiarla; clic derecho en la botella para beberla.
+* `/corona embotellar` (`/withdraw`) embotella energía para intercambiarla; clic derecho en la botella para beberla.
 
 Receta del Reparador de Corona:
 
@@ -526,15 +586,40 @@ Receta del Reparador de Corona:
 
 ***
 
-## 🗺️ Historia, misiones y Grietas (por ahora desactivadas)
+## 📖 Historia (travesía)
 
-{% hint style="warning" %}
-Estos contenidos **todavía no están activados** en Mapucraft.
-{% endhint %}
+La travesía es una historia de **12 capítulos en 3 actos**. Cada capítulo tiene objetivos en orden (minar, cosechar, pescar, usar habilidades, viajar, llegar a un lugar marcado o vencer a un jefe). La sigues y la reclamas desde `/corona`.
 
-* **Misiones de corona:** una línea que empieza con el Heraldo Maren y sigue con la historia propia de cada corona.
-* **Travesía (historia):** capítulos como _Una corona se calienta_, _Ceniza en el viento_, _La campana ahogada_ o _El Rey Hueco_, con objetivos y jefes (el Coloso de las Mareas, el Rey Hueco, entre otros).
-* **Grietas de Corona:** eventos en los que aparece un guardián con esbirros y hay premio para quienes le hagan suficiente daño.
+| Acto | Capítulos |
+|---|---|
+| I · La Corona Rota | Una corona se calienta · Ceniza en el viento · La campana ahogada · El Rey Hueco |
+| II · Cortes en la sombra | Cosecha de presagios · El libro de las profundidades · Rompetormentas · La corte sin corona |
+| III · El Trono vacío | Brasas · Sombra de luna · El Caminante de Grietas · El Trono vacío |
+
+* Los lugares y jefes aparecen a **250–500 bloques**; el jefe sale cuando te acercas. Guíate con el radar (emblema en la mano).
+* Entre los jefes están el **Coloso de las Mareas**, la **Guardiana Espinacorazón**, el **Invocatormentas**, el **Rompepiedras**, el **Señor de las Cenizas**, el **Arquero de la Sombra Lunar**, el **Caminante de Grietas** y el **Rey Hueco**.
+* Cada objetivo da XP y dinero, y al reclamar el capítulo terminado hay un premio mayor con fragmentos. Los premios crecen con cada capítulo.
+* La historia es **tuya**, no de la corona: cambiar de corona no la reinicia, y el reinicio del 24/12 tampoco.
+* Al terminarla puedes repetirla, con objetivos un **50 %** más grandes cada vez, pero **solo la primera vuelta da premios**.
+
+***
+
+## 📜 Misiones de corona
+
+En `/corona misiones`. Empiezan con tres encargos del **Heraldo Maren** (_Primera orden_, _Segunda orden_ y _Gánate el sustento_), que se hacen una sola vez, y siguen con la línea propia de cada corona. Van en orden, algunas piden cierto nivel y dan **XP, fragmentos** y, en algunos casos, el desbloqueo de una mejora.
+
+Como el 24/12 se borran las misiones, puedes hacerlas y cobrarlas otra vez.
+
+***
+
+## 🌀 Grietas de Corona
+
+De vez en cuando se abre una grieta cerca de un jugador y sale un **guardián** con esbirros. Se anuncia en el chat con sus coordenadas.
+
+* Solo en el mundo **`world`** y en terreno sin ciudad ni región protegida.
+* Cada **90 minutos**, si hay al menos **6 jugadores** que puedan participar.
+* Tienes **8 minutos** para derrotar al guardián. Antes de su ataque especial aparece un anillo en el suelo.
+* Premio para quien le haya quitado al menos el **5 %** de la vida: **120 XP** de corona, **$250**, fragmentos, 3 diamantes, 8 esmeraldas y 24 botellas de experiencia.
 
 ***
 
@@ -567,7 +652,8 @@ Además, las habilidades no atraviesan paredes para golpear, no dañan a compañ
 
 Mira el aviso sobre la barra al agacharte y revisa:
 
-* ¿Los pausaste? Escribe `/crowns poderes`.
+* ¿Los pausaste? Escribe `/corona poderes`.
+* ¿Llevas un objeto especial en la mano? Ver **Si llevas un objeto especial**.
 * ¿Estás en un mundo sin poderes, en una zona protegida o en creativo?
 * ¿La habilidad se está recargando, o hay otra activa?
 * ¿Tu corona está **rota** (energía 0)? Ver la sección **Energía PvP** más arriba.
@@ -575,7 +661,11 @@ Mira el aviso sobre la barra al agacharte y revisa:
 
 ### Perdí el emblema
 
-Escribe `/crowns emblema`. El emblema es decorativo: aunque lo pierdas, tus poderes siguen funcionando.
+Escribe `/corona emblema`. No necesitas el emblema: aunque lo pierdas, tus poderes siguen funcionando.
+
+### ¿Por qué mi corona volvió a nivel 0?
+
+Por el reinicio de progresión del 24/12. Conservas tus coronas, mejoras compradas y fragmentos (ver el aviso al inicio).
 
 ### ¿Dónde está mi casco-corona?
 
@@ -583,7 +673,7 @@ Las coronas ahora son pasivas y no ocupan el casco. Los cascos antiguos se retir
 
 ### ¿Cómo cambio de corona?
 
-Con `/crowns usar <nombre>` (30 s de espera entre cambios). Con `/crowns` ves cuáles tienes.
+Con `/corona usar <nombre>` (30 s de espera entre cambios). Con `/corona mis` ves cuáles tienes.
 
 ### No veo las texturas
 

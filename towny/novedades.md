@@ -8,6 +8,21 @@ Lo último que llegó a Mapucraft con la **temporada 2**.
 
 ***
 
+## 🗓️ Cambios del 24 de diciembre
+
+_Entran con el reinicio de las 07:30._
+
+**Throne**
+- 🔄 **Se reinicia el progreso de todas las coronas:** se borran nivel, XP, misiones, despertares y grados. Se conservan coronas, mejoras compradas, fragmentos, historia (no vuelve a pagar), energía y preferencias.
+- **Progresión más larga:** más XP por nivel según la rareza, nuevos topes, el Despertar se abre en el nivel 8, tareas diarias y repetibles dan menos XP y las mejoras cuestan más.
+- **Historia, misiones y Grietas de Corona** ya están disponibles.
+- **Comandos en español** con `/corona` (`/corona ayuda`). Ver [Throne](throne.md).
+
+**Vehículos**
+- **Taller más exigente** (aún sin abrir): los vehículos se desbloquean en escalera, los planos y las piezas cuestan más, hay menos componentes raros al día y los contratos quedan en 6 entregas y $1.500 diarios. Ver [Vehículos](vehiculos.md).
+
+***
+
 ## 🗓️ Cambios del 22 de diciembre
 
 **Nuevo**

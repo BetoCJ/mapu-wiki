@@ -27,45 +27,69 @@ Se fabrican en la mesa de crafteo. Cada fila de la receta se lee de arriba hacia
 
 | Pieza | Fila 1 | Fila 2 | Fila 3 | Materiales |
 |---|---|---|---|---|
-| Chasis de acero | `I I I` | `· I ·` | `I I I` | I = lingote de hierro |
-| Bloque motor | `I R I` | `I F I` | `I R I` | I = hierro, R = redstone, F = horno |
-| Rueda todoterreno | `· K ·` | `K I K` | `· K ·` | K = alga seca, I = hierro |
-| Panel de carrocería | `C G C` | `C C C` | | C = cobre, G = panel de cristal |
-| Tapizado | `S L S` | `L S L` | | S = hilo, L = cuero |
-| Cableado eléctrico | `R G R` | `C C C` | | R = redstone, G = oro, C = cobre |
-| Cuaderna de casco | `P · P` | `P I P` | `P P P` | P = tablones de roble, I = hierro |
-| Kit de mantenimiento | `· I ·` | `S L S` | `· I ·` | I = hierro, S = hilo, L = cuero |
+| Chasis de acero | `I I I` | `· B ·` | `I I I` | I = lingote de hierro, B = bloque de hierro |
+| Bloque motor | `I R I` | `P F P` | `I R I` | I = lingote de hierro, R = redstone, P = pistón, F = alto horno |
+| Rueda todoterreno | `· K ·` | `K I K` | `· K ·` | K = bloque de algas secas, I = lingote de hierro |
+| Panel de carrocería | `C G C` | `C B C` | | C = lingote de cobre, G = panel de cristal, B = bloque de cobre |
+| Tapizado | `L S L` | `S L S` | `L S L` | S = hilo, L = cuero |
+| Cableado eléctrico | `R G R` | `C Q C` | | R = redstone, G = lingote de oro, C = lingote de cobre, Q = comparador |
+| Cuaderna de casco | `P · P` | `P I P` | `P P P` | P = tablones de roble, I = lingote de hierro |
+| Kit de mantenimiento | `I I I` | `S L S` | `I I I` | I = lingote de hierro, S = hilo, L = cuero |
 
 ### Componentes raros
 
-No se fabrican: aparecen jugando en supervivencia, con un tope diario, y **solo cuando haya un taller abierto**.
+No se fabrican: aparecen jugando en supervivencia, con un tope diario por jugador, y **solo cuando haya un taller abierto**.
 
-| Componente | Cómo sale |
-|---|---|
-| Engranaje forjado | Minando menas (sin Toque de seda) |
-| Lona encerada | Cosechando cultivos maduros |
-| Resina marina | Pescando |
-| Núcleo de combate | Derrotando monstruos (no los de spawner) |
+| Componente | Cómo sale | Tope diario |
+|---|---|---:|
+| Engranaje forjado | Minando menas (sin Toque de seda) | 4 |
+| Lona encerada | Cosechando cultivos maduros | 4 |
+| Resina marina | Pescando | 3 |
+| Núcleo de combate | Derrotando monstruos (no los de spawner) | 3 |
 
 ***
 
 ## 🚘 Vehículos que se podrán fabricar
 
-| Vehículo | Plano | Componentes raros |
-|---|---:|---|
-| Moto | $10.000 | 2 engranajes, 2 núcleos |
-| Cuatriciclo | $15.000 | 3 engranajes, 3 núcleos |
-| Bote pesquero | $15.000 | 3 engranajes, 5 resinas |
-| Citycar | $18.000 | 3 engranajes, 3 lonas |
-| Coche | $25.000 | 4 engranajes, 4 lonas |
-| Grúa horquilla | $25.000 | 7 engranajes |
-| Coche clásico | $30.000 | 6 engranajes, 6 lonas |
-| Tractor | $30.000 | 5 engranajes, 8 lonas |
-| Coche grande | $35.000 | 5 engranajes, 5 lonas |
-| Buggy del desierto | $35.000 | 6 engranajes, 6 núcleos |
-| Camión | $45.000 | 8 engranajes, 6 núcleos |
+Los vehículos se desbloquean **en escalera**: para empezar uno, antes tienes que haber **fabricado en el taller** los que pide. Los que consigas en cajas o de otra forma no cuentan, y tener el plano no salta el requisito.
 
-El menú del taller muestra, etapa por etapa, cuántas piezas y materiales pide cada uno.
+1. **Moto** → Cuatriciclo → Citycar → **Coche**.
+2. Desde el **Coche** se abren: Coche clásico, Coche grande, Buggy del desierto, Tractor y Grúa horquilla.
+3. El **Camión** pide dos: Coche grande **y** Grúa horquilla.
+4. El **Bote pesquero** solo pide la Moto.
+
+| Vehículo | Antes debes fabricar | Plano | Componentes raros |
+|---|---|---:|---|
+| Moto | — | $15.000 | 6 engranajes, 4 núcleos |
+| Cuatriciclo | Moto | $22.000 | 10 engranajes, 6 núcleos |
+| Bote pesquero | Moto | $25.000 | 6 engranajes, 8 resinas |
+| Citycar | Cuatriciclo | $30.000 | 10 engranajes, 9 lonas |
+| Coche | Citycar | $45.000 | 14 engranajes, 12 lonas |
+| Grúa horquilla | Coche | $50.000 | 20 engranajes, 9 núcleos |
+| Coche clásico | Coche | $55.000 | 16 engranajes, 20 lonas |
+| Tractor | Coche | $55.000 | 14 engranajes, 20 lonas |
+| Coche grande | Coche | $65.000 | 18 engranajes, 16 lonas, 6 núcleos |
+| Buggy del desierto | Coche | $65.000 | 16 engranajes, 15 núcleos |
+| Camión | Coche grande y Grúa horquilla | $100.000 | 30 engranajes, 12 lonas, 18 núcleos |
+
+### Piezas y materiales de cada uno
+
+| Vehículo | Chasis | Motor | Rueda | Panel | Tapizado | Cableado | Otros materiales |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Moto | 1 | 1 | 2 | 2 | 1 | 1 | 24 lingotes de hierro, 2 pistones, 32 redstone |
+| Cuatriciclo | 2 | 2 | 4 | 4 | 2 | 2 | 4 bloques de hierro, 3 pistones, 12 lingotes de oro |
+| Citycar | 3 | 2 | 4 | 6 | 3 | 2 | 8 bloques de hierro, 4 pistones, 8 bolas de slime, 24 lingotes de oro |
+| Coche | 4 | 3 | 4 | 8 | 4 | 3 | 12 bloques de hierro, 8 varas de blaze, 16 bolas de slime, 8 diamantes |
+| Coche clásico | 4 | 2 | 4 | 10 | 8 | 2 | 12 bloques de hierro, 8 varas de blaze, 6 bloques de oro, 12 diamantes, 64 cuarzo |
+| Coche grande | 5 | 3 | 4 | 10 | 6 | 3 | 16 bloques de hierro, 12 varas de blaze, 8 bloques de redstone, 16 diamantes, 1 chatarra de netherita |
+| Buggy del desierto | 4 | 3 | 6 | 6 | 3 | 4 | 12 bloques de hierro, 12 varas de blaze, 24 bolas de slime, 14 diamantes, 1 chatarra de netherita |
+| Tractor | 5 | 3 | 6 | 6 | 3 | 2 | 14 bloques de hierro, 10 varas de blaze, 24 bolas de slime, 12 diamantes |
+| Grúa horquilla | 5 | 3 | 4 | 6 | 2 | 4 | 16 bloques de hierro, 10 varas de blaze, 12 bloques de redstone, 12 diamantes |
+| Camión | 8 | 4 | 8 | 14 | 6 | 6 | 32 bloques de hierro, 16 obsidiana, 20 varas de blaze, 16 bloques de redstone, 32 diamantes, 4 chatarras de netherita |
+
+El **Bote pesquero** pide 8 cuadernas de casco, 2 bloques motor, 4 tapizados, 128 troncos de roble, 2 bloques de hierro, 8 bloques de cobre, 2 pistones, 64 hilos y 32 sacos de tinta, además de sus componentes raros.
+
+El menú del taller muestra, etapa por etapa, cuánto pide cada uno.
 
 ***
 
@@ -94,10 +118,20 @@ Si conduces un vehículo y llevas pasajeros, puedes cobrarles el viaje.
 
 Cuando haya talleres, rutas y circuitos preparados:
 
-* **Contratos** de carga, mensajería y bote: entregas pagadas de un punto a otro (`/mapuv contrato`).
+* **Contratos** de carga, mensajería y bote: entregas pagadas de un punto a otro (`/mapuv contrato`). Ver la tabla de abajo.
 * **Mecánico:** repara con tu kit el vehículo de taller de otro jugador y cóbrale (`/mapuv mecanico <jugador> <precio>`).
 * **Contrarreloj:** circuitos cronometrados con clasificación, sin premio en dinero (`/mapuv carrera`).
 * **Taller de ciudad:** el alcalde o un asistente podrá crear uno mirando una mesa de herrería de su pueblo (`/mapuv taller ciudad`, cuesta $50.000 y no se devuelve).
+
+### 📦 Contratos
+
+| Tipo | Vehículos que sirven | Paga por entrega |
+|---|---|---|
+| Carga | Camión, Coche grande, Tractor, Grúa horquilla, Buggy del desierto | $80 + $0,30 por bloque, máximo $450 |
+| Mensajería | Moto, Cuatriciclo, Citycar, Coche, Coche clásico | $60 + $0,25 por bloque, máximo $350 |
+| Bote | Bote pesquero | $80 + $0,30 por bloque, máximo $450 |
+
+Cada jugador puede hacer hasta **6 entregas** y ganar hasta **$1.500 al día**. Cada entrega tiene **15 minutos** de límite y hay que hacerla al volante.
 
 ***
 
