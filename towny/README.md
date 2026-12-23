@@ -69,6 +69,7 @@
 <tr><td><a href="mapucore.md">⚙️ MapuCore</a></td></tr>
 <tr><td><a href="mochilas.md">🎒 Mochilas</a></td></tr>
 <tr><td><a href="brewery.md">🍺 Brewery</a></td></tr>
+<tr><td><a href="vehiculos.md">🚗 Vehículos</a></td></tr>
 </tbody></table>
 
 ***

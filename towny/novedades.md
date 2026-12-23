@@ -11,6 +11,8 @@ Lo último que llegó a Mapucraft con la **temporada 2**.
 ## 🗓️ Cambios del 22 de diciembre
 
 **Nuevo**
+- **La Taberna (Brewery):** hologramas en el caldero, botellas sobre la mesa, cócteles, cata a ciegas, higiene de barriles y venta de bebidas con `/destilacion`. Ver [Brewery](brewery.md).
+- **Vehículos:** taxi entre jugadores y, próximamente, el Taller para fabricar tu propio vehículo. Ver [Vehículos](vehiculos.md).
 - **Throne:** coronas pasivas con habilidades, sin ocupar el casco. Ver [Throne](throne.md).
 - **Trabajo Chef:** gana dinero crafteando comida (`/trabajos`). Ver [Jobs](jobs.md).
 - **Jobs:** salir de un trabajo ya no te quita niveles. Ver [Jobs](jobs.md).

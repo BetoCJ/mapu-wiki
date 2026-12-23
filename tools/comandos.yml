@@ -193,8 +193,12 @@ embeds:
         descripcion: "recetas exclusivas del servidor"
         permiso: "todos"
         modo: towny
+      - name: "/destilacion"
+        descripcion: "la Taberna: cata, recetas, cócteles y venta de bebidas"
+        permiso: "todos"
+        modo: towny
       - name: "/brew info"
-        descripcion: "recetas de Brewery"
+        descripcion: "tu nivel de borrachera"
         permiso: "todos"
         modo: towny
       - name: "/misiones"

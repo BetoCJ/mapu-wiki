@@ -85,6 +85,7 @@
 * [MapuCore](towny/mapucore.md)
 * [Mochilas](towny/mochilas.md)
 * [Brewery](towny/brewery.md)
+* [Vehículos](towny/vehiculos.md)
 
 ## 📱 Comunidad
 * [Redes Sociales](redes-sociales/README.md)

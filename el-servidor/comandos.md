@@ -78,7 +78,8 @@ Esta es la lista de comandos del servidor y del bot de Discord. Los lugares a lo
 | `/enchanter` | encantamientos únicos | Todos | Towny |
 | `/enchantdex` | ver todos los encantamientos | Todos | Towny |
 | `/crafteos` | recetas exclusivas del servidor | Todos | Towny |
-| `/brew info` | recetas de Brewery | Todos | Towny |
+| `/destilacion` | la Taberna: cata, recetas, cócteles y venta de bebidas | Todos | Towny |
+| `/brew info` | tu nivel de borrachera | Todos | Towny |
 | `/misiones` | misiones diarias con recompensa | Todos | Towny |
 | `/rewards` | recompensas diarias, semanales y mensuales | Todos | Towny |
 | `/bp` | Pase de Batalla | Todos | Towny |

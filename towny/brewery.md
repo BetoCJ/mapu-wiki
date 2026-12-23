@@ -30,11 +30,89 @@ Coloca la bebida en una **mesa de pociones**. Cada destilación dura **40 segund
 - Puedes usar un **barril de Minecraft** (guarda hasta 6 bebidas; cuenta como roble) o un **tonel de Brewery**, hecho con bloques de madera y un **cartel que diga «Tonel»** (también sirve «Barrel»).
 - El **tipo de madera** importa: cada receta pide una madera concreta (o cualquiera).
 - **1 año de añejado = 20 minutos reales.** Una bebida de 18 años necesita 6 horas en el barril.
+- Haz **clic derecho** con un **reloj** en el barril o tonel para ver cuánto lleva añejando.
 - Pasarte de tiempo o usar la madera equivocada puede arruinar la bebida.
 
 ### 🔒 Sellar (opcional)
 
 La **mesa de sellado** (un ahumador, se fabrica con 2 botellas de cristal sobre 4 tablones) deja sellada una bebida para guardarla o regalarla sin que se vea su contenido de alcohol.
+
+***
+
+## 🍻 La Taberna
+
+Con `/destilacion` (o `/taberna`) abres la ayuda dentro del juego.
+
+### ♨️ Holograma del caldero
+
+Sobre el caldero con fuego verás el tiempo de cocción, los ingredientes que echaste y cómo va el hervor. La barra avisa **«¡En su punto!»** o **«Se está pasando»** comparando con la receta que más se parece a tus ingredientes, sin decirte cuál es. El tipo de fuego («Fuego lento», «Sobrecalentando») es solo decorativo: no cambia la cocción.
+
+### 🍾 Botellas en la mesa
+
+* **Agachado + clic derecho** sobre la parte de arriba de un bloque: colocas la botella (hasta 4 por bloque). Necesitas permiso para construir ahí.
+* **Clic derecho con la mano vacía:** bebes. Ojo: cualquiera que pueda usar esa zona puede beberla.
+* **Agachado con la mano vacía** o **golpearla:** la recoges (las ajenas, solo si puedes construir ahí).
+* Las bebidas calientes, como el café, te dejan echando vapor.
+
+### ✿ Cócteles
+
+Fabrica la **coctelera** con 4 lingotes de hierro (arriba, abajo y a los lados) y un frasco de cristal en el centro.
+
+1. Colócala sobre una mesa con **agachado + clic derecho**.
+2. **Clic derecho** con una bebida terminada: esa es la base (un cóctel no sirve como base).
+3. **Clic derecho** con hasta **2 extras**: un ingrediente de la tabla u otra bebida.
+4. **Agáchate + clic derecho** con la mano vacía para agitar, sin alejarte.
+5. Para recoger la coctelera, golpéala.
+
+Los efectos del cóctel duran un 25 % más.
+
+| Extra | Efecto que añade |
+|---|---|
+| Bola de nieve, hielo o hielo compacto | Velocidad |
+| Azúcar | Velocidad |
+| Botella de miel | Regeneración |
+| Bayas dulces o luminosas | Salto |
+| Manzana o rodaja de melón | Saturación |
+| Helecho o hierba corta | Respiración acuática |
+| Polvo de blaze | Resistencia al fuego |
+| Semillas de cacao | Prisa minera |
+| Frutilla (PyroFarming) | Regeneración |
+| Mora, arándano o frambuesa (PyroFarming) | Visión nocturna |
+| Piña (PyroFarming) | Gracia del delfín |
+
+### ≈ Higiene de barriles y calderos
+
+Después de **5 usos** sin limpiar, un barril, tonel o caldero está sucio y cada tanda nueva puede **convertirse en vinagre** (50 %). Lo que ya lleva un año o más añejando no se agria, y romper y rehacer el tonel no lo limpia.
+
+Para limpiar: un **cubo de agua** en una mano y una **esponja** en la otra (o el vinagre en la mano principal) y **clic derecho** en el barril o caldero.
+
+### 🛢️ Barrica usada y origen
+
+* Si añejas al menos 1 año en un barril donde antes añejaste **otra bebida distinta**, queda «Terminado en barrica de…» y **se vende un 50 % más cara**.
+* El lugar del barril puede darle una nota a la bebida: **Silvestre** (selvas, pantanos, cuevas frondosas; regeneración), **Volcánica** (desiertos, badlands, Nether; resistencia al fuego) o **Glacial** (zonas frías o muy altas; velocidad).
+
+### ★ Cata a ciegas
+
+Sostén una bebida **sellada** (o sin etiqueta, con `/brew unlabel`) y escribe `/destilacion catar`. Con las pistas de aroma, cuerpo y final, elige los ingredientes correctos.
+
+* Si aciertas, la receta entra en tu libro (`/destilacion recetas`) y ganas experiencia de **Alquimia**.
+* Si fallas, debes esperar 10 minutos para volver a intentarlo con esa bebida.
+* Cuantas más recetas descubres, mayor es tu nivel de **sommelier** y menos ingredientes falsos aparecen.
+
+### 🥂 Brindis, tolerancia y peleas
+
+* **Brindis:** dos jugadores muy cerca, ambos con una bebida en la mano, y clic derecho sobre el otro. La siguiente bebida (en 60 segundos) da efectos positivos un 20 % más largos.
+* **Tolerancia:** con la práctica el alcohol te afecta hasta un 10 % menos.
+* **Último Aliento:** el Brebaje de Bruja y la Absenta Verde te dan Resistencia y Fuerza por 10 segundos y frenan casi todo el daño... que se cobra al terminar (no te mata). Tiene 2 minutos de espera.
+* **Botella rota:** al terminar una bebida de calidad perfecta, a veces la botella se quiebra y sirve como arma improvisada.
+* El Último Aliento y la botella rota **no funcionan** en KOTH, dungeons ni zonas de PvP y duelos.
+
+### 💰 Vender bebidas
+
+* `/destilacion vender`: vende las bebidas que tienes en la mano.
+* `/destilacion vender todo`: te muestra el total y pide confirmación.
+
+El precio depende de lo compleja que sea la receta (ingredientes, destilaciones y años) y de su calidad; los cócteles y las barricas usadas valen más. Son montos **pequeños** (un Whiskey perfecto ronda los $2), con un límite de $10.000 por día.
 
 ***
 
@@ -277,13 +355,18 @@ Hay **155 bebidas** en 8 categorías. Esta lista se genera sola desde el archivo
 
 ## 📜 Comandos
 
-El comando principal es **`/breweryx`**, y también funcionan **`/brewery`** y **`/brew`**.
-
-| Comando | Descripción |
+| Comando | Para qué sirve |
 |---|---|
-| `/brew info` | Muestra tu nivel de borrachera actual |
-| `/brew unlabel` | Quita partes de la etiqueta de la bebida que tienes en la mano |
-| `/brew version` | Información del plugin |
+| `/destilacion` (también `/destilar`, `/taberna`, `/brew2`) | Ayuda de la Taberna |
+| `/destilacion info` | Tu borrachera, tolerancia, nivel de sommelier y ventas del día |
+| `/destilacion recetas` | Tu libro de recetas descubiertas |
+| `/destilacion catar` | Cata a ciegas de la bebida en tu mano |
+| `/destilacion vender` / `vender todo` | Vender bebidas |
+| `/destilacion limpiar` | Limpiar el barril o caldero que miras (con agua y esponja, o vinagre) |
+| `/brew info` | Tu nivel de borrachera |
+| `/brew unlabel` | Quita partes de la etiqueta de la bebida en tu mano |
+
+El comando clásico es `/breweryx`, también `/brewery` y `/brew`.
 
 {% hint style="info" %}
 El tiempo de cocción, las destilaciones y los años de añejado deben ser **exactos**. Experimenta con una tanda pequeña, mira el reloj y anota los tiempos que te funcionan.
