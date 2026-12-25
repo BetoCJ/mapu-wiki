@@ -1,11 +1,11 @@
 # 🎉 Piñata
 
-_Actualizado el 29/11/2026._
+_Actualizado el 24/12/2026._
 
 La **Piñata Mapu** es una celebración comunitaria que se activa sola al juntarse **40 votos** del servidor. Una piñata aparece en el spawn y todos pueden ir a golpearla para ganar premios por cada golpe.
 
 {% hint style="success" %}
-🆕 **Desde el 29 de noviembre hay variedad:** el sistema de piñatas se reemplazó por uno propio, **MapuPinata**. Se llena igual que antes con los votos, pero ya no es siempre la misma piñata: hay **5 tipos**, algunos raros y uno solo de Navidad.
+🆕 **Desde el 29 de noviembre hay variedad:** el sistema de piñatas se reemplazó por uno propio, **MapuPinata**. Se llena igual que antes con los votos, pero ya no es siempre la misma piñata: hay **varios tipos**, algunos raros y otros navideños.
 {% endhint %}
 
 
@@ -35,6 +35,7 @@ El marcador lateral te muestra cuántos **votos faltan** para la próxima. Su vi
 | 👹 **Piñata Gigante** | Rara | Enorme: necesita **muchos golpes** y trabajo en equipo. Da **más llaves** y **2 llaves de piñata** a quienes participan. |
 | 🔄 **Piñata Transformadora** | Rara | Va **cambiando de forma**: Allay, Slime, Cubo de azufre, Cubo de magma, Vex, Conejo, Pollo, Axolote y, al final, una **Llama gigante**. **Rebota** como un balón al golpearla y cada forma que rompes da su propio premio. |
 | ⚡ **Piñata Dorada Relámpago** | Sorpresa | Aparece sola, a veces, mientras hay otra piñata viva. Dura **muy pocos segundos**: ¡golpéala rápido para llevarte pepitas y oro! |
+| ❄️ **Mega Piñata Navideña** | Rara o por ritual | Un muñeco de nieve gigante que crece por fases. [Ver más abajo](#mega-pinata-navidena). |
 
 **Probabilidad aproximada de cada tipo** al aparecer una piñata:
 
@@ -56,6 +57,53 @@ El marcador lateral te muestra cuántos **votos faltan** para la próxima. Su vi
 * **Líder en vivo**: ves quién va ganando y, al terminar, el **top 3** en el chat. El que más golpea se lleva un **premio MVP**.
 * **Hitos**: al 50 % y 25 % de vida las piñatas más raras sueltan **oleadas de premios** que se recogen al pasar cerca.
 * **Ranking**: `/mapupinata top` muestra golpes, MVPs, piñatas y votos.
+* **Animaciones y cambio de fase** *(24 de diciembre)*: las piñatas aparecen y mueren con animación. Cerca de la mitad de su vida (la Gigante y la de Netherite, también al 20 %; las que cambian de forma, como la Transformadora, al llegar a la última) pasan **5 segundos sin recibir golpes** y vuelven un poco más grandes, brillando y soltando caramelos.
+
+***
+
+## ❄️ Mega Piñata Navideña <a href="#mega-pinata-navidena" id="mega-pinata-navidena"></a>
+
+Puede salir en el sorteo por votos (como piñata rara) o invocarse en el [Altar de la Mega Piñata Navideña](altares.md). Su vida escala con la cantidad de jugadores conectados y cada persona puede darle hasta **220 golpes**.
+
+### Las 3 fases
+
+| Vida | Fase | Formas |
+|---|---|---|
+| 100 % a 70 % | ❄️ Noche de Escarcha | Snowman Aprendiz |
+| 70 % a 35 % | 🔔 Campanas de Ventisca | Snowman Abrigado |
+| 35 % a 0 % | ✨ Aurora Desatada | Coloso de Nieve y, desde el 13 %, Emperador del Invierno |
+
+### ⚠️ Habilidades que conviene esquivar
+
+Mira el suelo: casi todas avisan antes. No quitan vida directamente, pero **empujan o te lanzan por los aires**.
+
+| Habilidad | Fase | Aviso y cómo evitarla |
+|---|---|---|
+| Ventisca | 1 y 2 | Anillos celestes: salta las ondas. |
+| Embestida helada | 2 y 3 | Marca celeste: carga varias veces; muévete de lado. |
+| Minas de dulce | 2 | Destello rojo: no pises las minas. |
+| Salto de campana | 2 y 3 | Aviso dorado: rebota y lanza ondas cada vez más grandes. |
+| Géiser de nieve | 2 y 3 | Anillos blancos: sal de las columnas. |
+| Pulso de aurora | 3 | Runas doradas: salta los pulsos. |
+| Sobrecarga | 3 | Se infla: aléjate antes de que estalle. |
+
+Al pasar de fase también lanza una onda, y conserva trucos de siempre como empujar, saltar o lanzarte hacia arriba.
+
+### 🎁 Premios
+
+| Cuándo | Premio |
+|---|---|
+| Al golpear (al azar) | Llaves Mapu, Lafken, Kutral, Wenumapu, Wallmapu o Amuletos; dinero, galletas o diente de león dorado |
+| 65 % de vida | 2 oleadas de $400 y 8 galletas (cada una para hasta 10 personas cercanas) |
+| 35 % de vida | 2 oleadas de 1 Llave Mapu (igual) |
+| 15 % de vida | 2 oleadas de $900 (igual) |
+| Último golpe | 1 Llave Amuletos |
+| MVP (quien más golpea, mínimo 10 golpes) | 1 Llave Amuletos y $1,500 |
+| Participación | 1 Llave Piñata y 1 Llave Decoración |
+
+{% hint style="info" %}
+La Mega Piñata Navideña **ya no entrega Llaves de Vehículos**.
+{% endhint %}
 
 ***
 

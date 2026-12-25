@@ -93,7 +93,7 @@ Las ranuras se pueden aumentar usando:
 - **Libro Universal** — agrega +1 ranura al objeto (no tiene tasa de fallo)
 - **Tomo de Armas / Tomo de Armadura / Tomo de Herramientas** — agrega varias ranuras a la vez segun el tipo de objeto, pero tiene una **Tasa de Exito** (puede fallar sin romper el objeto)
 
-Agregar encantamientos consume ranuras segun el grupo del encantamiento. Las ranuras no se muestran en el lore del objeto por defecto.
+Agregar encantamientos consume ranuras segun el grupo del encantamiento. La descripción del objeto muestra las **ranuras libres** que le quedan.
 
 ---
 
@@ -127,7 +127,7 @@ Algunos encantamientos de rareza **Fabled** consumen **Almas** al activarse. Par
 3. Cada kill con esa arma acumula almas en ella.
 4. Los encantamientos que consumen almas se activan automaticamente cuando tienes suficientes y se cumplen sus condiciones.
 
-Los encantamientos que **gastan** almas son **Nulify** (40), **Rush** (10) y **Multiplication** (8 por activacion). Para alimentarlos existen los que **generan** almas: **Spiritmaster**, **Axe of Spirits**, **Soulgrind** y **Soulminer** (este solo genera almas al minar menas). Cada uno aparece marcado con 👻 en la lista de abajo.
+Los encantamientos que **gastan** almas son **Nulify** (40), **Rush** (10), **Multiplication** (8 por activacion) y **Diploid** (5 por activacion). Para alimentarlos existen los que **generan** almas: **Spiritmaster**, **Axe of Spirits**, **Soulgrind** y **Soulminer** (este solo genera almas al minar menas). Cada uno aparece marcado con 👻 en la lista de abajo.
 
 ---
 
@@ -405,7 +405,7 @@ Los más poderosos del servidor. No salen de la mesa de encantamientos.
 | **Desmantelar** | Espadas | 4 | 5–15% | 4–5 s | Una técnica de corte invisible que causa severa hemorragia. |
 | **Despertar de Wither** | Espadas, Hachas | 3 | 4–10% | 40 s | Criticos terroríficos invocan el spawn de un wither al golpear marchitando al rival. |
 | **Destello Oscuro** | Espadas, Hachas | 3 | 3–8% | 6–8 s | Un impacto concentrado de energía maldita que aturde. |
-| **Diploid** | Espadas | 5 | 15–30% | 5–8 s | Tiene probabilidad de multiplicar los drops de mobs. Cuesta 5 almas / activación. |
+| **Diploid** | Espadas | 5 | 15–30% | 5–8 s | Probabilidad de duplicar (x2) los drops comunes de mobs (no los materiales de las dungeons). Cuesta 5 almas por activación. |
 | **Discurso Maldito** | Arco, Ballesta, Tridente | 2 | 8–14% | 10–12 s | Fuerza al enemigo a detenerse con palabras imbuidas en energía. |
 | **Dominio Temporal** | Espadas, Hachas | 4 | 2–7% | 40–45 s | Congela el tiempo para tu oponente mientras tú te aceleras. |
 | **Exorcista** | Espadas | 4 | 30–60% | 2 s | Elimina a los no-muertos y espritus malditos con gran facilidad. |
@@ -420,7 +420,7 @@ Los más poderosos del servidor. No salen de la mesa de encantamientos.
 | **Infinito** | Armadura | 3 | 2–6% | 8–10 s | La técnica impecable que detiene los ataques antes de alcanzarte. |
 | **Inmortalidad** | Pecheras | 3 | 100% | 300 s | Si la vida baja críticamente, te recupera salud y otorga regeneración. · ⛔ no combina con Sombra Quimera, Pulso de Dragón, Técnica Inversa, Lawen |
 | **Lluvia Negra** | Espadas, Hachas | 4 | 11–23% | 6–20 s | La locura del combate te embriaga, aumentando tu poder con cada golpe encadenado. |
-| **Multiplication** | Picos | 5 | 10–26% | 8–4 s | Probabilidad de duplicar (x2) los drops de minerales (no incluye ancient debris). Cuesta 8 almas por activación; el pico necesita al menos 8 almas. |
+| **Multiplication** | Picos | 5 | 10–26% | 4–8 s | Probabilidad de duplicar (x2) los drops de minerales (no incluye ancient debris). Cuesta 8 almas por activación; el pico necesita al menos 8 almas. · 👻 gasta 8 almas |
 | **Neutralize** | Arco, Ballesta | 2 | 5–10% | 20 s | Posibilidad de desarmar al oponente. |
 | **Ngümin Antü** | Espadas, Hachas | 2 | 1.5–2.5% | 60 s | El tejido solar detiene el tiempo: congela al objetivo y paraliza a los enemigos cercanos. |
 | **Nulify** | Espadas, Hachas | 4 | 8–14% | 10 s | Tiene una pequeña probabilidad de infligir el doble de daño dejando al enemigo ciego. Cuesta 40 almas/activación · 👻 gasta 40 almas |

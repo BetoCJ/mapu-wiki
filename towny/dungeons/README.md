@@ -1,6 +1,6 @@
 # 🏰 Dungeons
 
-_Actualizado el 19/12/2026._
+_Actualizado el 25/12/2026 con la configuración del servidor._
 
 {% hint style="info" %}
 🗓️ **Dungeons 1 y 2 desde el 7 de noviembre; Dungeon 3 desde el 13 de noviembre; Dungeon 4 desde el 15 de noviembre.** La Dungeon 5 ya está abierta en el menú de dungeons. → [Hoja de ruta](../hoja-de-ruta.md)
@@ -42,20 +42,20 @@ Usa `/warp dungeons` para llegar a la zona de entrada y elige la dungeon en el m
 
 | Dungeon | Jefe | Vida base | Llave de jefe |
 |---|---|---|---|
-| Dungeon 1 | Rey Nigromante | 9.874 | Llave Boss (85 %) |
-| Dungeon 1 | Caudillo Troll ColmilloDorado | 18.920 | Llave Boss (85 %) |
-| Dungeon 2 | Guardián Alado del Bambú *(mini)* | 10.120 | Llave Boss (85 %) |
-| Dungeon 2 | Búfalo Devastador *(mini)* | 10.120 | — |
-| Dungeon 2 | Rey Espectral de las Mareas | 17.380 | Llave Boss D2 (85 %) |
-| Dungeon 3 | Titán de Magma *(mini)* | 15.400 | — |
-| Dungeon 3 | Lord Wither *(mini)* | 15.400 | — |
-| Dungeon 3 | Rey Jabalí del Nether | 24.310 | Llave Boss D3 (85 %) + Llave Boss (90 %) |
-| Dungeon 3 | ⚑ Señor de la Lava Eterna *(oculto)* | 33.000 | Llave Boss D3 (50 %) + Llave Boss (47,5 %) |
-| Dungeon 4 | Guardián del Roble Petrificado *(intermedio)* | 27.500 | — |
-| Dungeon 4 | Coloso de Piedra Ancestral | 48.400 | Llave Boss D4 (100 %) + Llave Boss (95 %) |
-| Dungeon 5 | Wiverna Mutante *(mini)* | 34.788 | — |
-| Dungeon 5 | Caldero de Desechos Tóxicos *(intermedio)* | 47.438 | — |
-| Dungeon 5 | Abominación Radiactiva | 69.575 | Llave Boss D5 (100 %) + 2 Llaves Boss (95 %) |
+| Dungeon 1 | Rey Nigromante | 11.848 | Llave Boss (85 %) |
+| Dungeon 1 | Caudillo Troll ColmilloDorado | 22.704 | Llave Boss (85 %) |
+| Dungeon 2 | Guardián Alado del Bambú *(mini)* | 12.144 | Llave Boss (85 %) |
+| Dungeon 2 | Búfalo Devastador *(mini)* | 12.144 | — |
+| Dungeon 2 | Rey Espectral de las Mareas | 20.856 | Llave Boss D2 (85 %) |
+| Dungeon 3 | Titán de Magma *(mini)* | 18.480 | — |
+| Dungeon 3 | Lord Wither *(mini)* | 18.480 | — |
+| Dungeon 3 | Rey Jabalí del Nether | 29.172 | Llave Boss D3 (85 %) + Llave Boss (90 %) |
+| Dungeon 3 | ⚑ Señor de la Lava Eterna *(oculto)* | 39.600 | Llave Boss D3 (100 %) + Llave Boss (95 %) |
+| Dungeon 4 | Guardián del Roble Petrificado *(intermedio)* | 33.000 | — |
+| Dungeon 4 | Coloso de Piedra Ancestral | 58.080 | Llave Boss D4 (100 %) + Llave Boss (95 %) |
+| Dungeon 5 | Wiverna Mutante *(mini)* | 41.746 | — |
+| Dungeon 5 | Caldero de Desechos Tóxicos *(intermedio)* | 56.926 | — |
+| Dungeon 5 | Abominación Radiactiva | 83.490 | Llave Boss D5 (100 %) + 2 Llaves Boss (95 %) |
 
 Las llaves de jefe se reparten a **todos los jugadores cercanos** cuando el jefe muere, no solo a quien da el golpe final.
 

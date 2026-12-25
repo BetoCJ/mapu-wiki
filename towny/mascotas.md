@@ -42,6 +42,8 @@ Volar montado en tu mascota es una **compra única y permanente** de **$250,000*
 * Si entras volando a un lugar prohibido, te bajas de la mascota. Al dejar de volar caes lento y sin daño (hasta 60 segundos).
 * Si ya ibas montado al comprar el vuelo, o al salir de una zona prohibida, **bájate y vuelve a montar**.
 
+**Recuperar el objeto de tu mascota:** agáchate y haz **clic derecho** sobre ella con la **mano vacía**.
+
 ***
 
 ## 💠 ¿Cómo consigo MapuPoints?

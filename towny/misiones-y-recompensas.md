@@ -113,8 +113,7 @@ Se puede reclamar **cada 30 días**.
 |---|---:|---:|
 | 🗝️ Llave Diaria | 10x | 15x |
 | 🗝️ Llave Piñata | 6x | 10x |
-| 🗝️ Llave Peluches | 3x | 6x |
-| 🗝️ Llave Muebles | 5x | 8x |
+| 🧸 Sobre de Peluches ([`/sobres`](cajas.md#sobres-de-peluches)) | 2x | 4x |
 | 🎲 Llave Aleatoria | 3x | 6x |
 | 💰 Dinero | $15.000 | $30.000 |
 | 💠 MapuPoints | 30x | 60x |

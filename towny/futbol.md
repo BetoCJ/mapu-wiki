@@ -1,6 +1,6 @@
 # ⚽ Fútbol — MapuFootball
 
-_Actualizado el 19/12/2026._
+_Actualizado el 23/12/2026._
 
 **MapuFootball** es el fútbol de Mapucraft: dos equipos, **rojo contra azul**, un balón y una cancha. Reemplaza al antiguo BlockBall y ya funciona con la cancha **BetoStadio**. Se juega igual en **Java y Bedrock**.
 
@@ -89,7 +89,10 @@ Sí. Puedes tocar el balón caminando o corriendo hacia él, y también soltar u
 No. Antes de entrar a la cancha el juego guarda dónde estabas y, si hay una caída o te desconectas, al volver a entrar te devuelve a ese lugar.
 
 **¿Y el Hockey?**
-El motor de **Hockey** (el mismo del fútbol, con disco y rebotes) ya está instalado en el servidor, pero **todavía no hay una pista armada**. Cuando la haya se anunciará.
+El **Hockey** usa el mismo motor que el fútbol, con un disco que rebota. Se entra con `/hockey`: en la sala de espera eliges equipo con la lana **roja** o **azul**.
+
+* **Resbalas durante todo el partido**, como sobre hielo: desde el saque hasta el final (también en la pausa de gol), en los dos equipos.
+* En la sala de espera y como espectador no resbalas.
 
 **¿Qué pasó con BlockBall?**
 Fue reemplazado por MapuFootball. La cancha BetoStadio se trajo desde BlockBall.

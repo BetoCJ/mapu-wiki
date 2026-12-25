@@ -1,6 +1,6 @@
 # 🧪 Guía de Pociones (Alquimia)
 
-Aquí aprendes **cómo se hacen las pociones en Mapucraft y cómo avanzar** en la habilidad de **Alquimia** (ValhallaMMO). Si buscas la lista completa de ventajas del árbol, está en [Skills](skills.md#-alchemy-max-nivel-100).
+Aquí aprendes **cómo se hacen las pociones en Mapucraft y cómo avanzar** en la habilidad de **Alquimia** (ValhallaMMO). Si buscas la lista completa de ventajas del árbol, está en [Skills](skills.md).
 
 ***
 

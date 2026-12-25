@@ -49,6 +49,7 @@ Llaves de Navidad se consiguen, por ejemplo, en las recompensas del [Pase de Bat
 
 * **[El Grinch](grinch.md)**: jefe de evento que aparece en las Dungeons **cada 100 votos** y deja la **Llave Navidad** a quienes lo derrotan.
 * **[Piñata Navideña](pinata.md)**: un tipo especial de piñata que solo puede salir del **1 de diciembre al 6 de enero**, con la llave de la Caja Navidad.
+* **[Mega Piñata Navideña](pinata.md#mega-pinata-navidena)**: se puede invocar entre 15 personas en su [altar de ritual](altares.md).
 
 ***
 

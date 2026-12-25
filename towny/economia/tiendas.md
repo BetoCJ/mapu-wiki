@@ -146,7 +146,6 @@ Los precios cambian con el tiempo, pero estos son los valores iniciales de algun
 | ------------ | ------------------------------------------ |
 | `/mercado`   | Abrir el menu del mercado del servidor     |
 | `/market`    | Alias del mismo comando                    |
-| `/sell`      | Menu rapido para vender items              |
 | `/nsellall`  | Vender todos los items del inventario que admita el mercado |
 | `/nsellhand` | Vender el item que tienes en la mano       |
 | `/nalerts`   | Gestionar alertas de precio                |

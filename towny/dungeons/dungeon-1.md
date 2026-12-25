@@ -1,6 +1,6 @@
 # 🟡 Dungeon 1 — Castillo Renegado
 
-_Actualizado el 23/11/2026 con los datos reales del servidor._
+_Actualizado el 25/12/2026 con la configuración del servidor._
 
 {% hint style="info" %}
 🗓️ **Disponible desde el 7 de noviembre** (renovado). → [Hoja de ruta](../hoja-de-ruta.md)
@@ -38,20 +38,20 @@ Los mobs de la Dungeon 1 pertenecen a la **Facción Renegados**. Aparecen en ver
 - Los Caballeros y Lanceros pueden hacer un **salto de carga** hacia el jugador
 - Las Arañas tienen un **salto tóxico** que aplica veneno
 
-### 💰 Drops de mobs (a quien da el golpe final)
+### 💰 Drops de mobs
 
-| | Normal | Élite |
-|---|---|---|
-| Experiencia 20–40 | 70 % | 70 % |
-| Manzana dorada | 10 % | 10 % |
-| Chatarra de netherita | 1 % | 1 % |
-| 💀 Alma Lvl 1 | 10 % | 30 % |
-| 📖 Libro Unique | 1,5 % | 3 % |
-| 📖 Libro Simple | 1 % | 2 % |
-| 📖 Libro Elite | 0,5 % | 1 % |
-| 📖 Libro Ultimate | 0,25 % | 0,5 % |
-| 📖 Libro Legendary | 0,1 % | 0,2 % |
-| 📖 Libro Fabled | 0,05 % | 0,1 % |
+| Objeto | Cantidad | Normal | Élite |
+|---|---:|---:|---:|
+| Experiencia | 20–39 | 92,3 % | 92,3 % |
+| Alma Lvl 1 | 1 | 10 % | 30 % |
+| Libro de encantamiento Único | 1 | 1,5 % | 3 % |
+| Libro de encantamiento Simple | 1 | 1 % | 2 % |
+| Libro de encantamiento Élite | 1 | 0,5 % | 1 % |
+| Libro de encantamiento Ultimate | 1 | 0,25 % | 0,5 % |
+| Libro de encantamiento Legendario | 1 | 0,1 % | 0,2 % |
+| Libro de encantamiento Fabled | 1 | 0,05 % | 0,1 % |
+
+_Probabilidad aproximada de conseguir al menos 1 por muerte, calculada desde la configuración del servidor del 24/12. No está medida en juego. «Cae al morir» es el botín que suelta el propio mob; con los libros y llaves de «Golpe final», solo cuenta quien remata. La cantidad es la que entrega el juego: el plugin recorta los decimales, así que no llega al número mayor escrito en la configuración (un «1-2» entrega siempre 1)._
 
 Los mobs normales de la Dungeon 1 no sueltan llaves de cajas.
 
@@ -67,13 +67,21 @@ El señor del castillo renegado.
 
 | Vida | Daño |
 |---|---|
-| 9.874 | 38,5 |
+| 11.848 | 46,2 |
 
 **Habilidades:** golpe al suelo, embestida, empuje, lluvia de flechas, proyectiles teledirigidos, curación e **invocación de guardias** (Guardias de Hueso y Espectros Tiradores).
 
-**Drops para quien da el golpe final:** 500–700 de experiencia (80 %), manzana dorada (10 %), esmeraldas ×0–16 (1 %), chatarra de netherita (1 %).
+**💰 Botín**
 
-**Para los jugadores cercanos:** 🗝️ **Llave Boss** (85 %), 5 Almas Lvl 1 (80 %), 1 lingote de netherita (80 %), manzana dorada encantada (20 %) y 🗝️ Llave Escapatoria (100 %).
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 500–699 | 86,4 % | Cae al morir |
+| Esmeralda | 1–15 | 1 % | Cae al morir |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 14 bloques o menos |
+| Llave de jefe (caja) | 1 | 85 % | Cada jugador a 20 bloques o menos |
+| Alma Lvl 1 | 5 | 84 % | Cada jugador a 14 bloques o menos |
+| Lingote de netherita | 1 | 84 % | Cada jugador a 14 bloques o menos |
+| Manzana dorada encantada | 1 | 20 % | Cada jugador a 14 bloques o menos |
 
 ***
 
@@ -83,13 +91,26 @@ El comandante de la caverna dorada.
 
 | Vida | Daño |
 |---|---|
-| 18.920 | 41,8 |
+| 22.704 | 50,2 |
 
 **Habilidades:** Hachazo Brutal, Embestida Feroz y Embestida Rabiosa, Salto Devastador, Terremoto Dorado, Grito Intimidante, Lanzamiento de Oro, Furia Acaparadora e invocación de aliados (Guerreros Goblin del Tesoro, Arqueros Goblin Vigía y Diablillos de Fuego).
 
-**Drops para quien da el golpe final:** 600–850 de experiencia, lingotes de oro ×12–24, pepitas de oro ×16–32 (80 %), bloques de oro ×1–3 (20 %), zanahorias doradas ×3–5 (50 %), sandías relucientes ×2–4 (40 %), chatarra de netherita (1 %).
+**💰 Botín**
 
-**Para los jugadores cercanos:** 🗝️ **Llave Boss** (85 %), bloques de oro ×3–6 (80 %), manzana dorada (40 %), manzana dorada encantada (20 %), chatarra de netherita (15 %) y 🗝️ Llave Escapatoria (100 %).
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 600–849 | 100 % | Cae al morir |
+| Lingote de oro | 12–25 | 100 % | Cae al morir |
+| Pepita de oro | 16–31 | 84 % | Cae al morir |
+| Zanahoria dorada | 3–4 | 52,5 % | Cae al morir |
+| Rodaja de sandía reluciente | 2–3 | 42 % | Cae al morir |
+| Bloque de oro | 1–2 | 21 % | Cae al morir |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 14 bloques o menos |
+| Llave de jefe (caja) | 1 | 85 % | Cada jugador a 20 bloques o menos |
+| Bloque de oro | 3–6 | 84 % | Cada jugador a 15 bloques o menos |
+| Manzana dorada | 1 | 42 % | Cada jugador a 15 bloques o menos |
+| Manzana dorada encantada | 1 | 20 % | Cada jugador a 14 bloques o menos |
+| Chatarra de netherita | 1 | 15,8 % | Cada jugador a 15 bloques o menos |
 
 ***
 

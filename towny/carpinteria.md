@@ -7,7 +7,7 @@ Con la **Carpintería** puedes **fabricar muebles tú mismo** con dinero y mater
 <img src="../.gitbook/assets/carp-telar.png" alt="Telar, el banco de carpintería" width="64"> <img src="../.gitbook/assets/carp-tablones.png" alt="Tablones" width="64">
 
 {% hint style="info" %}
-**Los muebles ya no salen del juego de cartas ni de las llaves.** La llave de muebles se retiró de la tienda, la web y Discord, y la caja de muebles queda oculta. Las cartas y el saldo que ya tenías se conservan. Los muebles se consiguen con la carpintería (y en compras entre jugadores).
+**Los muebles ya no salen del juego de cartas ni de las llaves.** La llave de muebles se retiró de la tienda, la web y Discord, y la caja de muebles queda oculta. Los sobres ahora solo traen peluches. Los muebles se consiguen con la carpintería (y en compras entre jugadores).
 {% endhint %}
 
 ***

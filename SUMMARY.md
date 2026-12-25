@@ -57,6 +57,7 @@
 * [Eventos](towny/eventos/README.md)
   * [KOTH — MapuKoth](towny/eventos/koth.md)
   * [Piñata](towny/eventos/pinata.md)
+  * [Altares de ritual](towny/eventos/altares.md)
   * [El Grinch](towny/eventos/grinch.md)
   * [Navidad y Adviento](towny/eventos/navidad.md)
   * [Amigo Secreto](towny/eventos/amigo-secreto.md)

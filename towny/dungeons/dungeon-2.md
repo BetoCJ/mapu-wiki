@@ -1,6 +1,6 @@
 # 🟠 Dungeon 2 — Mareas Abisales
 
-_Actualizado el 23/11/2026 con los datos reales del servidor._
+_Actualizado el 25/12/2026 con la configuración del servidor._
 
 {% hint style="info" %}
 🗓️ **Disponible desde el 7 de noviembre** (renovado). → [Hoja de ruta](../hoja-de-ruta.md)
@@ -32,11 +32,32 @@ La segunda dungeon de Mapucraft. Temática **acuática y abisal**, con mobs much
 | 👻 **Espectro Sombrío** | 84 | 27,5 | Ataque Espectral, Remolino Oscuro |
 | 🌊 **Ghoul Ahogado** | 88 | 22 | Lanza su tridente, Torbellino |
 
-### 💰 Drops de mobs (a quien da el golpe final)
-- ✨ Experiencia, 💀 **Alma Concentrada (D2)** (45 %), manzana dorada (10 %), chatarra de netherita (1 %)
-- Según el mob: hilo, membrana de phantom, o carne podrida y concha de nautilus (7 %)
-- 📖 Libros: Unique 3 % · Simple 2 % · Elite 1 % · Ultimate 0,5 % · Legendary 0,2 % · Fabled 0,1 %
-- 🗝️ Llaves: Kutral, Wenumapu, Mapu y Lafken 0,25 % c/u · Wallmapu 0,2 % · Netherite 0,13 %
+### 💰 Drops de mobs
+
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 20–69 | 100 % | Cae al morir |
+| Alma Concentrada (D2) | 1 | 45 % | Cae al morir |
+| Libro de encantamiento Único | 1 | 3 % | Golpe final |
+| Libro de encantamiento Simple | 1 | 2 % | Golpe final |
+| Libro de encantamiento Élite | 1 | 1 % | Golpe final |
+| Libro de encantamiento Ultimate | 1 | 0,5 % | Golpe final |
+| Llave Kutral (caja) | 1 | 0,25 % | Golpe final |
+| Llave Wenumapu (caja) | 1 | 0,25 % | Golpe final |
+| Llave Mapu (caja) | 1 | 0,25 % | Golpe final |
+| Llave Lafken (caja) | 1 | 0,25 % | Golpe final |
+| Libro de encantamiento Legendario | 1 | 0,2 % | Golpe final |
+| Llave Wallmapu (caja) | 1 | 0,2 % | Golpe final |
+| Llave Netherite (caja) | 1 | 0,13 % | Golpe final |
+| Libro de encantamiento Fabled | 1 | 0,1 % | Golpe final |
+
+Además, según el mob:
+
+* **Araña Tóxica:** hilo 1–2 (45 %)
+* **Espectro Sombrío:** membrana de phantom 1 (35 %)
+* **Ghoul Ahogado:** carne podrida 1–2 (50 %)
+
+_Probabilidad aproximada de conseguir al menos 1 por muerte, calculada desde la configuración del servidor del 24/12. No está medida en juego. «Cae al morir» es el botín que suelta el propio mob; con los libros y llaves de «Golpe final», solo cuenta quien remata. La cantidad es la que entrega el juego: el plugin recorta los decimales, así que no llega al número mayor escrito en la configuración (un «1-2» entrega siempre 1)._
 
 ***
 
@@ -48,11 +69,16 @@ La Dungeon 2 tiene **dos mini-bosses** en áreas separadas antes del jefe final.
 
 | Vida | Daño |
 |---|---|
-| 10.120 | 44 |
+| 12.144 | 52,8 |
 
 **Habilidades:** Golpe de Bambú e invoca **Brotes del Bambú**.
 
-**Drops:** 120–200 de experiencia. A los jugadores cercanos: 5 Almas Concentradas (D2) (90 %), 🗝️ **Llave Boss** (85 %), bloques de oro ×3–6 (80 %), manzana dorada (40 %), manzana dorada encantada (20 %), chatarra de netherita (15 %) y 🗝️ Llave Escapatoria (100 %).
+**💰 Botín**
+
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 120–199 | 100 % | Cae al morir |
+| Alma Concentrada (D2) | 5 | 94,5 % | Cada jugador a 15 bloques o menos |
 
 ***
 
@@ -60,11 +86,18 @@ La Dungeon 2 tiene **dos mini-bosses** en áreas separadas antes del jefe final.
 
 | Vida | Daño |
 |---|---|
-| 10.120 | 44 |
+| 12.144 | 52,8 |
 
 **Habilidades:** Rompe Escudo, Terremoto Dorado, Rugido Devastador e invoca **Saqueadores Endurecidos**.
 
-**Drops:** 150–250 de experiencia. A los jugadores cercanos, piezas de crafteo: **Fragmento Coralino Dañado**, **Fragmento Coralino Resonante** y **Núcleo Coralino Puro** (cada uno con su probabilidad). Con estas piezas se mejoran las armas y armaduras **Corrompidas** en la Zona de Crafteo → [Crafteos](../crafteos.md).
+**💰 Botín**
+
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 150–249 | 100 % | Cae al morir |
+| Fragmento Coralino Dañado | 1 | 42 % | Cada jugador a 15 bloques o menos |
+| Fragmento Coralino Resonante | 1 | 36,8 % | Cada jugador a 15 bloques o menos |
+| Núcleo Coralino Puro | 1 | 31,5 % | Cada jugador a 15 bloques o menos |
 
 ***
 
@@ -72,7 +105,7 @@ La Dungeon 2 tiene **dos mini-bosses** en áreas separadas antes del jefe final.
 
 | Vida | Daño |
 |---|---|
-| 17.380 | 49,5 |
+| 20.856 | 59,4 |
 
 **Habilidades:**
 - **Rompe Escudo** — destruye la defensa del jugador objetivo
@@ -82,7 +115,23 @@ La Dungeon 2 tiene **dos mini-bosses** en áreas separadas antes del jefe final.
 - **Tormenta del Rey** y **Maldición Abisal**
 - Invoca **refuerzos abisales** (Lanceros Ahogados y Banshees de las Mareas)
 
-**Drops:** 200–300 de experiencia. A los jugadores cercanos: 🗝️ **Llave Boss D2** (85 %), 1 lingote de netherita (80 %), **Tridente Real Oxidado** (70 %), 4 almas (80 %), manzana dorada encantada (20 %), 🗝️ Llave Escapatoria (100 %) y llaves Kutral, Wenumapu, Mapu y Lafken 0,5 % c/u · Wallmapu 0,4 % · Netherite 0,25 %.
+**💰 Botín**
+
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 200–299 | 100 % | Cae al morir |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 20 bloques o menos |
+| Llave de jefe D2 (caja) | 1 | 85 % | Cada jugador a 20 bloques o menos |
+| Lingote de netherita | 1 | 84 % | Cada jugador a 20 bloques o menos |
+| Alma Concentrada (D2) | 4 | 84 % | Cada jugador a 20 bloques o menos |
+| Tridente Real Oxidado | 1 | 70 % | Cada jugador a 20 bloques o menos |
+| Manzana dorada encantada | 1 | 20 % | Cada jugador a 20 bloques o menos |
+| Llave Kutral (caja) | 1 | 0,5 % | Cada jugador a 15 bloques o menos |
+| Llave Wenumapu (caja) | 1 | 0,5 % | Cada jugador a 15 bloques o menos |
+| Llave Mapu (caja) | 1 | 0,5 % | Cada jugador a 15 bloques o menos |
+| Llave Lafken (caja) | 1 | 0,5 % | Cada jugador a 15 bloques o menos |
+| Llave Wallmapu (caja) | 1 | 0,4 % | Cada jugador a 15 bloques o menos |
+| Llave Netherite (caja) | 1 | 0,25 % | Cada jugador a 15 bloques o menos |
 
 ***
 

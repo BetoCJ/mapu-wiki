@@ -20,7 +20,7 @@ _Actualizado el 29/11/2026._
 | 🏡 **Claims bonus** | `/mapucraft claims` | Suma claims extra a tu town |
 | 🌟 **Nombre especial** | Vale de rango Especial | Elige tu nombre en mapudungun |
 | 🎁 **Kits a elección** | `/mapucraft kits` | Si tienes una elección de kit pendiente, eliges uno de los kits (Trentren, Lautaro, Kaikaivilu, Tuetue o Alicanto). Necesitas al menos 6 espacios libres en el inventario |
-| 🧭 **Brújula de Mapucraft** | `/brujula` | La brújula del último espacio de tu barra abre el menú de atajos con clic derecho. No se puede soltar ni mover; si la pierdes, `/brujula` te la devuelve |
+| 🧭 **Brújula de Mapucraft** | `/brujula` | La brújula del último espacio de tu barra abre el menú de atajos con clic derecho. No se puede mover. Puedes guardarla con `/menu guardar` y recuperarla con `/menu sacar` (si intentas tirarla, aparece un botón en el chat para guardarla); si la pierdes, `/brujula` te la devuelve |
 
 Las opciones de personalización se pagan con **dinero del servidor**. Estos son los precios actuales (pueden cambiar):
 

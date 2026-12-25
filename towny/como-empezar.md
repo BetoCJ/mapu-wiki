@@ -9,7 +9,7 @@ _Actualizado el 23/11/2026._
 ## 1️⃣ Tus primeros minutos
 
 * Tienes **24 horas de protección contra monstruos** desde que entras por primera vez. Aprovéchalas para juntar recursos. → [Zonas](zonas.md)
-* En el último espacio de tu barra tienes la **Brújula de Mapucraft**: clic derecho abre el menú de atajos. Si la pierdes, `/brujula` te la devuelve.
+* En el último espacio de tu barra tienes la **Brújula de Mapucraft**: clic derecho abre el menú de atajos. Si la pierdes, `/brujula` te la devuelve; si prefieres no llevarla, guárdala con `/menu guardar` (vuelve con `/menu sacar`).
 * `/menu` abre el menú principal y `/tutoriales` tiene guías dentro del juego.
 * Lee las [reglas](../el-servidor/reglas.md) (`/reglas`).
 

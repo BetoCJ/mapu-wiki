@@ -1,9 +1,13 @@
 # 🗝️ Cajas y Llaves
 
-_Actualizado el 19/12/2026 (tablas de premios generadas desde la configuración del servidor del 17/11)._
+_Actualizado el 25/12/2026 (tablas de premios generadas desde la configuración del servidor del 17/11)._
 
 {% hint style="warning" %}
 🪑 **Desde el 17 de diciembre ya no existe la Llave de Muebles ni la Caja de Muebles** (se retiraron de la tienda, la web, Discord, las cajas y los premios de KOTH). Los muebles ahora se fabrican en la [Carpintería](carpinteria.md). En las cajas que la tenían de premio, el resto de premios conserva su peso.
+{% endhint %}
+
+{% hint style="warning" %}
+🧸 **Desde el 24 de diciembre ya no existen la Llave Peluches ni la Caja Peluches.** Los peluches salen ahora en los [sobres de `/sobres`](#sobres-de-peluches): donde antes se regalaban llaves de peluches, hoy recibes **Sobres de Peluches**.
 {% endhint %}
 
 El servidor tiene un sistema de **cajas de recompensas** que se abren con llaves especiales. Las cajas están físicamente en `/warp cajas`. Cada caja tiene su propia tabla de premios, desde materiales comunes hasta ítems exclusivos del servidor.
@@ -243,6 +247,25 @@ Drops: Llaves Mapu, Lafken, Wenumapu, Netherite — Manzana Dorada — Diamante 
 
 ***
 
+## 🧸 Sobres de Peluches <a href="#sobres-de-peluches" id="sobres-de-peluches"></a>
+
+Con **`/sobres`** abres sobres de **3 cartas de peluche** que se guardan en tu álbum (`/album`) y te entregan el peluche.
+
+* **Precio:** **$30.000** con dinero del juego (necesitas al menos 60 minutos jugados). También llegan como premio de piñatas, KOTH, recompensas de sesión, el evento de escondidas, el rango Especial y la Caja Decoración.
+* **Repetidas:** dan **fragmentos**, que en el taller (`/sobres taller`) se cambian por cartas que te faltan.
+* **Garantías:** una Épica o mejor como máximo cada **10** sobres, una Legendaria o mejor cada **30**, y una Mítica segura en el sobre **100** si no te ha salido antes (desde el 61 va subiendo la probabilidad).
+* **Si no te cabe el premio**, queda en el buzón: `/sobres buzon`.
+* `/sobres probabilidades` muestra las probabilidades y `/sobres saldo`, los sobres que tienes sin abrir.
+
+| Carta del sobre | Común | Rara | Épica | Legendaria | Mítica |
+|---|---:|---:|---:|---:|---:|
+| 1ª y 2ª | 70 % | 23,5 % | 5,2 % | 1,1 % | 0,2 % |
+| 3ª | — | 84 % | 13,5 % | 2,2 % | 0,3 % |
+
+Los peluches de temporada (Navidad y Halloween) no salen en los sobres.
+
+***
+
 {% hint style="info" %}
 Todas las cajas se abren en `/warp cajas`. Las llaves de los bosses se obtienen al derrotar a los jefes correspondientes. Las llaves de las cajas de progresión se pueden encontrar en otras cajas o como drop de mobs de las dungeons. La **Llave Parkour** se gana en los [parkours cortos](parkours.md) y la **Llave Navidad** en el Pase de Batalla, los parkours, la tienda, la [Piñata Navideña](eventos/pinata.md) y al derrotar al [Grinch](eventos/grinch.md) (ver [Navidad](eventos/navidad.md)).
 {% endhint %}
@@ -391,7 +414,7 @@ Llave: **🏗 Llave Decoración** · Premios: **47**
 | Glass x64 | Común | 2.28% |
 | Horn Coral Block x32 | Común | 2.28% |
 | Host Armor Trim Smithing Template | Común | 2.28% |
-| Llave Peluches | Común | 2.28% |
+| Sobre de Peluches | Común | 2.28% |
 | Mycelium x32 | Común | 2.28% |
 | Ochre Froglight x32 | Común | 2.28% |
 | Pearlescent Froglight x32 | Común | 2.28% |
@@ -988,78 +1011,6 @@ Llave: **✦ Llave Parkour** · Premios: **7**
 | 15,000 Pewmas | Poco Común | 21.78% |
 | 5,000 Pewmas | Común | 39.6% |
 
-### Caja Peluches
-
-Llave: **Llave Peluches** · Premios: **606**
-
-| Rareza | Premios | Probabilidad total |
-|---|---|---|
-| Común | 606 | 100% |
-
-| Premio | Rareza | Probabilidad |
-|---|---|---|
-| Aizen | Común | 0.17% |
-| Allmight | Común | 0.17% |
-| Allmight Christmas | Común | 0.17% |
-| Allmight Christmas2 | Común | 0.17% |
-| Asta Christmas | Común | 0.17% |
-| Berserk Armadura | Común | 0.17% |
-| Berserk Peluche | Común | 0.17% |
-| Black Goku Christmas | Común | 0.17% |
-| Deku | Común | 0.17% |
-| Gojo Headband | Común | 0.17% |
-| Gojo Headband Christmas | Común | 0.17% |
-| Goku Christmas | Común | 0.17% |
-| Goku Ultra Instinct | Común | 0.17% |
-| Ichigo | Común | 0.17% |
-| Jotaro Christmas | Común | 0.17% |
-| Jotaro Morioh Christmas | Común | 0.17% |
-| League Teemo Estatua | Común | 0.17% |
-| League Vi Estatua | Común | 0.17% |
-| League Warwick Estatua | Común | 0.17% |
-| Luffy Hat Christmas | Común | 0.17% |
-| Naruto Kurama | Común | 0.17% |
-| Naruto Kurama Christmas | Común | 0.17% |
-| Nav Galleta Jengibre | Común | 0.17% |
-| Op Kid Zangoose Estatua | Común | 0.17% |
-| Op Lucci Estatua | Común | 0.17% |
-| Op Shanks Estatua | Común | 0.17% |
-| Op Sunny Estatua | Común | 0.17% |
-| Peluche Aadamm | Común | 0.17% |
-| Peluche Abra | Común | 0.17% |
-| Peluche Aerodactyl | Común | 0.17% |
-| Peluche Aipom | Común | 0.17% |
-| Peluche Alivepond | Común | 0.17% |
-| Peluche Allay | Común | 0.17% |
-| Peluche Allosaurus | Común | 0.17% |
-| Peluche Alloy Boy | Común | 0.17% |
-| Peluche Ampharos | Común | 0.17% |
-| Peluche Ankylosaurus | Común | 0.17% |
-| Peluche Applin | Común | 0.17% |
-| Peluche Arbok | Común | 0.17% |
-| Peluche Arctibax | Común | 0.17% |
-| Peluche Ariados | Común | 0.17% |
-| Peluche Armadillo | Común | 0.17% |
-| Peluche Aron | Común | 0.17% |
-| Peluche Awesome Guy | Común | 0.17% |
-| Peluche Axolotl | Común | 0.17% |
-| Peluche Axolotl Blue | Común | 0.17% |
-| Peluche Axolotl Brown | Común | 0.17% |
-| Peluche Axolotl Cyan | Común | 0.17% |
-| Peluche Axolotl Gold | Común | 0.17% |
-| Peluche Azumarill | Común | 0.17% |
-| Peluche Baltoy | Común | 0.17% |
-| Peluche Bat | Común | 0.17% |
-| Peluche Bayleef | Común | 0.17% |
-| Peluche Bee | Común | 0.17% |
-| Peluche Beldum | Común | 0.17% |
-| Peluche Bellibolt | Común | 0.17% |
-| Peluche Bellsprout | Común | 0.17% |
-| Peluche Bibarel | Común | 0.17% |
-| Peluche Bidoof | Común | 0.17% |
-| Peluche Big Dialga | Común | 0.17% |
-| _… y 546 premios más (los más comunes)_ | | |
-
 ### 🎉 Caja Pinata 🎉
 
 Llave: **🎉 Llave Piñata** · Premios: **24**
@@ -1114,6 +1065,8 @@ Llave: **Llave Transporte** · Premios: **1**
 ### ✦ Caja de Vehículos ✦
 
 Llave: **✦ Llave Vehículos ✦** · Premios: **16**
+
+La Llave de Vehículos **ya no se vende** en la tienda ni en Discord y **ya no sale en la piñata**; el [Pase de Batalla](battlepass.md) todavía la tiene entre sus premios.
 
 | Rareza | Premios | Probabilidad total |
 |---|---|---|

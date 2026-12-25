@@ -1,6 +1,6 @@
 # ☢️ Dungeon 5 — Zona Radiactiva
 
-_Actualizado el 23/11/2026 con los datos reales del servidor._
+_Actualizado el 25/12/2026 con la configuración del servidor._
 
 {% hint style="success" %}
 ✅ **Ya está abierta:** puedes entrar a la Dungeon 5 desde el menú de `/warp dungeons`. Es la última dungeon de la [hoja de ruta](../hoja-de-ruta.md) y la más difícil: ve preparado.
@@ -31,14 +31,34 @@ La dungeon más peligrosa de Mapucraft: una zona contaminada llena de mutantes, 
 | 🗿 **Gólem Contaminado** | 495 | 117 | Pulso Radiactivo |
 | 👻 **Espectro Radiactivo** | 393 | 107,5 | Estallido, Rayo Tóxico |
 
-### 💰 Drops (a quien da el golpe final)
+### 💰 Drops de mobs
 
-* 55–90 de experiencia
-* **Residuo Tóxico** ×0–2 (45 %) · **Isótopo Inestable** ×0–1 (14 %) · **☢ Núcleo de Uranio ☢** (2,5 %)
-* **Alma Irradiada (D5)** ×0–2 (30 %) · **Esencia Radiante (D5)** (20 %)
-* Diamante (8 %), manzanas doradas ×0–2 (18 %), chatarra de netherita (4 %)
-* 📖 Libros de encantamiento: Ultimate 1,5 % · Legendary 0,75 % · Fabled 0,5 %
-* 🗝️ Llaves: Kutral, Wenumapu, Mapu y Lafken 0,7 % c/u · Wallmapu 0,6 % · Netherite 0,4 %
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 55–89 | 50,8 % | Cae al morir |
+| Residuo Tóxico | 1 | 7,1 % | Cae al morir |
+| Esencia Radiante (D5) | 1 | 12,6 % | Cae al morir |
+| Alma Irradiada (D5) | 1 | 4,8 % | Cae al morir |
+| Isótopo Inestable | 1 | 8,9 % | Cae al morir |
+| Manzana dorada | 1 | 2,9 % | Cae al morir |
+| Núcleo de Uranio | 1 | 1,6 % | Cae al morir |
+| Libro de encantamiento Ultimate | 1 | 1,5 % | Golpe final |
+| Libro de encantamiento Legendario | 1 | 0,75 % | Golpe final |
+| Llave Kutral (caja) | 1 | 0,7 % | Golpe final |
+| Llave Wenumapu (caja) | 1 | 0,7 % | Golpe final |
+| Llave Mapu (caja) | 1 | 0,7 % | Golpe final |
+| Llave Lafken (caja) | 1 | 0,7 % | Golpe final |
+| Llave Wallmapu (caja) | 1 | 0,6 % | Golpe final |
+| Libro de encantamiento Fabled | 1 | 0,5 % | Golpe final |
+| Llave Netherite (caja) | 1 | 0,4 % | Golpe final |
+
+Además, según el mob:
+
+* **Espectro Radiactivo:** membrana de phantom 1 (17,5 %)
+* **Gólem Contaminado:** lingote de hierro 1–2 (40 %) · bloque de musgo 1 (12,5 %)
+* **Mantícora Venenosa:** bola de slime 1–2 (45 %)
+
+_Probabilidad aproximada de conseguir al menos 1 por muerte, calculada desde la configuración del servidor del 24/12. No está medida en juego. «Cae al morir» es el botín que suelta el propio mob; con los libros y llaves de «Golpe final», solo cuenta quien remata. La cantidad es la que entrega el juego: el plugin recorta los decimales, así que no llega al número mayor escrito en la configuración (un «1-2» entrega siempre 1)._
 
 ***
 
@@ -46,13 +66,35 @@ La dungeon más peligrosa de Mapucraft: una zona contaminada llena de mutantes, 
 
 | Vida | Daño |
 |---|---|
-| 34.788 | 133,9 |
+| 41.746 | 160,7 |
 
 **Habilidades:** Puñetazo Tóxico, Vómito Ácido, Barril Tóxico, Regeneración Mutante, Furia Mutante e **Invocar Larvas** (Larvas Irradiadas de 580 de vida).
 
-**Drops para quien da el golpe final:** 550–800 de experiencia, bloques de slime ×2–5 (80 %), esmeraldas ×4–10 (70 %), bloques de oro ×2–4 (70 %), chatarra de netherita (35 %), **☢ Ojo Mutado del Troll ☢** (25 %), Alma Irradiada ×2–4 (90 %), Núcleo de Uranio (40 %), Isótopo Inestable (65 %) y Residuo Tóxico ×1–2 (80 %).
+**💰 Botín**
 
-**Para todos los jugadores cercanos (20 bloques):** Llave Escapatoria (100 %), 5 Almas de la D5 (90 %), 1 lingote de netherita (75 %), Ojo Mutado (35 %), Libro Ultimate (30 %), Libro Legendary (15 %) y llaves Kutral, Wenumapu, Mapu y Lafken 0,7 % c/u · Wallmapu 0,6 % · Netherite 0,4 %.
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 550–799 | 37 % | Cae al morir |
+| Bloque de slime | 2–4 | 31,8 % | Cae al morir |
+| Residuo Tóxico | 1 | 31,8 % | Cae al morir |
+| Esmeralda | 4–9 | 28,2 % | Cae al morir |
+| Bloque de oro | 2–3 | 28,2 % | Cae al morir |
+| Isótopo Inestable | 1 | 26,4 % | Cae al morir |
+| Núcleo de Uranio | 1 | 16,8 % | Cae al morir |
+| Ojo Mutado del Troll | 1 | 10,8 % | Cae al morir |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 20 bloques o menos |
+| Esencia Radiante (D5) | 5 | 94,5 % | Cada jugador a 20 bloques o menos |
+| Alma Irradiada (D5) | 3 | 94,5 % | Cada jugador a 20 bloques o menos |
+| Lingote de netherita | 1 | 78,8 % | Cada jugador a 20 bloques o menos |
+| Ojo Mutado del Troll | 1 | 36,8 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Ultimate | 1 | 30 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Legendario | 1 | 15 % | Cada jugador a 20 bloques o menos |
+| Llave Kutral (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Wenumapu (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Mapu (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Lafken (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Wallmapu (caja) | 1 | 0,6 % | Cada jugador a 20 bloques o menos |
+| Llave Netherite (caja) | 1 | 0,4 % | Cada jugador a 20 bloques o menos |
 
 ***
 
@@ -60,13 +102,37 @@ La dungeon más peligrosa de Mapucraft: una zona contaminada llena de mutantes, 
 
 | Vida | Daño |
 |---|---|
-| 47.438 | 151,3 |
+| 56.926 | 181,6 |
 
 **Habilidades:** Aplastamiento, Chorro Ácido, Charcos Tóxicos, Nube Venenosa, Ebullición y **Burbujas de Lodo** (Burbujas de Lodo de 563 de vida).
 
-**Drops para quien da el golpe final:** 800–1.100 de experiencia, bloques de slime ×3–6 (85 %), diamantes ×2–6 (80 %), bloques de oro ×3–5 (80 %), chatarra de netherita ×1–2 (45 %), lingote de netherita (12 %), **☢ Elixir de Desechos Concentrado ☢** (25 %), Alma Irradiada ×3–5 (90 %), Núcleo de Uranio (50 %), Isótopo Inestable ×1–2 (70 %) y Residuo Tóxico ×1–3 (85 %).
+**💰 Botín**
 
-**Para todos los jugadores cercanos (20 bloques):** Llave Escapatoria (100 %), 6 Almas de la D5 (90 %), 1 lingote de netherita (85 %), Elixir de Desechos (35 %), Libro Ultimate (35 %), Libro Legendary (18 %), Libro Fabled (6 %) y llaves Kutral, Wenumapu, Mapu y Lafken 0,7 % c/u · Wallmapu 0,6 % · Netherite 0,4 %.
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 800–1.099 | 43,6 % | Cae al morir |
+| Bloque de slime | 3–5 | 39,8 % | Cae al morir |
+| Residuo Tóxico | 1–2 | 39,8 % | Cae al morir |
+| Diamante | 2–5 | 37,8 % | Cae al morir |
+| Bloque de oro | 3–4 | 37,8 % | Cae al morir |
+| Isótopo Inestable | 1 | 33,8 % | Cae al morir |
+| Núcleo de Uranio | 1 | 25,2 % | Cae al morir |
+| Chatarra de netherita | 1 | 22,9 % | Cae al morir |
+| Elixir de Desechos Concentrado | 1 | 13,3 % | Cae al morir |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 20 bloques o menos |
+| Esencia Radiante (D5) | 6 | 94,5 % | Cada jugador a 20 bloques o menos |
+| Alma Irradiada (D5) | 4 | 94,5 % | Cada jugador a 20 bloques o menos |
+| Lingote de netherita | 1 | 89,2 % | Cada jugador a 20 bloques o menos |
+| Elixir de Desechos Concentrado | 1 | 36,8 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Ultimate | 1 | 35 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Legendario | 1 | 18 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Fabled | 1 | 6 % | Cada jugador a 20 bloques o menos |
+| Llave Kutral (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Wenumapu (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Mapu (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Lafken (caja) | 1 | 0,7 % | Cada jugador a 20 bloques o menos |
+| Llave Wallmapu (caja) | 1 | 0,6 % | Cada jugador a 20 bloques o menos |
+| Llave Netherite (caja) | 1 | 0,4 % | Cada jugador a 20 bloques o menos |
 
 ***
 
@@ -74,22 +140,46 @@ La dungeon más peligrosa de Mapucraft: una zona contaminada llena de mutantes, 
 
 | Vida | Daño |
 |---|---|
-| 69.575 | 149,3 |
+| 83.490 | 179,2 |
 
 **Habilidades:** Aplastamiento, Embestida, Golpe de Descomposición, Lluvia de Residuos, Rugido Radiactivo, Fusión del Núcleo, Meltdown e **Invocar Mutantes** (Engendros Contaminados de 649 de vida).
 
-**Drops para quien da el golpe final:** 1.600–2.300 de experiencia, bloques de diamante ×1–3 (70 %), bloques de esmeralda ×1–3 (60 %), bloques de oro ×4–8 (85 %), chatarra de netherita ×2–3 (65 %), lingotes de netherita ×1–2 (30 %), estrella del Nether (15 %), **☢ Núcleo del Reactor Primigenio ☢** (20 %), Alma Irradiada ×4–8 (95 %), Núcleo de Uranio ×1–2 (65 %), Isótopo Inestable ×1–2 (80 %) y Residuo Tóxico ×2–4 (90 %).
+**💰 Botín**
 
-**Para todos los jugadores cercanos (30 bloques):**
-* 🗝️ **Llave Boss D5** (100 %) · **2 Llaves Boss** (95 %) · Llave Escapatoria (100 %)
-* 8 Almas de la D5 (95 %) · 3 lingotes de netherita (90 %) · 3 manzanas doradas encantadas (50 %) · Núcleo del Reactor (30 %)
-* 📖 Libro Ultimate (45 %) · Libro Legendary (25 %) · Libro Fabled (15 %)
-* 🗝️ Llaves Kutral, Wenumapu, Mapu, Lafken y Wallmapu 0,75 % c/u · Netherite 0,5 %
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 1.600–2.299 | 52,9 % | Cae al morir |
+| Residuo Tóxico | 2–3 | 50,8 % | Cae al morir |
+| Bloque de oro | 4–7 | 48,7 % | Cae al morir |
+| Isótopo Inestable | 1 | 46,5 % | Cae al morir |
+| Bloque de diamante | 1–2 | 41,9 % | Cae al morir |
+| Chatarra de netherita | 2 | 39,5 % | Cae al morir |
+| Núcleo de Uranio | 1 | 39,5 % | Cae al morir |
+| Bloque de esmeralda | 1–2 | 37 % | Cae al morir |
+| Lingote de netherita | 1 | 20,3 % | Cae al morir |
+| Núcleo del Reactor Primigenio | 1 | 13,9 % | Cae al morir |
+| Llave de jefe D5 (caja) | 1 | 100 % | Cada jugador a 30 bloques o menos |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 30 bloques o menos |
+| Esencia Radiante (D5) | 8 | 99,8 % | Cada jugador a 30 bloques o menos |
+| Alma Irradiada (D5) | 6 | 99,8 % | Cada jugador a 30 bloques o menos |
+| Llave de jefe (caja) | 2 | 95 % | Cada jugador a 30 bloques o menos |
+| Lingote de netherita | 3 | 94,5 % | Cada jugador a 30 bloques o menos |
+| Manzana dorada encantada | 3 | 50 % | Cada jugador a 30 bloques o menos |
+| Libro de encantamiento Ultimate | 1 | 45 % | Cada jugador a 30 bloques o menos |
+| Núcleo del Reactor Primigenio | 1 | 31,5 % | Cada jugador a 30 bloques o menos |
+| Libro de encantamiento Legendario | 1 | 25 % | Cada jugador a 30 bloques o menos |
+| Libro de encantamiento Fabled | 1 | 15 % | Cada jugador a 30 bloques o menos |
+| Llave Kutral (caja) | 1 | 0,75 % | Cada jugador a 30 bloques o menos |
+| Llave Wenumapu (caja) | 1 | 0,75 % | Cada jugador a 30 bloques o menos |
+| Llave Mapu (caja) | 1 | 0,75 % | Cada jugador a 30 bloques o menos |
+| Llave Lafken (caja) | 1 | 0,75 % | Cada jugador a 30 bloques o menos |
+| Llave Wallmapu (caja) | 1 | 0,75 % | Cada jugador a 30 bloques o menos |
+| Llave Netherite (caja) | 1 | 0,5 % | Cada jugador a 30 bloques o menos |
 
 La **Caja Boss D5** se abre en `/warp cajas` → [Cajas y Llaves](../cajas.md).
 
 ***
 
 {% hint style="danger" %}
-Los mobs de la Zona Radiactiva pegan más de 100 de daño base y los jefes superan los 130. Es contenido para grupos con el mejor equipo.
+Los mobs de la Zona Radiactiva pegan más de 100 de daño base y los jefes superan los 160. Es contenido para grupos con el mejor equipo.
 {% endhint %}

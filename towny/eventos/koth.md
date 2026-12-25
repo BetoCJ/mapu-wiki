@@ -1,6 +1,6 @@
 # ⚔️ KOTH — MapuKoth
 
-_Actualizado el 19/12/2026._
+_Actualizado el 24/12/2026._
 
 El **MapuKoth** (King of the Hill) es un evento PvP donde los jugadores compiten por acumular la mayor cantidad de puntos controlando una zona. ¡El que más tiempo aguante en el punto, gana!
 
@@ -67,10 +67,16 @@ Las llaves se usan en las cajas de recompensas del servidor para obtener ítems 
 En el KOTH Kits **todos pelean con el mismo equipo** (hierro, diamante… sin encantamientos ni ventajas), así que solo cuenta tu puntería. Puedes entrar sin importar tus horas de juego.
 
 * Al cruzar la zona, tu **inventario real se guarda a salvo** y recibes el kit. Te lo devolvemos siempre: al salir, al terminar la ronda, si te desconectas o si el servidor se reinicia.
-* Si mueres, reapareces dentro de la arena con un kit nuevo: no pierdes nada tuyo.
+* Si mueres, reapareces dentro de la arena con un kit nuevo: no pierdes ningún objeto tuyo.
 * Dentro no funcionan tus amuletos, habilidades de ValhallaMMO, mascotas, vuelo, perlas ni vehículos.
 * Para salir, sal de la zona o escribe `/kothkits salir`.
 * **Premios:** reciben premio los que participan de verdad (mínimo 60 segundos y sin quedarte quieto) cuando hay **al menos 2 participantes**; con un solo jugador no se paga.
+
+### 👑 Coronas en el KOTH Kits
+
+* Mientras estás en modo kit, tu [corona](../throne.md) queda **en pausa**: sin pasiva, ventajas ni habilidades. **Vuelve sola al salir.**
+* Desde dentro no puedes atacar a alguien de fuera que lleve la corona encendida, y esa persona tampoco puede atacarte. Quien esté fuera puede pausarla con `/corona poderes` o entrar a la arena.
+* La **energía PvP** sigue contando: matar en el KOTH Kits suma y morir a manos de alguien resta.
 
 ***
 

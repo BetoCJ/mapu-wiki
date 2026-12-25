@@ -215,8 +215,15 @@ Estos comandos son de los sistemas propios de Mapucraft que llegaron en noviembr
 | `/carpinteria` · `/carpinteria cola` | fabricar muebles y retirar los terminados | [Carpintería](../towny/carpinteria.md) |
 | `/texturasdebil [activar\|desactivar\|estado]` · `/armaduras3d [activar\|desactivar\|estado]` | modos de texturas | [Mis texturas no cargan](../towny/texturas-no-cargan.md) |
 | `/kit maputoki` | kit del rango especial Mapu-Toki (cada 10 días) | [Rangos](../towny/rangos.md) |
-| `/corona` · `/corona ayuda` · `/corona mis` · `/corona usar <nombre>` | tus coronas y sus poderes | [Throne](../towny/throne.md) |
+| `/corona` · `/corona ayuda` · `/corona mis` · `/corona usar <nombre>` · `/corona progreso` | tus coronas y sus poderes | [Throne](../towny/throne.md) |
+| `/corona lanzar primaria\|secundaria\|definitiva` · `/corona canalizar` | lanzar tus habilidades | [Throne](../towny/throne.md) |
+| `/corona canalizador` · `/corona teclas` · `/corona atajos activar\|desactivar` | Canalizador, teclas y atajos antiguos | [Throne](../towny/throne.md) |
+| `/corona mejorar` · `/corona reclamar` | guía de mejoras y cobro de misiones | [Throne](../towny/throne.md) |
+| `/nr reclamar` | premios y devoluciones de los altares | [Altares](../towny/eventos/altares.md) |
+| `/hockey` · `/hockey salir` | partidos de Hockey | [Fútbol y Hockey](../towny/futbol.md) |
+| `/mapuv` · `/mapuv ficha` · `/mapuv taxi` · `/tiendavehiculoss` | taller, estado del vehículo, taxi y combustible | [Vehículos](../towny/vehiculos.md) |
 | `/mascotavolar` · `/mascotavolar confirmar` | comprar el vuelo de mascotas ($250,000) | [Mascotas](../towny/mascotas.md) |
+| `/sobres` · `/sobres saldo` · `/sobres buzon` · `/sobres taller` · `/sobres probabilidades` · `/album` | sobres de peluches y tu álbum | [Cajas](../towny/cajas.md#sobres-de-peluches) |
 
 ### 🧰 Utilidades
 
@@ -224,6 +231,7 @@ Estos comandos son de los sistemas propios de Mapucraft que llegaron en noviembr
 |---|---|---|
 | `/warps` | menú de warps (2 páginas) | [Warps](warps.md) |
 | `/brujula` | menú de atajos; te devuelve la Brújula de Mapucraft si la perdiste | [MapuCore](../towny/mapucore.md) |
+| `/menu guardar` · `/menu sacar` | guardar y recuperar la Brújula de Mapucraft | [MapuCore](../towny/mapucore.md) |
 | `/mapucraft kits` | elegir un kit pendiente | [MapuCore](../towny/mapucore.md) |
 | `/recetas buscar <texto>` · `/recetas como` · `/recetas usos` · `/recetas puedo` | buscar recetas y ver para qué sirve un ítem | [Crafteos](../towny/crafteos.md) |
 | `/mochilas` | abrir tu mochila (o clic derecho con ella en la mano) | [Mochilas](../towny/mochilas.md) |

@@ -1,6 +1,6 @@
 # 🟤 Dungeon 4 — Cantera Ancestral
 
-_Actualizado el 23/11/2026 con los datos reales del servidor._
+_Actualizado el 25/12/2026 con la configuración del servidor._
 
 {% hint style="info" %}
 🗓️ **Abierta desde el 15 de noviembre.** → [Hoja de ruta](../hoja-de-ruta.md)
@@ -31,14 +31,35 @@ Una cantera antigua tomada por bestias de las dunas y por la piedra viva. Mucho 
 | 🧟 **Momia de las Dunas** | 297 | 71,5 | Aplastamiento |
 | 🐊 **Cocodrilo de las Arenas** | 275 | 66 | Caparazón, Mordisco Musgoso |
 
-### 💰 Drops (a quien da el golpe final)
+### 💰 Drops de mobs
 
-* 40–70 de experiencia
-* **Astilla de Roble Milenario** ×0–2 (45 %) · **Piedra Rúnica Tallada** ×0–1 (12 %) · **Núcleo Petrificado** (2 %)
-* **Alma Petrificada (D4)** ×0–2 (30 %) · **Esencia Fragmentada (D2)** (20 %)
-* Lingotes de hierro, manzanas doradas ×0–2 (15 %), chatarra de netherita (3 %)
-* 📖 Libros de encantamiento: Ultimate 1,25 % · Legendary 0,6 % · Fabled 0,4 %
-* 🗝️ Llaves: Kutral, Wenumapu, Mapu y Lafken 0,6 % c/u · Wallmapu 0,5 % · Netherite 0,3 %
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 40–69 | 48,9 % | Cae al morir |
+| Astilla de Roble Milenario | 1 | 6,8 % | Cae al morir |
+| Esencia Fragmentada (D2) | 1 | 12,1 % | Cae al morir |
+| Alma Petrificada (D4) | 1 | 4,6 % | Cae al morir |
+| Lingote de hierro | 1 | 3,8 % | Cae al morir |
+| Piedra Rúnica Tallada | 1 | 7,3 % | Cae al morir |
+| Manzana dorada | 1 | 2,3 % | Cae al morir |
+| Núcleo Petrificado | 1 | 1,2 % | Cae al morir |
+| Libro de encantamiento Ultimate | 1 | 1,2 % | Golpe final |
+| Libro de encantamiento Legendario | 1 | 0,6 % | Golpe final |
+| Llave Kutral (caja) | 1 | 0,6 % | Golpe final |
+| Llave Wenumapu (caja) | 1 | 0,6 % | Golpe final |
+| Llave Mapu (caja) | 1 | 0,6 % | Golpe final |
+| Llave Lafken (caja) | 1 | 0,6 % | Golpe final |
+| Llave Wallmapu (caja) | 1 | 0,5 % | Golpe final |
+| Libro de encantamiento Fabled | 1 | 0,4 % | Golpe final |
+| Llave Netherite (caja) | 1 | 0,3 % | Golpe final |
+
+Además, según el mob:
+
+* **Momia de las Dunas:** adoquín 2–4 (45 %) · pepita de hierro 1–3 (35 %)
+* **Sable de las Dunas:** hueso 1 (20 %) · tronco de roble 1–2 (35 %)
+* **Cocodrilo de las Arenas:** bloque de musgo 1 (35 %)
+
+_Probabilidad aproximada de conseguir al menos 1 por muerte, calculada desde la configuración del servidor del 24/12. No está medida en juego. «Cae al morir» es el botín que suelta el propio mob; con los libros y llaves de «Golpe final», solo cuenta quien remata. La cantidad es la que entrega el juego: el plugin recorta los decimales, así que no llega al número mayor escrito en la configuración (un «1-2» entrega siempre 1)._
 
 ***
 
@@ -46,17 +67,35 @@ Una cantera antigua tomada por bestias de las dunas y por la piedra viva. Mucho 
 
 | Vida | Daño |
 |---|---|
-| 27.500 | 93,6 |
+| 33.000 | 112,3 |
 
 **Habilidades:** Corteza Milenaria, Embestida, Lanzar Tronco, Raíces Atrayentes, Raíces Atrapantes, Savia Regeneradora e **Invocar Brotes** (Brotes Ancestrales de 386 de vida).
 
-**Drops para quien da el golpe final:** 500–750 de experiencia, 8–16 troncos de roble oscuro, bloques de hierro ×1–3 (70 %), lingotes de oro ×6–12 (85 %), chatarra de netherita (30 %), **☘ Savia Milenaria ☘** (25 %), Alma Petrificada ×2–4 (90 %), Núcleo Petrificado (40 %), Piedra Rúnica Tallada (65 %) y Astilla de Roble Milenario ×1–2 (80 %).
+**💰 Botín**
 
-**Para todos los jugadores cercanos (20 bloques):**
-* 🗝️ Llave Escapatoria (100 %)
-* 5 Almas de la D4 (90 %) · 1 lingote de netherita (70 %) · Savia Milenaria (35 %)
-* 📖 Libro Ultimate (25 %) · Libro Legendary (12 %)
-* 🗝️ Llaves Kutral, Wenumapu, Mapu y Lafken 0,6 % c/u · Wallmapu 0,5 % · Netherite 0,3 %
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 500–749 | 35,6 % | Cae al morir |
+| Tronco de roble oscuro | 8–16 | 35,6 % | Cae al morir |
+| Lingote de oro | 6–11 | 32,2 % | Cae al morir |
+| Astilla de Roble Milenario | 1 | 30,6 % | Cae al morir |
+| Bloque de hierro | 1–2 | 27,1 % | Cae al morir |
+| Piedra Rúnica Tallada | 1 | 25,4 % | Cae al morir |
+| Núcleo Petrificado | 1 | 16,2 % | Cae al morir |
+| Savia Milenaria | 1 | 10,3 % | Cae al morir |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 20 bloques o menos |
+| Esencia Fragmentada (D2) | 5 | 94,5 % | Cada jugador a 20 bloques o menos |
+| Alma Petrificada (D4) | 3 | 94,5 % | Cada jugador a 20 bloques o menos |
+| Lingote de netherita | 1 | 73,5 % | Cada jugador a 20 bloques o menos |
+| Savia Milenaria | 1 | 36,8 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Ultimate | 1 | 25 % | Cada jugador a 20 bloques o menos |
+| Libro de encantamiento Legendario | 1 | 12 % | Cada jugador a 20 bloques o menos |
+| Llave Kutral (caja) | 1 | 0,6 % | Cada jugador a 20 bloques o menos |
+| Llave Wenumapu (caja) | 1 | 0,6 % | Cada jugador a 20 bloques o menos |
+| Llave Mapu (caja) | 1 | 0,6 % | Cada jugador a 20 bloques o menos |
+| Llave Lafken (caja) | 1 | 0,6 % | Cada jugador a 20 bloques o menos |
+| Llave Wallmapu (caja) | 1 | 0,5 % | Cada jugador a 20 bloques o menos |
+| Llave Netherite (caja) | 1 | 0,3 % | Cada jugador a 20 bloques o menos |
 
 ***
 
@@ -64,17 +103,42 @@ Una cantera antigua tomada por bestias de las dunas y por la piedra viva. Mucho 
 
 | Vida | Daño |
 |---|---|
-| 48.400 | 103,7 |
+| 58.080 | 124,4 |
 
 **Habilidades:** Golpe Sísmico, Embestida, Terremoto, Derrumbe, Lluvia de Rocas, Pilares de Roca, Atracción Telúrica, Corazón de Piedra e **Invocar Fragmentos** (Fragmentos de Cantera de 431 de vida).
 
-**Drops para quien da el golpe final:** 1.100–1.600 de experiencia, mena de diamante de pizarra ×1–3 (50 %), diamantes ×3–8 (85 %), bloques de hierro ×2–5 (90 %), bloques de oro ×3–6 (80 %), chatarra de netherita ×1–2 (55 %), lingote de netherita (20 %), estrella del Nether (10 %), **⛰ Corazón del Coloso ⛰** (20 %), Alma Petrificada ×3–6 (95 %), Núcleo Petrificado (55 %), Piedra Rúnica Tallada (75 %) y Astilla de Roble Milenario ×1–3 (85 %).
+**💰 Botín**
 
-**Para todos los jugadores cercanos (25 bloques):**
-* 🗝️ **Llave Boss D4** (100 %) · **Llave Boss** (95 %) · Llave Escapatoria (100 %)
-* 7 Almas de la D4 (95 %) · 2 lingotes de netherita (90 %) · 2 manzanas doradas encantadas (45 %) · Corazón del Coloso (35 %)
-* 📖 Libro Ultimate (35 %) · Libro Legendary (20 %) · Libro Fabled (10 %)
-* 🗝️ Llaves Kutral, Wenumapu, Mapu, Lafken y Wallmapu 0,6 % c/u · Netherite 0,4 %
+| Objeto | Cantidad | Probabilidad | Quién lo recibe |
+|---|---:|---:|---|
+| Experiencia | 1.100–1.599 | 42,9 % | Cae al morir |
+| Bloque de hierro | 2–4 | 41 % | Cae al morir |
+| Diamante | 3–7 | 39,2 % | Cae al morir |
+| Astilla de Roble Milenario | 1–2 | 39,2 % | Cae al morir |
+| Bloque de oro | 3–5 | 37,3 % | Cae al morir |
+| Piedra Rúnica Tallada | 1 | 35,3 % | Cae al morir |
+| Chatarra de netherita | 1 | 27,1 % | Cae al morir |
+| Núcleo Petrificado | 1 | 27,1 % | Cae al morir |
+| Mena de diamante de pizarra | 1–2 | 24,9 % | Cae al morir |
+| Corazón del Coloso | 1 | 10,6 % | Cae al morir |
+| Llave de jefe D4 (caja) | 1 | 100 % | Cada jugador a 25 bloques o menos |
+| Llave Escapatoria | 1 | 100 % | Cada jugador a 25 bloques o menos |
+| Esencia Fragmentada (D2) | 7 | 99,8 % | Cada jugador a 25 bloques o menos |
+| Alma Petrificada (D4) | 5 | 99,8 % | Cada jugador a 25 bloques o menos |
+| Llave de jefe (caja) | 1 | 95 % | Cada jugador a 25 bloques o menos |
+| Lingote de netherita | 2 | 94,5 % | Cada jugador a 25 bloques o menos |
+| Manzana dorada encantada | 2 | 45 % | Cada jugador a 25 bloques o menos |
+| Corazón del Coloso | 1 | 36,8 % | Cada jugador a 25 bloques o menos |
+| Libro de encantamiento Ultimate | 1 | 35 % | Cada jugador a 25 bloques o menos |
+| Libro de encantamiento Legendario | 1 | 20 % | Cada jugador a 25 bloques o menos |
+| Libro de encantamiento Fabled | 1 | 10 % | Cada jugador a 25 bloques o menos |
+| Llave Kutral (caja) | 1 | 0,6 % | Cada jugador a 25 bloques o menos |
+| Llave Wenumapu (caja) | 1 | 0,6 % | Cada jugador a 25 bloques o menos |
+| Llave Mapu (caja) | 1 | 0,6 % | Cada jugador a 25 bloques o menos |
+| Llave Lafken (caja) | 1 | 0,6 % | Cada jugador a 25 bloques o menos |
+| Llave Wallmapu (caja) | 1 | 0,6 % | Cada jugador a 25 bloques o menos |
+| Llave Netherite (caja) | 1 | 0,4 % | Cada jugador a 25 bloques o menos |
+
 
 La **Caja Boss D4** se abre en `/warp cajas` → [Cajas y Llaves](../cajas.md).
 

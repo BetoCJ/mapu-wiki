@@ -456,6 +456,13 @@ GRUPOS_AE = [
 NOVEDADES_AE = {'mawida', 'rayen', 'lawen', 'weichafe', 'kintu', 'perforante', 'raiz', 'ruka', 'lafken'}
 
 
+# descripciones corregidas a mano: la del juego no coincide con la configuracion (25/12)
+DESC_AE = {
+    'multiplication': 'Probabilidad de duplicar (x2) los drops de minerales (no incluye ancient debris). Cuesta 8 almas por activación; el pico necesita al menos 8 almas.',
+    'diploid': 'Probabilidad de duplicar (x2) los drops comunes de mobs (no los materiales de las dungeons). Cuesta 5 almas por activación.',
+}
+
+
 def _aplica(lista):
     out = []
     for a in lista or []:
@@ -500,7 +507,7 @@ def gen_encantamientos():
             chs = [(l or {}).get('chance', 100) for l in niv.values()] or [100]
             cds = [(l or {}).get('cooldown', 0) for l in niv.values()] or [0]
             efs = ' '.join(str(e) for l in niv.values() for e in ((l or {}).get('effects') or []))
-            desc_k = limpia(v.get('description')) or '—'
+            desc_k = DESC_AE.get(k) or limpia(v.get('description')) or '—'
             extra = []
             m = re.search(r'REMOVE_SOULS:(\d+)', efs)
             if m:

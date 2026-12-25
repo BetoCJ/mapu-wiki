@@ -8,22 +8,65 @@ Lo último que llegó a Mapucraft con la **temporada 2**.
 
 ***
 
-## 🗓️ Cambios del 24 de diciembre
+## 🗓️ Cambios del 24 y 25 de diciembre
 
-_Entran con el reinicio de las 07:30._
+_Todo el bloque de Throne de esta sección, la pausa de coronas en KOTH Kits y el altar navideño entran con el **reinicio del 25/12**._
+
+**Nuevo**
+- **Altar de la Mega Piñata Navideña:** entrega una ofrenda en equipo para invocarla (pide 15 personas y descansa 1 hora). Los altares de jefes llegarán más adelante. Ver [Altares](eventos/altares.md).
+- **Mega Piñata Navideña:** 3 fases y habilidades que conviene esquivar. **Ya no entrega Llaves de Vehículos.** Ver [Piñata](eventos/pinata.md#mega-pinata-navidena).
+- **Sobres de Peluches (`/sobres`):** sustituyen a la Llave y la Caja Peluches en los premios del servidor. Ver [Cajas](cajas.md#sobres-de-peluches).
+
+**Cambios**
+- La **Llave de Vehículos** ya no se vende en la tienda ni en Discord y ya no sale en la piñata.
+- Las piñatas tienen animaciones y **cambio de fase**. Ver [Piñata](eventos/pinata.md).
+- Las coronas no funcionan en las zonas de **KOTH**.
+- **Amigo Secreto:** arreglado el menú para elegir el regalo por defecto, que no dejaba tomar objetos de tu inventario.
 
 **Throne**
-- 🔄 **Se reinicia el progreso de todas las coronas:** se borran nivel, XP, misiones, despertares y grados. Se conservan coronas, mejoras compradas, fragmentos, historia (no vuelve a pagar), energía y preferencias.
-- **Progresión más larga:** más XP por nivel según la rareza, nuevos topes, el Despertar se abre en el nivel 8, tareas diarias y repetibles dan menos XP y las mejoras cuestan más.
-- **Historia, misiones y Grietas de Corona** ya están disponibles.
-- **Comandos en español** con `/corona` (`/corona ayuda`). Ver [Throne](throne.md).
+- **Controles nuevos:** `/corona lanzar`, `/corona canalizar` y el **Canalizador** con teclas a elección. En Java, agacharse + clic o F ya no lanza poderes (se recupera con `/corona atajos activar`).
+- **`/corona mejorar`** (guía de mejoras) y **`/corona reclamar`** para cobrar misiones terminadas.
+- **5 guardianes nuevos** en las Grietas y **Fragmentos Resonantes**, con recetas para el Reparador y el Mejorador. Ver [Throne](throne.md).
 
-**Vehículos**
-- **Taller más exigente** (aún sin abrir): los vehículos se desbloquean en escalera, los planos y las piezas cuestan más, hay menos componentes raros al día y los contratos quedan en 6 entregas y $1.500 diarios. Ver [Vehículos](vehiculos.md).
+**KOTH Kits**
+- Las coronas quedan **en pausa** mientras estás en modo kit. Ver [KOTH](eventos/koth.md).
 
 ***
 
-## 🗓️ Cambios del 22 de diciembre
+## 🗓️ Cambios del 23 de diciembre
+
+_Ya están activos._
+
+**Throne**
+- 🔄 **Se reinició el progreso de todas las coronas:** se borraron nivel, XP, misiones, despertares y grados. Se conservaron coronas, mejoras compradas, fragmentos, historia (no vuelve a pagar), energía y preferencias.
+- **Progresión más larga:** más XP por nivel según la rareza, nuevos topes, el Despertar se abre en el nivel 8, las tareas diarias dan menos XP y las mejoras cuestan más.
+- **Historia, misiones y Grietas de Corona** ya están disponibles.
+- **Comandos en español** con `/corona` (`/corona ayuda`) y nuevo `/corona progreso` para ver tu nivel y la XP que te falta.
+- **Menús más legibles:** con tildes, sin letras pequeñas y con el rol de cada corona en español. Ver [Throne](throne.md).
+
+**Vehículos**
+- **4 vehículos nuevos:** Camioneta de campo, Furgón de reparto, Grúa de auxilio y Lancha de rescate. La camioneta y el furgón sirven para carga y mensajería, la lancha para contratos de bote y la grúa permite reparar desde más lejos.
+- **Nuevo diseño** para el coche, la moto, el citycar y el bote pesquero.
+- **Nueva ficha** con `/mapuv ficha`: estado, combustible y contratos de tu vehículo.
+- **Precios un 50 % más altos** en planos y taller de ciudad. Los vehículos se desbloquean en escalera.
+- **Taxi por tramos:** se cobra de $200 en $200 durante el viaje y se corta si el pasajero se queda sin saldo.
+- **Tienda `/tiendavehiculoss`:** ahora vende solo combustible, a $15.000.
+- El Taller sigue en preparación. Ver [Vehículos](vehiculos.md).
+
+**Hockey**
+- El hielo **resbala durante todo el partido**, desde el saque hasta el final, para ambos equipos. Ver [Fútbol y Hockey](futbol.md).
+
+***
+
+## 🗓️ Cambios del 20 al 22 de diciembre
+
+**Mejoras y arreglos**
+- **Brújula de Mapucraft:** ya se puede guardar con `/menu guardar` y sacar con `/menu sacar`.
+- **Recetas y Carpintería:** menús renovados (la carpintería muestra la experiencia) y, desde el 23/12, el botón verde de la guía de recetas abre la mesa y coloca los ingredientes.
+- **Mascotas:** se corrigió el error al montar y ahora recuperas el objeto equipado en tu mascota con agachado + clic derecho y la mano vacía.
+- **Dungeons:** materiales de las Dungeons 4 y 5 que nunca caían ya pueden salir, y los hologramas de botín se renovaron.
+- **Coronas:** funcionan en las dungeons (desde el 23/12).
+- **DrawOnMap:** los cuadros publicados se pueden seguir editando.
 
 **Nuevo**
 - **La Taberna (Brewery):** hologramas en el caldero, botellas sobre la mesa, cócteles, cata a ciegas, higiene de barriles y venta de bebidas con `/destilacion`. Ver [Brewery](brewery.md).
@@ -48,7 +91,7 @@ _Actualizado el 19/12/2026. Lo marcado con **(reinicio del 20/12)** entra con el
 - **Web (Drops):** la sección [/drops](https://servidor.mapucraft.com/drops) de servidor.mapucraft.com ahora se sincroniza **en vivo** con los botines de jefes y mobs de las Dungeons y del Wallmapu.
 
 **Balance**
-- **Wallmapu — drops:** se facilitó conseguir los materiales más escasos. La **Esencia del Wenu** sale más seguido de élites y criaturas legendarias y cae de a 1 o 2; el **Corazón de Cherufe** sube de 4,8 % / 9,6 % / 18 % a **12 % / 22 % / 40 %** según la zona; y la **Lágrima del Pillán** sale casi el doble de seguido. Efecto inmediato. Ver [Wallmapu](wallmapu.md).
+- **Wallmapu — drops:** se facilitó conseguir los materiales más escasos. La **Esencia del Wenu** sale más seguido de élites y criaturas legendarias y cae de a 1; el **Corazón de Cherufe** sube de 4,8 % / 9,6 % / 18 % a **12 % / 22 % / 40 %** según la zona; y la **Lágrima del Pillán** sale casi el doble de seguido. Efecto inmediato. Ver [Wallmapu](wallmapu.md).
 - **KOTH:** se eliminó el "KOTH Justo" (penalizaciones por equipo, victorias y racha). Quedan **KOTH Normal** (00:00, 08:00 y 16:00) y **KOTH Kits** (04:00, 12:00 y 20:00). Ver [KOTH](eventos/koth.md).
 - **Jobs:** sin tope de soportes de elaboración que paguen por trabajo. Ver [Jobs](jobs.md).
 - **Muebles y juego de cartas:** los muebles ya no salen de las cartas ni de las llaves; la llave y la caja de muebles se retiraron. El foco pasa a la [Carpintería](carpinteria.md).
