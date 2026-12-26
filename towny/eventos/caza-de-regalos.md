@@ -30,7 +30,7 @@ Mientras buscas, cada hito te entrega un premio al instante:
 |---|---|
 | 5 | 5 Llaves Navidad |
 | 10 | 1 Llave Glow |
-| 15 | 1 Llave Vehículos |
+| 15 | 1 Sobre de Peluches |
 | 20 | $30.000 |
 | 25 | 200 MapuPoints |
 | **30 (todos)** | **7 días de fly** y entras al sorteo de la **Cuenta Premium** |

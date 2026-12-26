@@ -90,11 +90,11 @@ Al **boostear el Discord** de Mapucraft recibes la **Caja Bosteo**, que contiene
 
 ## ⭐ Rango Especial
 
-El **Rango Especial** es un rango premium en el que el jugador **elige libremente el prefijo** entre una selección de nombres con gradientes de colores únicos. Hereda todos los beneficios del rango **Cacique** y añade lo siguiente:
+El **Rango Especial** es un rango premium en el que el jugador **elige libremente el prefijo** entre una selección de nombres con gradientes de colores únicos. Hereda todos los beneficios del rango **Ulmen** y añade lo siguiente:
 
 | Beneficio | Detalle |
 |---|---|
-| **Hogares** | 11 |
+| **Hogares** | 12 |
 | **Battle Pass Premium** | Incluido |
 | `/glow` con todos los colores | ✔ |
 | `/dye` | Teñir objetos |

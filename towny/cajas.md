@@ -1062,37 +1062,6 @@ Llave: **Llave Transporte** · Premios: **1**
 |---|---|---|
 | Entrar a la sala del boss | Legendario | 100% |
 
-### ✦ Caja de Vehículos ✦
-
-Llave: **✦ Llave Vehículos ✦** · Premios: **16**
-
-La Llave de Vehículos **ya no se vende** en la tienda ni en Discord y **ya no sale en la piñata**; el [Pase de Batalla](battlepass.md) todavía la tiene entre sus premios.
-
-| Rareza | Premios | Probabilidad total |
-|---|---|---|
-| Raro | 8 | 62.75% |
-| Épico | 7 | 36.6% |
-| Legendario | 1 | 0.65% |
-
-| Premio | Rareza | Probabilidad |
-|---|---|---|
-| Ovni | Legendario | 0.65% |
-| Clase G | Épico | 5.23% |
-| Coche Policia | Épico | 5.23% |
-| Cybertruck | Épico | 5.23% |
-| Helicoptero | Épico | 5.23% |
-| Monster Truck | Épico | 5.23% |
-| Suv | Épico | 5.23% |
-| Yate | Épico | 5.23% |
-| Barco Vikingo | Raro | 7.84% |
-| Coche F1 | Raro | 7.84% |
-| Coche Lujo | Raro | 7.84% |
-| Coche Rosa | Raro | 7.84% |
-| Moto Agua | Raro | 7.84% |
-| Moto Motocross | Raro | 7.84% |
-| Quad2 | Raro | 7.84% |
-| Quad3 | Raro | 7.84% |
-
 ### ✦ Caja Wallmapu ⚑ — Tier V
 
 Llave: **✦ Llave Wallmapu** · Premios: **18**
