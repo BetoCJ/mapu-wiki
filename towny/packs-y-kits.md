@@ -15,14 +15,14 @@ Armadura 3D de netherita irrompible + 3 objetos con habilidades. Eliges el color
 
 _“Sigilo, puntería y cada flecha cuenta.”_
 **Bonos del set:**
-- Con las 4 piezas: Velocidad I y Salto I permanentes
+- Con las 4 piezas: Velocidad II y Salto I permanentes
 - Armadura 3D de netherita irrompible
-- +2 de vida máxima por pieza
-- +4% de velocidad de movimiento por pieza
+- +3 de vida máxima por pieza
+- +6% de velocidad de movimiento por pieza
 
 | Objeto | Encantamientos | Habilidad (clic derecho) | Enfriamiento | Notas |
 |---|---|---|---|---|
-| Casco del Guardabosques | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +2 de vida máxima · +4% de velocidad de movimiento |
+| Casco del Guardabosques | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +3 de vida máxima · +6% de velocidad de movimiento |
 | Peto del Guardabosques | Protección VI, Reparación, Irrompible, Espinas III | — | — |  |
 | Grebas del Guardabosques | Protección VI, Reparación, Irrompible, Sigilo veloz III | — | — |  |
 | Botas del Guardabosques | Protección VI, Reparación, Irrompible, Caída de pluma IV, Agilidad acuática III | — | — |  |
@@ -34,15 +34,15 @@ _“Sigilo, puntería y cada flecha cuenta.”_
 
 _“Mientras menos vida te queda, más peligroso eres.”_
 **Bonos del set:**
-- Con las 4 piezas: Fuerza I permanente
-- Bajo el 40% de vida: Fuerza II y Velocidad II
+- Con las 4 piezas: Fuerza I y Velocidad I permanentes
+- Bajo el 50% de vida: Fuerza II, Velocidad II y Resistencia I
 - Armadura 3D de netherita irrompible
-- +2 de vida máxima por pieza
-- +1,5 de daño de ataque por pieza
+- +3 de vida máxima por pieza
+- +2 de daño de ataque por pieza
 
 | Objeto | Encantamientos | Habilidad (clic derecho) | Enfriamiento | Notas |
 |---|---|---|---|---|
-| Casco del Berserker | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +2 de vida máxima · +1,5 de daño de ataque |
+| Casco del Berserker | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +3 de vida máxima · +2 de daño de ataque |
 | Peto del Berserker | Protección VI, Reparación, Irrompible, Espinas III | — | — |  |
 | Grebas del Berserker | Protección VI, Reparación, Irrompible, Sigilo veloz III | — | — |  |
 | Botas del Berserker | Protección VI, Reparación, Irrompible, Caída de pluma IV, Agilidad acuática III | — | — |  |
@@ -54,15 +54,15 @@ _“Mientras menos vida te queda, más peligroso eres.”_
 
 _“La fe protege a quien camina a tu lado.”_
 **Bonos del set:**
-- Con las 4 piezas: Regeneración I permanente
+- Con las 4 piezas: Regeneración I y Resistencia I permanentes
 - Tus curaciones alcanzan a los jugadores cercanos
 - Armadura 3D de netherita irrompible
-- +2 de vida máxima por pieza
-- +10% de resistencia al empuje extra por pieza
+- +3 de vida máxima por pieza
+- +15% de resistencia al empuje extra por pieza
 
 | Objeto | Encantamientos | Habilidad (clic derecho) | Enfriamiento | Notas |
 |---|---|---|---|---|
-| Casco del Clérigo Sagrado | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +2 de vida máxima · +10% de resistencia al empuje |
+| Casco del Clérigo Sagrado | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +3 de vida máxima · +15% de resistencia al empuje |
 | Peto del Clérigo Sagrado | Protección VI, Reparación, Irrompible, Espinas III | — | — |  |
 | Grebas del Clérigo Sagrado | Protección VI, Reparación, Irrompible, Sigilo veloz III | — | — |  |
 | Botas del Clérigo Sagrado | Protección VI, Reparación, Irrompible, Caída de pluma IV, Agilidad acuática III | — | — |  |
@@ -74,15 +74,15 @@ _“La fe protege a quien camina a tu lado.”_
 
 _“La casa siempre gana... salvo que seas tú.”_
 **Bonos del set:**
-- Con las 4 piezas: Suerte I permanente
-- 12% de probabilidad de golpe doble (daño x2)
+- Con las 4 piezas: Suerte II permanente
+- 18% de probabilidad de golpe doble (daño x2)
 - Armadura 3D de netherita irrompible
-- +2 de vida máxima por pieza
-- +1 de suerte por pieza
+- +3 de vida máxima por pieza
+- +1,5 de suerte por pieza
 
 | Objeto | Encantamientos | Habilidad (clic derecho) | Enfriamiento | Notas |
 |---|---|---|---|---|
-| Casco del Apostador | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +2 de vida máxima · +1 de suerte |
+| Casco del Apostador | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +3 de vida máxima · +1,5 de suerte |
 | Peto del Apostador | Protección VI, Reparación, Irrompible, Espinas III | — | — |  |
 | Grebas del Apostador | Protección VI, Reparación, Irrompible, Sigilo veloz III | — | — |  |
 | Botas del Apostador | Protección VI, Reparación, Irrompible, Caída de pluma IV, Agilidad acuática III | — | — |  |
@@ -94,15 +94,15 @@ _“La casa siempre gana... salvo que seas tú.”_
 
 _“El conocimiento es la mejor armadura.”_
 **Bonos del set:**
-- Con las 4 piezas: Resistencia al fuego permanente
-- −30% de enfriamiento en TODAS las habilidades de tus armas
+- Con las 4 piezas: Resistencia al fuego y Prisa I permanentes
+- −35% de enfriamiento en TODAS las habilidades de tus armas
 - Armadura 3D de netherita irrompible
-- +2 de vida máxima por pieza
-- +1,5 bloques de caída segura por pieza
+- +3 de vida máxima por pieza
+- +2,5 bloques de caída segura por pieza
 
 | Objeto | Encantamientos | Habilidad (clic derecho) | Enfriamiento | Notas |
 |---|---|---|---|---|
-| Casco del Archimago | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +2 de vida máxima · +1,5 bloques de caída segura |
+| Casco del Archimago | Protección VI, Reparación, Irrompible, Respiración IV, Afinidad acuática | — | — | Cada pieza (armadura 3D de netherita, color solo estético): +3 de dureza · +10% resistencia al empuje · +3 de vida máxima · +2,5 bloques de caída segura |
 | Peto del Archimago | Protección VI, Reparación, Irrompible, Espinas III | — | — |  |
 | Grebas del Archimago | Protección VI, Reparación, Irrompible, Sigilo veloz III | — | — |  |
 | Botas del Archimago | Protección VI, Reparación, Irrompible, Caída de pluma IV, Agilidad acuática III | — | — |  |

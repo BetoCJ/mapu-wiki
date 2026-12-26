@@ -47,7 +47,7 @@ Votar es **gratis** y te da recompensas. La tienda tiene una página de votos co
 | Sitio | Enlace |
 |---|---|
 | Minecraft-MP | [minecraft-mp.com/server/353484/vote](https://minecraft-mp.com/server/353484/vote/) |
-| TopG | [topg.org/minecraft-servers/server-678894](https://topg.org/minecraft-servers/server-678894) |
+| Minecraft Servers List | [mapucraft.minecraftserverslist.org](https://mapucraft.minecraftserverslist.org) |
 | MinecraftServers.org | [minecraftservers.org/vote/682887](https://minecraftservers.org/vote/682887) |
 
 Dentro del juego usa `/vote` para ver los enlaces y tus recompensas. Los más votantes aparecen en el [ranking](https://servidor.mapucraft.com/ranking) del portal.

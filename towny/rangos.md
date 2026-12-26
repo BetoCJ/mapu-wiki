@@ -58,10 +58,10 @@ Los rangos de donación son temporales. Al vencer los 30 días, el rango se reti
 
 | Rango | Duración | Materiales al activar | Beneficios destacados |
 |---|---|---|---|
-| **Weichafe** | 30 días | $16,000 · 16 diamantes · 16 oro · 16 hierro | Colores en chat y nick · `/nick` · `/tpahere` · `/grindstone` · `/workbench` · `/ptime` · `/pweather` · 5 hogares · Recompensa diaria premium · Partículas · Mascotas premium |
+| **Weichafe** | 30 días | $16,000 · 16 diamantes · 16 oro · 16 hierro | Colores en chat y nick · `/nick` · `/tpahere` · `/grindstone` · `/workbench` · `/ptime` · 5 hogares · Recompensa diaria premium · Partículas · Mascotas premium |
 | **Toki** | 30 días | $30,000 · 32 diamantes · 32 oro · 32 hierro | Todo lo de Weichafe · **Vuelo** (`/fly`) · `/feed` (cada 10 min) · `/ender` · `/repair` · `/hat` · `/recipe` · `/dispose` · `/dye` · 8 hogares · Cofre ender 6 filas · Recompensas extra en Piñata |
-| **Cacique** | 30 días | $60,000 · 64 diamantes · 64 oro · 64 hierro · 6 llaves aleatorias | Todo lo de Toki · `/heal` · `/repair all` · Editor de armaduras completo · `/ext` · `/ride` · Colores en letreros · 9 hogares · Cofre ender 6 filas |
-| **Ulmen** | 30 días | $90,000 · 128 diamantes · 128 oro · 128 hierro · 12 llaves aleatorias | Todo lo de Cacique · `/glow` con colores · `/anvil` · **Battle Pass Premium** · `/repair` (cooldown 30 min) · 12 hogares |
+| **Cacique** | 30 días | $60,000 · 64 diamantes · 64 oro · 64 hierro · 6 llaves aleatorias | Todo lo de Toki · `/heal` · `/repair all` · `/anvil` · `/pweather` · Editor de armaduras completo · `/ext` · `/ride` · Colores en letreros · 9 hogares · Cofre ender 6 filas |
+| **Ulmen** | 30 días | $90,000 · 128 diamantes · 128 oro · 128 hierro · 12 llaves aleatorias | Todo lo de Cacique · `/glow` con colores · **Battle Pass Premium** · `/repair` (cooldown 30 min) · 12 hogares |
 
 ### 🐾 Mascotas a la vez y 💍 ranuras de amuletos
 
