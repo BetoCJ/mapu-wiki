@@ -62,7 +62,7 @@ Juegas desde cualquier edición en el **mismo mundo**, sin cambiar de cuenta. �
 <tr><td><a href="towny/towns.md">🏘️ Towns y Naciones</a></td></tr>
 <tr><td><a href="towny/throne.md">👑 Throne: las coronas</a></td></tr>
 <tr><td><a href="towny/battlepass.md">🎖️ Battle Pass</a></td></tr>
-<tr><td><a href="towny/encantamientos.md">✨ 221 Encantamientos</a></td></tr>
+<tr><td><a href="towny/encantamientos.md">✨ 235 Encantamientos</a></td></tr>
 <tr><td><a href="towny/mascotas.md">🐾 184 Mascotas en 3D</a></td></tr>
 <tr><td><a href="towny/dungeons/README.md">🏰 5 Dungeons</a></td></tr>
 <tr><td><a href="towny/eventos/README.md">🎯 Eventos: KOTH, Caza de Regalos, Piñata, Grinch y Navidad</a></td></tr>

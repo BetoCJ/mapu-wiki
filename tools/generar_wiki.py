@@ -439,104 +439,116 @@ def gen_mercado():
 
 # ------------------------------------------------------------ encantamientos
 
-APLICA = {
-    'ALL_SWORD': 'Espadas', 'ALL_AXE': 'Hachas', 'ALL_PICKAXE': 'Picos', 'ALL_SPADE': 'Palas', 'ALL_SHOVEL': 'Palas',
-    'ALL_HOE': 'Azadas', 'ALL_HELMET': 'Cascos', 'ALL_CHESTPLATE': 'Pecheras', 'ALL_LEGGINGS': 'Pantalones',
-    'ALL_BOOTS': 'Botas', 'ALL_ARMOR': 'Armadura', 'BOW': 'Arco', 'CROSSBOW': 'Ballesta', 'TRIDENT': 'Tridente',
-    'FISHING_ROD': 'Caña de pescar', 'ELYTRA': 'Élitros', 'MACE': 'Maza', 'ALL_SPEAR': 'Lanzas', 'ALL_TOOLS': 'Herramientas',
-}
+# (clave AE, titulo, resumen, pagina de detalle)
 GRUPOS_AE = [
-    ('SIMPLE', '⚪ Simple', 'Básicos de utilidad y combate menor.'),
-    ('UNIQUE', '🟢 Único', 'Efectos moderados y debuffs.'),
-    ('ELITE', '🔵 Elite', 'Habilidades de combate especializadas.'),
-    ('ULTIMATE', '🟣 Ultimate', 'Poderosos, con efectos de área.'),
-    ('LEGENDARY', '🟡 Legendario', 'Raros y muy fuertes.'),
-    ('FABLED', '🔴 Fabled', 'Los más poderosos del servidor. No salen de la mesa de encantamientos.'),
+    ('SIMPLE', '⚪ Simple', 'Básicos de utilidad y combate menor.', 'encantamientos-simple'),
+    ('UNIQUE', '🟢 Único', 'Efectos moderados y debuffs.', 'encantamientos-unico'),
+    ('ELITE', '🔵 Elite', 'Habilidades de combate especializadas.', 'encantamientos-elite'),
+    ('ULTIMATE', '🟣 Ultimate', 'Poderosos, con efectos de área.', 'encantamientos-ultimate'),
+    ('LEGENDARY', '🟡 Legendario', 'Raros y muy fuertes.', 'encantamientos-legendario'),
+    ('FABLED', '🔴 Fabled', 'Los más poderosos del servidor. No salen de la mesa de encantamientos.', 'encantamientos-fabled'),
 ]
-NOVEDADES_AE = {'mawida', 'rayen', 'lawen', 'weichafe', 'kintu', 'perforante', 'raiz', 'ruka', 'lafken'}
+NOVEDADES_AE = {'kullkull', 'trapial', 'rewe', 'namku', 'mollfun', 'waiki', 'palin', 'shumpall', 'kaikai',
+                'degun', 'nuyun', 'ketran', 'poni', 'tukukan'}
+_FICHAS_AE = []
 
 
-# descripciones corregidas a mano: la del juego no coincide con la configuracion (25/12)
-DESC_AE = {
-    'multiplication': 'Probabilidad de duplicar (x2) los drops de minerales (no incluye ancient debris). Cuesta 8 almas por activación; el pico necesita al menos 8 almas.',
-    'diploid': 'Probabilidad de duplicar (x2) los drops comunes de mobs (no los materiales de las dungeons). Cuesta 5 almas por activación.',
-}
+def _fichas_ae():
+    """El texto de cada nivel sale del mismo traductor que la guia en PDF (guia-encantamientos/generar.py)."""
+    if not _FICHAS_AE:
+        sys.path.insert(0, str(RAIZ / 'guia-encantamientos'))
+        import generar
+        d = miniyaml.cargar(PLUGINS / 'AdvancedEnchantments' / 'enchantments.yml')
+        _FICHAS_AE.extend(generar.construir(d))
+    return _FICHAS_AE
 
 
-def _aplica(lista):
-    out = []
-    for a in lista or []:
-        t = APLICA.get(str(a).upper(), titulo(str(a)))
-        if t not in out:
-            out.append(t)
-    if 'Armadura' in out:
-        out = [x for x in out if x not in ('Cascos', 'Pecheras', 'Pantalones', 'Botas')]
-    return ', '.join(out) or '—'
+def _nombre_ae(f):
+    return md(f['nombre']) + (' 🆕' if f['id'] in NOVEDADES_AE else '')
 
 
-def _rango(vals, sufijo='', cero='—'):
-    vals = [float(v) for v in vals]
-    a, b = min(vals), max(vals)
-    if b == 0:
-        return cero
-    return (num(a) if a == b else f'{num(a)}–{num(b)}') + sufijo
+def _extremos(filas, campo):
+    vals = list(dict.fromkeys([filas[0][campo], filas[-1][campo]]))
+    if len(vals) == 1:
+        return vals[0]
+    a, b = vals
+    if '—' in vals:
+        return ' a '.join(vals)
+    return a.replace(' %', '').replace(' s', '') + '–' + b
+
+
+def _marcas_almas(f):
+    texto = ' '.join(t for x in f['filas'] for t in x['efectos'] + x['conds'])
+    m = re.search(r'(?:Gasta|Coste:) (\d+) almas', texto)
+    out = [f'👻 gasta {m.group(1)} almas'] if m else []
+    if 'alma(s) al objeto' in texto:
+        out.append('👻 genera almas')
+    return out
 
 
 def gen_encantamientos():
-    d = miniyaml.cargar(PLUGINS / 'AdvancedEnchantments' / 'enchantments.yml')
-    disp = {k: limpia(re.sub(r'%[A-Za-z_-]+%', '', str(v.get('display') or ''))) or titulo(k) for k, v in d.items()}
-    por = {g[0]: [] for g in GRUPOS_AE}
-    for k, v in d.items():
-        por.setdefault(str(v.get('group', 'SIMPLE')).upper(), []).append(k)
-    L = [f'Hay **{len(d)} encantamientos personalizados** en total. Esta lista se genera sola desde la configuración real del servidor, '
-         'así que siempre está al día. **Prob.** es la probabilidad de activarse (mínimo–máximo según el nivel), '
-         '**Espera** el enfriamiento en segundos y 🆕 marca los nuevos de la temporada 2.', '']
+    fichas = _fichas_ae()
+    L = [f'Hay **{len(fichas)} encantamientos personalizados** en total. Cada rareza tiene su página con el detalle '
+         'nivel por nivel. **Prob.** es la probabilidad de activarse y **Espera** el enfriamiento (del nivel 1 al máximo). '
+         '🆕 marca los más recientes.', '']
     L += ['| Rareza | Encantamientos |', '|---|---:|']
-    for g, nombre, _ in GRUPOS_AE:
-        L.append(f'| {nombre} | {len(por.get(g, []))} |')
+    for g, nombre, _, pag in GRUPOS_AE:
+        L.append(f'| [{nombre}]({pag}.md) | {sum(1 for f in fichas if f["grupo"] == g)} |')
     L.append('')
-    incompat = []
-    for g, nombre, desc in GRUPOS_AE:
-        ks = por.get(g, [])
-        if not ks:
-            continue
-        L += [f'### {nombre}', '', f'{desc}', '', '| Encantamiento | Aplica a | Niv. | Prob. | Espera | Qué hace |', '|---|---|---:|---:|---:|---|']
-        for k in sorted(ks, key=lambda x: disp[x].lower()):
-            v = d[k]
-            niv = v.get('levels') or {}
-            chs = [(l or {}).get('chance', 100) for l in niv.values()] or [100]
-            cds = [(l or {}).get('cooldown', 0) for l in niv.values()] or [0]
-            efs = ' '.join(str(e) for l in niv.values() for e in ((l or {}).get('effects') or []))
-            desc_k = DESC_AE.get(k) or limpia(v.get('description')) or '—'
-            extra = []
-            m = re.search(r'REMOVE_SOULS:(\d+)', efs)
-            if m:
-                extra.append(f'👻 gasta {m.group(1)} almas')
-            if 'ADD_SOULS' in efs:
-                extra.append('👻 genera almas')
-            st = v.get('settings') or {}
-            if isinstance(st, dict) and st.get('disable-in-enchanter'):
-                extra.append('🎁 solo por eventos o admin')
-            na = st.get('not-applyable-with') if isinstance(st, dict) else None
-            if na:
-                incompat.append((disp[k], [disp.get(x, titulo(x)) for x in na]))
-                extra.append('⛔ no combina con ' + ', '.join(disp.get(x, titulo(x)) for x in na))
-            nombre_k = ('🆕 ' if k in NOVEDADES_AE else '') + f'**{md(disp[k])}**'
-            L.append(f'| {nombre_k} | {md(_aplica(v.get("applies")))} | {len(niv)} | {_rango(chs, "%")} | {_rango(cds, " s")} | '
-                     f'{md(desc_k)}{" · " + md(" · ".join(extra)) if extra else ""} |')
-        L.append('')
-    if incompat:
-        L += ['### ⛔ Incompatibilidades', '',
-              'Para evitar combinaciones abusivas, estos encantamientos **no se pueden tener juntos** en el mismo objeto:', '']
-        vistos = set()
-        for a, otros in incompat:
-            clave = frozenset([a] + otros)
-            if clave in vistos:
+    for g, nombre, desc, pag in GRUPOS_AE:
+        L += [f'### {nombre}', '', f'{desc} → [Ver el detalle por nivel]({pag}.md)', '',
+              '| Encantamiento | Aplica a | Niv. | Prob. | Espera | Qué hace |', '|---|---|---:|---:|---:|---|']
+        for f in fichas:
+            if f['grupo'] != g:
                 continue
-            vistos.add(clave)
-            L.append(f'- **{md(a)}** ✕ {", ".join(md(o) for o in otros)}')
+            extra = ''.join(f' · {m}' for m in _marcas_almas(f))
+            if f['off']:
+                extra = ' · ⛔ **Desactivado**'
+            elif f['oculto']:
+                extra += ' · 🎁 solo por eventos o admin'
+            L.append(f'| **{_nombre_ae(f)}** | {md(f["objetos"])} | {len(f["filas"])} | {_extremos(f["filas"], "prob")} | '
+                     f'{_extremos(f["filas"], "cd")} | {md(f["desc"])}{extra} |')
         L.append('')
-    return '\n'.join(L), dict(encantamientos=len(d))
+    L += ['### ⛔ Incompatibilidades', '',
+          'Estos encantamientos **no se pueden tener juntos** en el mismo objeto:', '']
+    vistos = set()
+    for f in fichas:
+        for otro in f['incompat']:
+            par = frozenset([f['nombre'], otro])
+            if par not in vistos:
+                vistos.add(par)
+                L.append(f'- **{md(f["nombre"])}** ✕ {md(otro)}')
+    L.append('')
+    return '\n'.join(L), dict(encantamientos=len(fichas))
+
+
+def gen_encantamientos_rareza(grupo):
+    L = []
+    for f in _fichas_ae():
+        if f['grupo'] != grupo:
+            continue
+        L += [f'### {_nombre_ae(f)}', '',
+              f'**Se pone en:** {f["objetos"]} · **Se activa:** {f["cuando"]} · **Niveles:** {len(f["filas"])}', '',
+              f'_{f["desc"]}_', '']
+        if f['off']:
+            L += ['{% hint style="warning" %}', f['off'], '{% endhint %}', '']
+            continue
+        comunes = [c for c in f['filas'][0]['conds'] if all(c in x['conds'] for x in f['filas'])]
+        if comunes:
+            L += [f'**Condiciones:** {". ".join(comunes)}.', '']
+        L += ['| Nivel | Prob. | Espera | Qué hace |', '|---:|---:|---:|---|']
+        for x in f['filas']:
+            texto = [t for t in x['efectos']]
+            propias = [c for c in x['conds'] if c not in comunes]
+            cada = f' _(cada {x["cada"]} s)_' if x['cada'] else ''
+            cola = f' _({"; ".join(propias)})_' if propias else ''
+            L.append(f'| {x["n"]} | {x["prob"]} | {x["cd"]} | {md(" · ".join(texto))}{md(cola)}{cada} |')
+        L.append('')
+        if f['incompat']:
+            L += [f'⛔ **No se combina con:** {", ".join(f["incompat"])}.', '']
+        if f['oculto']:
+            L += ['🎁 No sale en `/enchanter`: solo por eventos o administración.', '']
+    return '\n'.join(L)
 
 
 # ----------------------------------------------------------------- mascotas
@@ -1011,6 +1023,12 @@ def main():
         cuerpo, st = gen_encantamientos()
         inyecta(WIKI / 'towny' / 'encantamientos.md', 'encantamientos', cuerpo, a.dry_run)
         print('  ', st)
+        for g, nombre, desc, pag in GRUPOS_AE:
+            cab = (f'# {nombre}\n\n{desc} → [Volver a Encantamientos](encantamientos.md)\n\n'
+                   '{% hint style="info" %}\n**Espera** es el enfriamiento antes de que pueda activarse otra vez. '
+                   '2 puntos de vida o daño = 1 corazón. Los disparos con arco o ballesta piden tensar al máximo.\n'
+                   '{% endhint %}\n\n')
+            inyecta(WIKI / 'towny' / f'{pag}.md', f'encantamientos-{g.lower()}', gen_encantamientos_rareza(g), a.dry_run, cab)
     if 'mascotas' in quiere:
         cuerpo, st = gen_mascotas()
         inyecta(WIKI / 'towny' / 'mascotas.md', 'mascotas', cuerpo, a.dry_run)
